@@ -1,4 +1,4 @@
-﻿# Reproducibility guide
+# Reproducibility guide
 
 ## Environment
 
@@ -55,6 +55,6 @@ Run each using the project interpreter. These commands write to their documented
 .\.venv\Scripts\python.exe scripts/check_release.py
 ~~~
 
-The local release check compiles sources, executes pytest, checks high-severity Bandit findings, builds a wheel and installs it into a temporary target for extraction from a generated PDF from outside the source directory. The pinned GitHub Actions workflow performs equivalent checks with public package installation. A remote repository is required to execute hosted CI. No credentials or deployment are required for the local release check.
+The local release check compiles sources, executes pytest, checks high-severity Bandit findings, builds a wheel and installs it into a temporary target for extraction from a generated PDF from outside the source directory. The pinned GitHub Actions workflow performs equivalent checks with public package installation. Hosted CI is configured on the provided GitHub repository. Consult the repository Actions page and STATUS.md for verification. No credentials or deployment are required for the local release check.
 
 See results/security/ for the original and remediated dependency-advisory scans and static scan. Security-advisory verification is time-dependent.

@@ -1,0 +1,98 @@
+{
+  "experiment_id": "1",
+  "mlflow_version": "3.19.0",
+  "run_count": 33,
+  "registered_models": [
+    {
+      "name": "field-model-v1",
+      "run_id": "b4fe7f6526d74e99bf4d68b539b98a61",
+      "version": 1,
+      "sha256": "441959f1ff1e2a0af0d6e0ce905fcd1c17aea05714b8009149ef87aebbb3689c",
+      "metrics": 21
+    },
+    {
+      "name": "field-model-v2",
+      "run_id": "3a3af83bd41a4f9ca13ef6288770dd3c",
+      "version": 1,
+      "sha256": "d1886afe3c5ade74a212699f027d0d820e3209bd6eac696513db8ad72e3e2f54",
+      "metrics": 84
+    },
+    {
+      "name": "field-model-domain-v2",
+      "run_id": "ce202bd3217c4306bbb67684c6aeb8fa",
+      "version": 1,
+      "sha256": "846a4f0279a67a366e040aba62472c9b7e68cc482913a0be05bba1750584e169",
+      "metrics": 22
+    },
+    {
+      "name": "document-model-v1",
+      "run_id": "f2bc193077c04d3b965208756b3239d6",
+      "version": 1,
+      "sha256": "1644ce55497de8a42975d63827e9f078f09107cbdb67f8ae2a465012ba86a176",
+      "metrics": 84
+    },
+    {
+      "name": "document-text-v1",
+      "run_id": "cc7933833bb848bcb2edcc1bc0f32e77",
+      "version": 1,
+      "sha256": "c84f95bd14b9b736864621bbbb81091a777c51669bc7b8f29fbe20e3ccca9d78",
+      "metrics": 84
+    },
+    {
+      "name": "handwritten-digit-v1",
+      "run_id": "6cd3df00e24a4c32b2ae2e1ea63d8496",
+      "version": 1,
+      "sha256": "63a6189b465c1c93ffc511dc3b1dde5013e5cc3aadff590896ae8c35807b9a3b",
+      "metrics": 54
+    },
+    {
+      "name": "receipt-total-v1",
+      "run_id": "02c47e7bac5941238e447e30c7c40c95",
+      "version": 1,
+      "sha256": "eeef53ca0f8eca5813ecedbf0709808ee0fe699ed377f5638a68540ed71728aa",
+      "metrics": 54
+    },
+    {
+      "name": "receipt-total-rapid-v1",
+      "run_id": "9f89155094b544de8ad0a2e6098ac9a4",
+      "version": 1,
+      "sha256": "c255b4a939dcba8eaff955387516ccea1f0ef504108de42abc7452b14090116c",
+      "metrics": 54
+    },
+    {
+      "name": "document-model-v2",
+      "run_id": "9e8c3d5227584ab489a8d6f44cb623f9",
+      "version": 1,
+      "sha256": "c396a96835529209effccef115801cc8f102526f20795ca259bf4b1f0233e546",
+      "metrics": 22
+    },
+    {
+      "name": "texture-anomaly-v1",
+      "run_id": "8e95d510beb94e169209277f80f4d554",
+      "version": 1,
+      "sha256": "b01bfe74d556a38cd7279a3c53af5d50bb50a4ddeb22dee66a89f30bbad3e2b7",
+      "metrics": 7
+    },
+    {
+      "name": "smolvlm-256m",
+      "run_id": "8b5323c647e148c1b4b7898c193efea4",
+      "version": 1,
+      "sha256": "28b4a5c497cbfe02e4cb1ad620fbdd90357eef342056672449f102c1a92fb8d1",
+      "metrics": 54
+    },
+    {
+      "name": "trocr-small-handwritten",
+      "run_id": "b0ce1f86251c448694df3528df15d140",
+      "version": 1,
+      "sha256": "de6554f06474dad7988a1f1eb40a2cf233af3d83f70bb38353abc3fb918b6203",
+      "metrics": 4
+    },
+    {
+      "name": "table-transformer",
+      "run_id": "753eee4419384ad4b37dc43633c129e9",
+      "version": 1,
+      "sha256": "3fb2ec98c07f541b39d4554829c8075f99d82217e51bd3cc1f8a0d227c90bf76",
+      "metrics": 6
+    }
+  ]
+}

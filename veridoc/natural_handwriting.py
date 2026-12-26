@@ -1,34 +1,17 @@
-﻿"""Independent natural handwriting evaluation on licensed CATMuS line images."""
+"""Independent natural handwriting evaluation on licensed CATMuS line images."""
 import io
 import json
 from pathlib import Path
 
 import numpy as np
 import pyarrow.parquet as pq
-from PIL import Image,ImageOps
+from PIL import Image
 
 from .core import ROOT
 from .benchmark import distance
-from .handwriting import HandwritingModel
+from .handwriting import HandwritingModel,prepare,read_method
 
 METHODS=("greedy","beam4","contrast_beam4")
-
-
-def prepare(image):
-    gray=ImageOps.autocontrast(image.convert("L"),cutoff=1)
-    pixels=np.asarray(gray)
-    ys,xs=np.where(pixels<160)
-    if not len(xs):
-        return gray.convert("RGB")
-    bounds=(max(0,int(xs.min())-8),max(0,int(ys.min())-8),
-            min(gray.width,int(xs.max())+9),min(gray.height,int(ys.max())+9))
-    return gray.crop(bounds).convert("RGB")
-
-
-def read_method(model,image,method):
-    if method=="contrast_beam4":
-        image=prepare(image)
-    return model.read(image,num_beams=1 if method=="greedy" else 4,max_tokens=64)
 
 
 def selected_rows(path,count):

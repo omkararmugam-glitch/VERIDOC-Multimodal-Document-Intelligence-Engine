@@ -4,7 +4,7 @@ import time
 import json
 import hashlib
 import numpy as np
-from PIL import Image
+from PIL import Image,ImageOps
 
 from .core import ROOT
 from .benchmark import distance
@@ -45,6 +45,24 @@ class HandwritingModel:
             predicted=self.model.generate(pixels,max_new_tokens=max_tokens,do_sample=False,num_beams=num_beams)
         return {"text":self.processor.batch_decode(predicted,skip_special_tokens=True)[0].strip(),
                 "seconds":time.perf_counter()-start}
+
+
+def prepare(image):
+    gray=ImageOps.autocontrast(image.convert("L"),cutoff=1)
+    pixels=np.asarray(gray)
+    ys,xs=np.where(pixels<160)
+    if not len(xs):
+        return gray.convert("RGB")
+    bounds=(max(0,int(xs.min())-8),max(0,int(ys.min())-8),
+            min(gray.width,int(xs.max())+9),min(gray.height,int(ys.max())+9))
+    return gray.crop(bounds).convert("RGB")
+
+
+def read_method(model,image,method):
+    if method=="contrast_beam4":
+        image=prepare(image)
+    return model.read(image,num_beams=1 if method=="greedy" else 4,max_tokens=64)
+
 
 
 def run(output):
@@ -104,7 +122,7 @@ def recognize_page(image):
         if not len(xs):
             continue
         x0,x1=max(0,int(xs[0])-4),min(image.width,int(xs[-1])+5)
-        text=_HANDWRITING_MODEL.read(image.crop((x0,y0,x1,y1)))["text"]
+        text=read_method(_HANDWRITING_MODEL,image.crop((x0,y0,x1,y1)),"contrast_beam4")["text"]
         if text:
             lines.append({"text":text,"bbox":[x0,y0,x1,y1]})
     return lines

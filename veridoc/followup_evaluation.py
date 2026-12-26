@@ -165,3 +165,15 @@ def run(output):
     receipts=run_receipts(output,model)
     charts=run_charts(output,model)
     return {"receipts":receipts,"charts":charts}
+
+def chart_question(path,checkpoint,question,strategy="ocr_context",profile_name="smoke"):
+    """Answer a chart question with optional OCR hints, explicitly as a proposal."""
+    from .core import pages,profile
+    if strategy not in {"baseline","ocr_context"}:
+        raise ValueError("Unknown chart strategy")
+    model=VisionModel(checkpoint)
+    outputs=[]
+    for index,(image,_) in enumerate(pages(path,profile(profile_name)),1):
+        prompt=chart_ocr_prompt(image,question) if strategy=="ocr_context" else question+" Answer only the answer."
+        outputs.append({"page":index,"strategy":strategy,**model.propose(image,prompt,max_tokens=24)})
+    return outputs

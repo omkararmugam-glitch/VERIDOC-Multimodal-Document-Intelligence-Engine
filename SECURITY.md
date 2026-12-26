@@ -60,3 +60,7 @@ References: [OWASP CSV injection](https://community.owasp.org/attacks/CSV_Inject
 ~~~
 
 The full audit correctly returns nonzero while the unresolved advisory remains. Only the hosted CI advisory gate has the explicitly documented exception.
+
+## Advisory follow-up
+
+The upstream GitHub advisory GHSA-rr9w-vmjp-9cg9 (CVE-2026-137940), last updated December 22, 2026, still lists affected releases through Pillow 13.0.0 and no patched release. The existing scoped exception remains documented. VERIDOC does not invoke ImageMath division/modulo. [Upstream advisory](https://github.com/advisories/GHSA-rr9w-vmjp-9cg9).

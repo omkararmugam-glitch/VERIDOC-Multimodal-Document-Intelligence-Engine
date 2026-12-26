@@ -63,7 +63,7 @@ The OCR-only CORD ranker performed better than the selective multimodal pipeline
 - Research manuscript is retained locally pending publication review.
 - [Phase checklist](PLAN.md)
 - [Benchmark manifest](datasets/VERIDOC-Bench.json)
-- [MLflow summary](tracking/summary.json)
+- [MLflow summary](results/mlflow-summary.json)
 
 ~~~powershell
 .\.venv\Scripts\python.exe -m pytest -q
@@ -75,4 +75,27 @@ The project-local environment, external corpus files, pretrained weights and MLf
 
 ## Scope
 
-All 28 development phases have a locally tested research baseline. Remote CI requires a hosted repository, and no remote workflow or publication was performed. See the security report for the dependency advisory review and residual risks. Real-world generalization, open-ended semantic verification and forensic authentication require further independent evaluation.
+All 28 development phases have a locally tested research baseline. The GitHub repository and hosted CI workflow are configured; see the Actions run and STATUS.md for current results. No paper submission was performed. See the security report for the dependency advisory review and residual risks. Real-world generalization, open-ended semantic verification and forensic authentication require further independent evaluation.
+
+
+## Expanded independent evaluation
+
+| Follow-up | Measured result |
+|---|---:|
+| Frozen CORD ranker on 83 previously unused eligible test receipts | 81.93% exact |
+| Evidence-routed policy on the same 83 receipts | 67.47% exact, 90.32% accepted accuracy, 74.70% coverage |
+| ChartQA baseline / OCR-context prompt, 36 new images | 8.33% / 33.33% normalized exact |
+| CATMuS natural handwriting raw / contrast and beam search, 42 lines | 49.65% / 13.54% CER |
+| Separated handwritten digit lines, 40 composites | 70% candidate exact, 85.71% accepted accuracy at 70% coverage |
+
+The chart prompt and handwriting preprocessing methods were selected on separate calibration samples. The receipt ranker remained frozen. These are bounded subset evaluations.
+
+~~~powershell
+.\.venv\Scripts\python.exe -m veridoc.cli chartqa --input chart.png --question "What is the largest value?"
+.\.venv\Scripts\python.exe -m veridoc.cli handwriting --input line.png --method contrast_beam4
+.\.venv\Scripts\python.exe -m veridoc.cli handwriting --input digits.png --digits
+.\.venv\Scripts\python.exe -m veridoc.cli research independent
+.\.venv\Scripts\python.exe -m veridoc.cli research natural-handwriting
+~~~
+
+Raw results are in results/independent-cord-experiment.json, results/independent-chartqa-experiment.json, results/natural-handwriting-experiment.json and results/digit-line-followup-experiment.json.

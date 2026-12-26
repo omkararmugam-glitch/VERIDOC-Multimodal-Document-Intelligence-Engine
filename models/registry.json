@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-25T20:24:12.420566+00:00",
+  "created_utc": "2026-12-26T15:12:50.126157+00:00",
   "models": [
     {
       "name": "field-model-v1.json",
@@ -88,12 +88,20 @@
       "sha256": "da7b953f748b44fe906f1f6b709798ad9f5635353b880f4d8b9a39db2a41b691"
     },
     {
+      "path": "datasets/catmus-external/manifest.json",
+      "sha256": "ca092a11d2912abaa50cddcda507a30c917bf4a5c84bc84b6354ec8840d23ea5"
+    },
+    {
       "path": "datasets/chartqa-external/manifest.json",
       "sha256": "9f4a1670a4ddcb56f967e29399287d14b08e1505fcfeb9d1031adcd42e4edee8"
     },
     {
       "path": "datasets/cord-v2-external/manifest.json",
       "sha256": "53c7b7534b19f6d71015d1a3bd918138867fa81e23030b7939423475a1a5eb43"
+    },
+    {
+      "path": "datasets/digit-lines-followup-v1/manifest.json",
+      "sha256": "59928884bb8bb00e118af57e3d2c9e974d16c3a1c1dd281adb2097f79669ccd9"
     },
     {
       "path": "datasets/field-model-v1/manifest.json",

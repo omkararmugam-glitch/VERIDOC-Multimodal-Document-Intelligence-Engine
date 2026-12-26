@@ -1,6 +1,6 @@
 {
   "name": "VERIDOC-Bench",
-  "version": "2.1-local",
+  "version": "2.2-local",
   "components": [
     {
       "manifest": "advanced-audit-v1/manifest.json",
@@ -9,6 +9,14 @@
       "provenance": "Original synthetic table and multilingual fixtures",
       "license": null,
       "revision": null
+    },
+    {
+      "manifest": "catmus-external/manifest.json",
+      "sha256": "ca092a11d2912abaa50cddcda507a30c917bf4a5c84bc84b6354ec8840d23ea5",
+      "records": 4,
+      "provenance": "CATMuS/modern",
+      "license": "cc-by-4.0",
+      "revision": "a23ea5136db7512c1d9ef08698aac8335c3e3be0"
     },
     {
       "manifest": "chartqa-external/manifest.json",
@@ -25,6 +33,14 @@
       "provenance": "naver-clova-ix/cord-v2",
       "license": "cc-by-4.0",
       "revision": "7f0115a4b758a71d6473b8d085751692da2fef98"
+    },
+    {
+      "manifest": "digit-lines-followup-v1/manifest.json",
+      "sha256": "59928884bb8bb00e118af57e3d2c9e974d16c3a1c1dd281adb2097f79669ccd9",
+      "records": 40,
+      "provenance": "Composited previously unused held-out UCI handwritten digit images; disjoint from original line pilot",
+      "license": null,
+      "revision": null
     },
     {
       "manifest": "field-model-v1/manifest.json",
@@ -117,7 +133,9 @@
     "orientation": "orientation-v1",
     "tables": "table-transformer-v1",
     "external_receipts": "cord-v2-external",
-    "external_charts": "chartqa-external"
+    "external_charts": "chartqa-external",
+    "natural_handwriting": "catmus-external",
+    "digit_line_followup": "digit-lines-followup-v1"
   },
   "split_note": "Component-specific train/calibration/test assignments in manifests and evaluation JSON. Synthetic templates are separate from external corpora."
 }

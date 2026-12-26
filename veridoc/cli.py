@@ -97,16 +97,25 @@ def main():
     handwriting.add_argument("--input", required=True)
     handwriting.add_argument("--checkpoint", default="models/pretrained/trocr-small-handwritten")
     handwriting.add_argument("--digits",action="store_true",help="Use separated-digit recognition")
-    handwriting.add_argument("--method",choices=["greedy","beam4","contrast_beam4"],default="greedy")
+    handwriting.add_argument("--method",choices=["greedy","beam4","contrast_beam4"],default="contrast_beam4")
     tablevision=commands.add_parser("tablevision")
     tablevision.add_argument("--input",required=True)
     tablevision.add_argument("--checkpoint",default="models/pretrained/table-transformer")
     tamper=commands.add_parser("tamper")
     tamper.add_argument("--input",required=True)
     tamper.add_argument("--model",default="models/texture-anomaly-v1.json")
+    chartqa=commands.add_parser("chartqa")
+    chartqa.add_argument("--input",required=True)
+    chartqa.add_argument("--question",required=True)
+    chartqa.add_argument("--checkpoint",default="models/pretrained/smolvlm-256m")
+    chartqa.add_argument("--strategy",choices=["baseline","ocr_context"],default="ocr_context")
+    chartqa.add_argument("--profile",choices=["smoke","laptop","extended"],default="smoke")
     args = parser.parse_args()
     if args.command == "doctor":
         result = doctor()
+    elif args.command == "chartqa":
+        from .followup_evaluation import chart_question
+        result=chart_question(args.input,args.checkpoint,args.question,args.strategy,args.profile)
     elif args.command == "tamper":
         from .texture_model import predict
         from .core import pages
@@ -129,11 +138,8 @@ def main():
                 result=recognize_digit_line(image,Path("models/handwritten-digit-v1.json"))
             else:
                 model=HandwritingModel(args.checkpoint)
-                if args.method=="greedy":
-                    result=model.read(image)
-                else:
-                    from .natural_handwriting import read_method
-                    result=read_method(model,image,args.method)
+                from .handwriting import read_method
+                result=read_method(model,image,args.method)
     elif args.command == "receipt":
         from .external_experiment import extract_receipt
         result=extract_receipt(args.input,args.model,args.checkpoint,args.profile)

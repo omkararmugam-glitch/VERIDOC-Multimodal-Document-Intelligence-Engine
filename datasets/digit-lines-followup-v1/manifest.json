@@ -1,0 +1,445 @@
+{
+  "provenance": "Composited previously unused held-out UCI handwritten digit images; disjoint from original line pilot",
+  "records": [
+    {
+      "path": "line-00.png",
+      "sha256": "fa6ab53a64d7f8e19a8512ef25d18c68e17471f433a2b393b4465b99a691206d",
+      "truth": "6532",
+      "indices": [
+        1353,
+        1407,
+        709,
+        889
+      ]
+    },
+    {
+      "path": "line-01.png",
+      "sha256": "37988815309995e8b3fdc82405e1d64f50073c4db44a95ec2bb1021760a24834",
+      "truth": "6349",
+      "indices": [
+        1321,
+        614,
+        486,
+        293
+      ]
+    },
+    {
+      "path": "line-02.png",
+      "sha256": "ecf9b2a7addbfc5e81c7f12eab209bd3629d4f3af22a429dff9096b3d7ab00d3",
+      "truth": "4180",
+      "indices": [
+        637,
+        1436,
+        554,
+        166
+      ]
+    },
+    {
+      "path": "line-03.png",
+      "sha256": "fc45d0fa0c9e4605dde7039bbd69d1f5b52a949f66eac5a77954cf3e2533f906",
+      "truth": "8569",
+      "indices": [
+        148,
+        811,
+        1683,
+        361
+      ]
+    },
+    {
+      "path": "line-04.png",
+      "sha256": "6dc335ca6c69b5c8ab73d7e2e3062e4a3ead4ef8f0b8ce9afebd12506478eb2b",
+      "truth": "4032",
+      "indices": [
+        710,
+        465,
+        1712,
+        463
+      ]
+    },
+    {
+      "path": "line-05.png",
+      "sha256": "acc4d1aa03488baded1cfc1ce751ce2376ec0392b30691d1d6aaa5d768704942",
+      "truth": "5894",
+      "indices": [
+        896,
+        1197,
+        1520,
+        1652
+      ]
+    },
+    {
+      "path": "line-06.png",
+      "sha256": "b594a67b9833ce662f2c06c8cf5f758061132666cbc8cbf5597c793d8eeaf60b",
+      "truth": "5004",
+      "indices": [
+        201,
+        588,
+        1470,
+        496
+      ]
+    },
+    {
+      "path": "line-07.png",
+      "sha256": "5132f86836bc45770fb570cdf20f51eb42ca772d21103a5b0b2c6c58980df9da",
+      "truth": "7977",
+      "indices": [
+        1251,
+        325,
+        948,
+        1275
+      ]
+    },
+    {
+      "path": "line-08.png",
+      "sha256": "1f0b9c1209f157d601f6e5abe3d1fddfa776079ec87422b70b48008bcee6f4d2",
+      "truth": "1908",
+      "indices": [
+        1030,
+        1326,
+        1342,
+        53
+      ]
+    },
+    {
+      "path": "line-09.png",
+      "sha256": "6bfeca6daeba764cf850abb3bf511a7c16ea754d5c3df17e268109d4d68c627d",
+      "truth": "3199",
+      "indices": [
+        359,
+        456,
+        1616,
+        545
+      ]
+    },
+    {
+      "path": "line-10.png",
+      "sha256": "ca5ebf711bd8fad375d21dbd3c67996c59bdf1d9da42bcd1696b3577de963acc",
+      "truth": "7208",
+      "indices": [
+        61,
+        499,
+        772,
+        248
+      ]
+    },
+    {
+      "path": "line-11.png",
+      "sha256": "caeeffc940351223c0b088155ca4a852a3895223e0706c3d24f39426214bd519",
+      "truth": "6922",
+      "indices": [
+        290,
+        105,
+        115,
+        1490
+      ]
+    },
+    {
+      "path": "line-12.png",
+      "sha256": "27cb0ed4ce9e978d1c0f1d2e3adc1844f7573445fa4433269f10601deccd590f",
+      "truth": "9683",
+      "indices": [
+        1740,
+        1510,
+        816,
+        708
+      ]
+    },
+    {
+      "path": "line-13.png",
+      "sha256": "c380e4036a46621883b66d78aa305d989e010b5992c4406edb2d03ed60403bd9",
+      "truth": "1591",
+      "indices": [
+        787,
+        1650,
+        511,
+        537
+      ]
+    },
+    {
+      "path": "line-14.png",
+      "sha256": "1c54449f5b3da2b08ef25d78b5b7a27491e21880048c0799c65c5809613bf468",
+      "truth": "5150",
+      "indices": [
+        1461,
+        151,
+        1044,
+        1106
+      ]
+    },
+    {
+      "path": "line-15.png",
+      "sha256": "0110b1db63066a93fb27ce0157dfad11ffbde7f3ec5440e8b7097be142ee4da3",
+      "truth": "7568",
+      "indices": [
+        1533,
+        1550,
+        782,
+        1279
+      ]
+    },
+    {
+      "path": "line-16.png",
+      "sha256": "36b62ebae79aad92917b4025cb3add573a7e03c0e908a12e65f7e876551c4629",
+      "truth": "1315",
+      "indices": [
+        856,
+        1376,
+        1747,
+        809
+      ]
+    },
+    {
+      "path": "line-17.png",
+      "sha256": "5a219648544bd444d950e4987997a59e0a20bf97ddddf304aa1d19f6d897d7c9",
+      "truth": "6428",
+      "indices": [
+        1163,
+        897,
+        1289,
+        1195
+      ]
+    },
+    {
+      "path": "line-18.png",
+      "sha256": "01a9d59e648d6bb2ad83c7077a3010bddeef8419654d94abc82528e712c79e42",
+      "truth": "3370",
+      "indices": [
+        867,
+        962,
+        1570,
+        208
+      ]
+    },
+    {
+      "path": "line-19.png",
+      "sha256": "f3a161b8d31c055b85713cc095afee6a9eb7d8ed378e81d4c2f736fc5a60a518",
+      "truth": "6298",
+      "indices": [
+        1732,
+        986,
+        139,
+        1583
+      ]
+    },
+    {
+      "path": "line-20.png",
+      "sha256": "d65be8ce3d9013f6f4bdd1a295b87b5aa228bb6f85b826b96d1372bebbc623f0",
+      "truth": "3082",
+      "indices": [
+        1513,
+        1317,
+        1763,
+        116
+      ]
+    },
+    {
+      "path": "line-21.png",
+      "sha256": "8b992f97b667ab122a4623a9f3c8e1f8ecbc6aa4154e0b92828240b6ee677619",
+      "truth": "9423",
+      "indices": [
+        505,
+        1311,
+        132,
+        1087
+      ]
+    },
+    {
+      "path": "line-22.png",
+      "sha256": "0f6190a7a3a295c83efab1f84c4900e5bfa6695de3445ee0792548feb763b44f",
+      "truth": "4882",
+      "indices": [
+        840,
+        1619,
+        1553,
+        696
+      ]
+    },
+    {
+      "path": "line-23.png",
+      "sha256": "2c38e2387bba486d3d9b8148131bf81acd9f58c67551c1f5d209b221d13d76bc",
+      "truth": "0340",
+      "indices": [
+        30,
+        1548,
+        1023,
+        458
+      ]
+    },
+    {
+      "path": "line-24.png",
+      "sha256": "438d28c631f4b972a127f0edc4af1c6737e51fef1a419f68f8dd17b728484005",
+      "truth": "0258",
+      "indices": [
+        396,
+        1338,
+        781,
+        1401
+      ]
+    },
+    {
+      "path": "line-25.png",
+      "sha256": "dcd62a2c487f6273aad15076806eb0ab2002c935986ba9779d33027a886eeea1",
+      "truth": "0509",
+      "indices": [
+        957,
+        1144,
+        335,
+        1736
+      ]
+    },
+    {
+      "path": "line-26.png",
+      "sha256": "d36e75ddea0eb9c36974f9cdca64a243730c258e5f8a28e04673c0acee55d680",
+      "truth": "9766",
+      "indices": [
+        1152,
+        819,
+        711,
+        197
+      ]
+    },
+    {
+      "path": "line-27.png",
+      "sha256": "6216db03ab2c5c14eaf6d744b7c9652b7c5727ef311a488ec92704e55da51f34",
+      "truth": "7215",
+      "indices": [
+        393,
+        1014,
+        1757,
+        1656
+      ]
+    },
+    {
+      "path": "line-28.png",
+      "sha256": "21e7031c07a5fad3d4a20686e100723782354eb0d3e020764fd73cd446d8f620",
+      "truth": "2685",
+      "indices": [
+        84,
+        232,
+        1666,
+        365
+      ]
+    },
+    {
+      "path": "line-29.png",
+      "sha256": "89af06b1fca4eb41c710aa721fd9524d85d1ac02e7b6b035828005199809dc7d",
+      "truth": "6360",
+      "indices": [
+        1375,
+        193,
+        146,
+        974
+      ]
+    },
+    {
+      "path": "line-30.png",
+      "sha256": "7c6d50f0e82e4d4b8a7ffb8bac3e5ca4b481cada734f8bbe698708d762c9b17e",
+      "truth": "2564",
+      "indices": [
+        205,
+        763,
+        392,
+        640
+      ]
+    },
+    {
+      "path": "line-31.png",
+      "sha256": "47f2e1be4a1cc3b227c307d25adcbbc07ebadf6b0cd9a12b55c497cf95f25626",
+      "truth": "9139",
+      "indices": [
+        1696,
+        1522,
+        744,
+        37
+      ]
+    },
+    {
+      "path": "line-32.png",
+      "sha256": "4ff1eaf469a8d7c1bdc008ca4f46e1aee5689195adb8ff4409eb949e33dae0f6",
+      "truth": "2397",
+      "indices": [
+        1465,
+        469,
+        1066,
+        1218
+      ]
+    },
+    {
+      "path": "line-33.png",
+      "sha256": "d60309c560ad80ccd8038de3484d133be9f4c5b9f6cdd98d102c3fd3fb587cd9",
+      "truth": "7615",
+      "indices": [
+        1395,
+        272,
+        1008,
+        145
+      ]
+    },
+    {
+      "path": "line-34.png",
+      "sha256": "3f0314e6b6cafeb71a55bc4b426234674c1abf56c6c40f07dc51e8c526d360c1",
+      "truth": "0492",
+      "indices": [
+        1029,
+        1124,
+        1543,
+        258
+      ]
+    },
+    {
+      "path": "line-35.png",
+      "sha256": "9ddc7534f9012516c1cfadf5f1c41ab35bd13c3f3bc047564956be30f2866ec0",
+      "truth": "3045",
+      "indices": [
+        1260,
+        252,
+        1114,
+        791
+      ]
+    },
+    {
+      "path": "line-36.png",
+      "sha256": "6eb9804d84749f52fdc85bfa4ab3d87c314b711cde04c31a370445ca15794222",
+      "truth": "2499",
+      "indices": [
+        1717,
+        1281,
+        1412,
+        1068
+      ]
+    },
+    {
+      "path": "line-37.png",
+      "sha256": "b7af1774c22cad5abf34aa320b311a18c659e7cfba814782045980d0a6b7e225",
+      "truth": "8583",
+      "indices": [
+        899,
+        1098,
+        426,
+        1477
+      ]
+    },
+    {
+      "path": "line-38.png",
+      "sha256": "61463644e21340f746eeb61a58db3d525c776073d974640215afee9c5af6f131",
+      "truth": "0556",
+      "indices": [
+        676,
+        1575,
+        1535,
+        1771
+      ]
+    },
+    {
+      "path": "line-39.png",
+      "sha256": "ec94dcc7f8a6bc7c40182ff42dcf03f9723ce62148c1b86ef199c56a8a933390",
+      "truth": "8703",
+      "indices": [
+        332,
+        1476,
+        786,
+        1240
+      ]
+    }
+  ]
+}

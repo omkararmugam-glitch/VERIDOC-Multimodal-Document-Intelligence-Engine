@@ -62,12 +62,12 @@ def entrypoint():
     from .cli import main
     from .core import profile
     args=sys.argv[1:]
-    protected={"process","extract","ask","tables","vision","receipt","handwriting","tablevision","tamper","validate","review","correct"}
+    protected={"process","extract","ask","tables","vision","receipt","handwriting","tablevision","chartqa","tamper","validate","review","correct"}
     digit_recognition = len(args)>1 and args[:2]==["digits","recognize"]
     if not args or (args[0] not in protected and not digit_recognition) or os.environ.get("VERIDOC_WORKER")=="1":
         main()
         return
-    name="smoke" if args[0] in {"vision","handwriting","tamper","tablevision"} else "laptop"
+    name="smoke" if args[0] in {"vision","handwriting","tamper","tablevision","chartqa"} else "laptop"
     for index,arg in enumerate(args):
         if arg=="--profile" and index+1<len(args):
             name=args[index+1]

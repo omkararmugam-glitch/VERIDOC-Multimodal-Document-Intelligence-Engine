@@ -1,0 +1,1136 @@
+{
+  "selection": "One official training letter shard used only for method selection; two separate official test shards",
+  "selected_on_calibration": "contrast_beam4",
+  "partitions": {
+    "calibration": {
+      "summary": {
+        "greedy": {
+          "samples": 15,
+          "cer": 1.8464163822525597,
+          "wer": 2.156862745098039,
+          "exact_accuracy": 0.0,
+          "mean_seconds": 0.2579084666678682
+        },
+        "beam4": {
+          "samples": 15,
+          "cer": 2.3754266211604094,
+          "wer": 2.803921568627451,
+          "exact_accuracy": 0.0,
+          "mean_seconds": 0.9154712733317865
+        },
+        "contrast_beam4": {
+          "samples": 15,
+          "cer": 0.5426621160409556,
+          "wer": 0.8235294117647058,
+          "exact_accuracy": 0.13333333333333333,
+          "mean_seconds": 0.30608502666776377
+        }
+      },
+      "rows": [
+        {
+          "index": 0,
+          "truth": "Very truly yours",
+          "shelfmark": "Californie, OAC, SC0033B (Letter 249)",
+          "project": "PSL Chartes HTR Students",
+          "greedy": {
+            "text": "HelpLearn to editCommunity portalRecent changesUpload file",
+            "seconds": 0.45213309999962803
+          },
+          "beam4": {
+            "text": "HelpLearn to editCommunity portalRecent changesUpload file",
+            "seconds": 1.053329099988332
+          },
+          "contrast_beam4": {
+            "text": "Anyway I'm",
+            "seconds": 0.2579796000063652
+          }
+        },
+        {
+          "index": 1,
+          "truth": "Judge's Chambers,",
+          "shelfmark": "Californie, OAC, SC0033B (Letter 249)",
+          "project": "PSL Chartes HTR Students",
+          "greedy": {
+            "text": "a b c",
+            "seconds": 0.15375749999657273
+          },
+          "beam4": {
+            "text": "a b c d e f",
+            "seconds": 0.32051820000924636
+          },
+          "contrast_beam4": {
+            "text": "Dubuque's Organworkers",
+            "seconds": 0.39413520001107827
+          }
+        },
+        {
+          "index": 2,
+          "truth": "Stanford University",
+          "shelfmark": "Californie, OAC, SC0033B (Letter 249)",
+          "project": "PSL Chartes HTR Students",
+          "greedy": {
+            "text": "A few months were",
+            "seconds": 0.17563779999909457
+          },
+          "beam4": {
+            "text": "a b c d e f g h i j k / k /",
+            "seconds": 0.6760634999955073
+          },
+          "contrast_beam4": {
+            "text": "Stanford University",
+            "seconds": 0.2090258999960497
+          }
+        },
+        {
+          "index": 3,
+          "truth": "Dear Sir,",
+          "shelfmark": "Californie, OAC, SC0033B (Letter 249)",
+          "project": "PSL Chartes HTR Students",
+          "greedy": {
+            "text": "After the first",
+            "seconds": 0.17487570000230335
+          },
+          "beam4": {
+            "text": "a b c d e f",
+            "seconds": 0.45854189999226946
+          },
+          "contrast_beam4": {
+            "text": "tear her",
+            "seconds": 0.1978652000107104
+          }
+        },
+        {
+          "index": 4,
+          "truth": "I shall be present at",
+          "shelfmark": "Californie, OAC, SC0033B (Letter 249)",
+          "project": "PSL Chartes HTR Students",
+          "greedy": {
+            "text": "President of the Government of the United States",
+            "seconds": 0.23039410001365468
+          },
+          "beam4": {
+            "text": "Consider adding a topic to this section to this section would not be used to",
+            "seconds": 0.700848100008443
+          },
+          "contrast_beam4": {
+            "text": "female generator",
+            "seconds": 0.219664099990041
+          }
+        },
+        {
+          "index": 5,
+          "truth": "March 20, 1905",
+          "shelfmark": "Californie, OAC, SC0033B (Letter 249)",
+          "project": "PSL Chartes HTR Students",
+          "greedy": {
+            "text": "February 7 July 1 was a successful",
+            "seconds": 0.2111884000041755
+          },
+          "beam4": {
+            "text": "Because they want to make them to make them to",
+            "seconds": 0.5447757999936584
+          },
+          "contrast_beam4": {
+            "text": "March 20.190s .",
+            "seconds": 0.3251997999905143
+          }
+        },
+        {
+          "index": 6,
+          "truth": "Ninth Judicial Circuit.",
+          "shelfmark": "Californie, OAC, SC0033B (Letter 249)",
+          "project": "PSL Chartes HTR Students",
+          "greedy": {
+            "text": "a b c d e f",
+            "seconds": 0.2004352999938419
+          },
+          "beam4": {
+            "text": "a b c d e f",
+            "seconds": 0.36615110001002904
+          },
+          "contrast_beam4": {
+            "text": "Ninth Judicial Circuit .",
+            "seconds": 0.29857539999648
+          }
+        },
+        {
+          "index": 7,
+          "truth": "Dr. J",
+          "shelfmark": "Californie, OAC, SC0033B (Letter 249)",
+          "project": "PSL Chartes HTR Students",
+          "greedy": {
+            "text": "HelpLearn to editCommunity portalRecent changesUpload file",
+            "seconds": 0.3115901999990456
+          },
+          "beam4": {
+            "text": "HelpLearn to editCommunity portalRecent changesUpload file",
+            "seconds": 1.2791360999981407
+          },
+          "contrast_beam4": {
+            "text": "Arf. Ko. Braunec .",
+            "seconds": 0.3899959999980638
+          }
+        },
+        {
+          "index": 8,
+          "truth": "the funeral of Mrs.",
+          "shelfmark": "Californie, OAC, SC0033B (Letter 249)",
+          "project": "PSL Chartes HTR Students",
+          "greedy": {
+            "text": "After the following time the first time was a very very successful in the world of the",
+            "seconds": 0.3771044000022812
+          },
+          "beam4": {
+            "text": "Not logged inTalkContributionsCreate accountLog in",
+            "seconds": 0.9066796999977669
+          },
+          "contrast_beam4": {
+            "text": "Unfun-old of the Maryland at the",
+            "seconds": 0.43687380000483245
+          }
+        },
+        {
+          "index": 9,
+          "truth": "United States Circuit Court,",
+          "shelfmark": "Californie, OAC, SC0033B (Letter 249)",
+          "project": "PSL Chartes HTR Students",
+          "greedy": {
+            "text": "a b c d",
+            "seconds": 0.16380340000614524
+          },
+          "beam4": {
+            "text": "a b c d e f",
+            "seconds": 0.3229239000065718
+          },
+          "contrast_beam4": {
+            "text": "United States Circuit Council",
+            "seconds": 0.2519326000037836
+          }
+        },
+        {
+          "index": 10,
+          "truth": "act as one of the pallbearers as",
+          "shelfmark": "Californie, OAC, SC0033B (Letter 249)",
+          "project": "PSL Chartes HTR Students",
+          "greedy": {
+            "text": "a b c d e fuddled Mr. Tyler , Amy Reynolds was a successful for the",
+            "seconds": 0.4128017000039108
+          },
+          "beam4": {
+            "text": "HelpLearn to editCommunity portalRecent changesUpload file",
+            "seconds": 1.040632000003825
+          },
+          "contrast_beam4": {
+            "text": "out as and the full basis as",
+            "seconds": 0.393353899999056
+          }
+        },
+        {
+          "index": 11,
+          "truth": "requested in your note",
+          "shelfmark": "Californie, OAC, SC0033B (Letter 249)",
+          "project": "PSL Chartes HTR Students",
+          "greedy": {
+            "text": "HelpLearn to editCommunity portalRecent changesUpload file",
+            "seconds": 0.29693009999755304
+          },
+          "beam4": {
+            "text": "HelpLearn to editCommunity portalRecent changesUpload file",
+            "seconds": 1.4302483999927063
+          },
+          "contrast_beam4": {
+            "text": "defended in your arts",
+            "seconds": 0.29755580000346527
+          }
+        },
+        {
+          "index": 12,
+          "truth": "Acting President",
+          "shelfmark": "Californie, OAC, SC0033B (Letter 249)",
+          "project": "PSL Chartes HTR Students",
+          "greedy": {
+            "text": "After the first time he was sent to the first time in the time of the first",
+            "seconds": 0.37014369999815244
+          },
+          "beam4": {
+            "text": "What links hereRelated changesUpload fileSpecial pagesPermanent linkPage informationCite this pageWikidata item",
+            "seconds": 1.3596008000022266
+          },
+          "contrast_beam4": {
+            "text": "Acting President",
+            "seconds": 0.22721420000016224
+          }
+        },
+        {
+          "index": 13,
+          "truth": "San Francisco, California.",
+          "shelfmark": "Californie, OAC, SC0033B (Letter 249)",
+          "project": "PSL Chartes HTR Students",
+          "greedy": {
+            "text": "was also",
+            "seconds": 0.1365040999953635
+          },
+          "beam4": {
+            "text": "10 000 000 000 000 000 000 000 000 000 000 000 000 000 000 000 000 000 000 000 000 000 000 000 000 000 000 000 000 000 000 000 000 000",
+            "seconds": 2.9034162999887485
+          },
+          "contrast_beam4": {
+            "text": "issue Measurement . Multidomain .",
+            "seconds": 0.3586243000027025
+          }
+        },
+        {
+          "index": 14,
+          "truth": "University on March 24 and",
+          "shelfmark": "Californie, OAC, SC0033B (Letter 249)",
+          "project": "PSL Chartes HTR Students",
+          "greedy": {
+            "text": "Medicaid units in the United States",
+            "seconds": 0.2013275000063004
+          },
+          "beam4": {
+            "text": "Medicaid units in the United States",
+            "seconds": 0.3692041999893263
+          },
+          "contrast_beam4": {
+            "text": "immunity on tasks , said and",
+            "seconds": 0.33327960000315215
+          }
+        }
+      ]
+    },
+    "historical_test": {
+      "summary": {
+        "greedy": {
+          "samples": 12,
+          "cer": 1.3857142857142857,
+          "wer": 1.6904761904761905,
+          "exact_accuracy": 0.0,
+          "mean_seconds": 0.20192540000304385
+        },
+        "beam4": {
+          "samples": 12,
+          "cer": 1.6,
+          "wer": 1.6428571428571428,
+          "exact_accuracy": 0.0,
+          "mean_seconds": 0.42513575833436335
+        },
+        "contrast_beam4": {
+          "samples": 12,
+          "cer": 0.5619047619047619,
+          "wer": 0.8333333333333334,
+          "exact_accuracy": 0.0,
+          "mean_seconds": 0.271588516667786
+        }
+      },
+      "rows": [
+        {
+          "index": 0,
+          "truth": "anything else in my power",
+          "shelfmark": "Californie, OAC, SC0033B (Letter 245)",
+          "project": "PSL Chartes HTR Students",
+          "greedy": {
+            "text": "It was a single of the first thing for the same time as a",
+            "seconds": 0.33111250000365544
+          },
+          "beam4": {
+            "text": "HelpLearn to editCommunity portalRecent changesUpload file",
+            "seconds": 0.5914751999953296
+          },
+          "contrast_beam4": {
+            "text": "anything else we may power",
+            "seconds": 0.2915087000001222
+          }
+        },
+        {
+          "index": 1,
+          "truth": "was received to day",
+          "shelfmark": "Californie, OAC, SC0033B (Letter 245)",
+          "project": "PSL Chartes HTR Students",
+          "greedy": {
+            "text": "It was succeeded to establish a",
+            "seconds": 0.20218980000936426
+          },
+          "beam4": {
+            "text": "It was succeeded to establish",
+            "seconds": 0.4403399000002537
+          },
+          "contrast_beam4": {
+            "text": "was reopened to his",
+            "seconds": 0.29582400000072084
+          }
+        },
+        {
+          "index": 2,
+          "truth": "Dear Sir",
+          "shelfmark": "Californie, OAC, SC0033B (Letter 245)",
+          "project": "PSL Chartes HTR Students",
+          "greedy": {
+            "text": "a living person",
+            "seconds": 0.15743340000335593
+          },
+          "beam4": {
+            "text": "Not logged inTalkContributionsCreate accountLog in",
+            "seconds": 0.6318732000072487
+          },
+          "contrast_beam4": {
+            "text": "Jean Orr",
+            "seconds": 0.2531362000008812
+          }
+        },
+        {
+          "index": 3,
+          "truth": "Your note",
+          "shelfmark": "Californie, OAC, SC0033B (Letter 245)",
+          "project": "PSL Chartes HTR Students",
+          "greedy": {
+            "text": "is a substance",
+            "seconds": 0.15605269999650773
+          },
+          "beam4": {
+            "text": "Jump to search .",
+            "seconds": 0.25509359998977743
+          },
+          "contrast_beam4": {
+            "text": "from Asia .",
+            "seconds": 0.22862569999415427
+          }
+        },
+        {
+          "index": 4,
+          "truth": "James Carolane",
+          "shelfmark": "Californie, OAC, SC0033B (Letter 245)",
+          "project": "PSL Chartes HTR Students",
+          "greedy": {
+            "text": "The Government is",
+            "seconds": 0.15377319999970496
+          },
+          "beam4": {
+            "text": "The Government is",
+            "seconds": 0.22546850000799168
+          },
+          "contrast_beam4": {
+            "text": "Camel operations",
+            "seconds": 0.22328900000138674
+          }
+        },
+        {
+          "index": 5,
+          "truth": "pallbearers I accept the honor",
+          "shelfmark": "Californie, OAC, SC0033B (Letter 245)",
+          "project": "PSL Chartes HTR Students",
+          "greedy": {
+            "text": "This was affiliated",
+            "seconds": 0.15608780000184197
+          },
+          "beam4": {
+            "text": "This is a successful",
+            "seconds": 0.261286699998891
+          },
+          "contrast_beam4": {
+            "text": "callbearers as affiliations",
+            "seconds": 0.3638838000042597
+          }
+        },
+        {
+          "index": 6,
+          "truth": "and shall be willing to do",
+          "shelfmark": "Californie, OAC, SC0033B (Letter 245)",
+          "project": "PSL Chartes HTR Students",
+          "greedy": {
+            "text": "in the U SCAR State would hold the",
+            "seconds": 0.243113300006371
+          },
+          "beam4": {
+            "text": "a b c. It's Older children should be able to",
+            "seconds": 0.5804056000051787
+          },
+          "contrast_beam4": {
+            "text": "indelible well instead",
+            "seconds": 0.22675519999756943
+          }
+        },
+        {
+          "index": 7,
+          "truth": "1714",
+          "shelfmark": "Californie, OAC, SC0033B (Letter 245)",
+          "project": "PSL Chartes HTR Students",
+          "greedy": {
+            "text": "What links here may be found on the same time there are no longer than the",
+            "seconds": 0.3352811999939149
+          },
+          "beam4": {
+            "text": "What links here can be found on the same time there are no longer more than the",
+            "seconds": 0.7273280999943381
+          },
+          "contrast_beam4": {
+            "text": "1714 California STREET",
+            "seconds": 0.28136360000644345
+          }
+        },
+        {
+          "index": 8,
+          "truth": "one of Mrs. Stanford",
+          "shelfmark": "Californie, OAC, SC0033B (Letter 245)",
+          "project": "PSL Chartes HTR Students",
+          "greedy": {
+            "text": "in the first",
+            "seconds": 0.1532234000042081
+          },
+          "beam4": {
+            "text": "a b C. Reynolds",
+            "seconds": 0.42232260000309907
+          },
+          "contrast_beam4": {
+            "text": "one of Mrs. Stamford",
+            "seconds": 0.28446789999725297
+          }
+        },
+        {
+          "index": 9,
+          "truth": "March Twentieth",
+          "shelfmark": "Californie, OAC, SC0033B (Letter 245)",
+          "project": "PSL Chartes HTR Students",
+          "greedy": {
+            "text": "Involved scientific",
+            "seconds": 0.1678100999997696
+          },
+          "beam4": {
+            "text": "Involvement will",
+            "seconds": 0.28376510000089183
+          },
+          "contrast_beam4": {
+            "text": "Membership",
+            "seconds": 0.19198180000239518
+          }
+        },
+        {
+          "index": 10,
+          "truth": "Mr. J. C. Branner",
+          "shelfmark": "Californie, OAC, SC0033B (Letter 245)",
+          "project": "PSL Chartes HTR Students",
+          "greedy": {
+            "text": "ISUIATA available",
+            "seconds": 0.18572400000994094
+          },
+          "beam4": {
+            "text": "2 References",
+            "seconds": 0.28690130000177305
+          },
+          "contrast_beam4": {
+            "text": "this is a manner",
+            "seconds": 0.28834630000346806
+          }
+        },
+        {
+          "index": 11,
+          "truth": "requesting me to act as",
+          "shelfmark": "Californie, OAC, SC0033B (Letter 245)",
+          "project": "PSL Chartes HTR Students",
+          "greedy": {
+            "text": "\" The True Philadelphia .",
+            "seconds": 0.18130340000789147
+          },
+          "beam4": {
+            "text": "It is a True film developed in",
+            "seconds": 0.3953693000075873
+          },
+          "contrast_beam4": {
+            "text": "legalizing the local as",
+            "seconds": 0.3298800000047777
+          }
+        }
+      ]
+    },
+    "modern_test": {
+      "summary": {
+        "greedy": {
+          "samples": 30,
+          "cer": 0.3936052921719956,
+          "wer": 0.7733333333333333,
+          "exact_accuracy": 0.0,
+          "mean_seconds": 0.3149731033326437
+        },
+        "beam4": {
+          "samples": 30,
+          "cer": 0.38257993384785005,
+          "wer": 0.71,
+          "exact_accuracy": 0.0,
+          "mean_seconds": 0.6028604966661077
+        },
+        "contrast_beam4": {
+          "samples": 30,
+          "cer": 0.08599779492833518,
+          "wer": 0.32,
+          "exact_accuracy": 0.13333333333333333,
+          "mean_seconds": 0.5458609366673045
+        }
+      },
+      "rows": [
+        {
+          "index": 0,
+          "truth": "from the 1948 Cessna 170 but with tricycle landing gear rather",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "from March 18 Cassaud 0 0 but still through landing was written",
+            "seconds": 0.32855819999531377
+          },
+          "beam4": {
+            "text": "from March 18 Tacoma ( 70 brief with Principal funding was written",
+            "seconds": 0.6171050999982981
+          },
+          "contrast_beam4": {
+            "text": "from the 1948 Cessna 170 but with tricycle landing gear rather",
+            "seconds": 0.5594202000065707
+          }
+        },
+        {
+          "index": 1,
+          "truth": "The Cessna 172 Skyhawk is an American four-seat, single-engine, high wing,",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "The Cessna 172 Sylvandon is an American low-satisfying lawyer high industry",
+            "seconds": 0.3359930999868084
+          },
+          "beam4": {
+            "text": "The Cessna 172 England is an American investigatorizing large high values",
+            "seconds": 0.5853180999984033
+          },
+          "contrast_beam4": {
+            "text": "The Cessna 172 England is an American four-set , single engine high wing",
+            "seconds": 0.7170613999915076
+          }
+        },
+        {
+          "index": 2,
+          "truth": "marketed as the Cutlass.",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "market-fed as the Outdoor",
+            "seconds": 0.20251790000475012
+          },
+          "beam4": {
+            "text": "marketed as the Outdoor",
+            "seconds": 0.3659668000036618
+          },
+          "contrast_beam4": {
+            "text": "marketed as the Cutlass .",
+            "seconds": 0.3724685000051977
+          }
+        },
+        {
+          "index": 3,
+          "truth": "used for a trim package, but was later applied to all standard -",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "used for a train package but was later applied to all stimulated",
+            "seconds": 0.3032884999993257
+          },
+          "beam4": {
+            "text": "used for a train package but was later applied to all stimulated",
+            "seconds": 0.5964282000059029
+          },
+          "contrast_beam4": {
+            "text": "used for a trim package but was later applied to all standard",
+            "seconds": 0.5768240000033984
+          }
+        },
+        {
+          "index": 4,
+          "truth": "than conventional landing gear. The Skyhawk name was originally",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "than much more . And in your the Skylark man was originally",
+            "seconds": 0.30238500000268687
+          },
+          "beam4": {
+            "text": "than vacation to Trading serve the Skylock has was originally",
+            "seconds": 0.5451231000042753
+          },
+          "contrast_beam4": {
+            "text": "than conventional landing soon . The Skylark name was originally",
+            "seconds": 0.5168356000067433
+          }
+        },
+        {
+          "index": 5,
+          "truth": "1955, more 172s have been built than any other aircraft. It was developed",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "1958 nominations have been built than regular aircraft . It has developed",
+            "seconds": 0.2900542999996105
+          },
+          "beam4": {
+            "text": "1958 nominations have been built than regular aircraft . It has developed",
+            "seconds": 0.5856075000046985
+          },
+          "contrast_beam4": {
+            "text": "1958 more 172s have been built than any other aircraft . It has developed",
+            "seconds": 0.6692891999991843
+          }
+        },
+        {
+          "index": 6,
+          "truth": "fixed-wing aircraft made by the Cessna Aircraft Company. First flown in",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "fixed wing went to make by the Cessna flush # Company . First flown in",
+            "seconds": 0.32815250000567175
+          },
+          "beam4": {
+            "text": "fixed wing went to make by the Cessna flush # Company , first flown in",
+            "seconds": 0.6637637999956496
+          },
+          "contrast_beam4": {
+            "text": "fixed wing wrought made by the Cessna Aircraft Company . First flown in",
+            "seconds": 0.6778979000082472
+          }
+        },
+        {
+          "index": 7,
+          "truth": "production 172 aircraft, while some upgraded versions were",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "production ( 2 aircraft while some opposed versions were",
+            "seconds": 0.24849769999855198
+          },
+          "beam4": {
+            "text": "production ( 2 aircraft while some opposed versions were",
+            "seconds": 0.4342587999999523
+          },
+          "contrast_beam4": {
+            "text": "production 122 aircraft while some upgraded versions were",
+            "seconds": 0.4317538000032073
+          }
+        },
+        {
+          "index": 8,
+          "truth": "October in Canada and on the fourth Thursday of November in the",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "October in Canada and on the Fourth Thursday of November in the",
+            "seconds": 0.28143779998936225
+          },
+          "beam4": {
+            "text": "October in Canada and on the Fourth Thursday of November in the",
+            "seconds": 0.5857249999971827
+          },
+          "contrast_beam4": {
+            "text": "October in Canada and on the fourth Thursday of November in the",
+            "seconds": 0.5710086000035517
+          }
+        },
+        {
+          "index": 9,
+          "truth": "Thanksgiving is a national holiday celebrated on various dates in the United States,",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "Thanksgiving is unnormal holiday celebrated on various dates , in the United States",
+            "seconds": 0.3285794000112219
+          },
+          "beam4": {
+            "text": "Thanksgiving is a national holiday celebrated on various clubs , in the United States .",
+            "seconds": 0.6883651999960421
+          },
+          "contrast_beam4": {
+            "text": "Thanksgiving is unnatural holiday celebrated on various states in the United States",
+            "seconds": 0.5891599000024144
+          }
+        },
+        {
+          "index": 10,
+          "truth": "blessings of the harvest and of the preceding year. (Similarly named harvest",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "blessings of the busiest and at the preceding year ( similarly owned harvest",
+            "seconds": 0.3086639999964973
+          },
+          "beam4": {
+            "text": "blessings of the busiest and at the preceding year ( Similarly burned harvest",
+            "seconds": 0.6095946999994339
+          },
+          "contrast_beam4": {
+            "text": "blessings of the harvest and at the preceding year ( similarly named harvest",
+            "seconds": 0.6397027999919374
+          }
+        },
+        {
+          "index": 11,
+          "truth": "places.",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "palaces .",
+            "seconds": 0.15730099999927916
+          },
+          "beam4": {
+            "text": "palaces .",
+            "seconds": 0.2261624000093434
+          },
+          "contrast_beam4": {
+            "text": "places .",
+            "seconds": 0.2219667000026675
+          }
+        },
+        {
+          "index": 12,
+          "truth": "festival holidays occur throughout the world during autumn, including in",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "festival holidays occur throughout the world during autumn , including in",
+            "seconds": 0.268485900000087
+          },
+          "beam4": {
+            "text": "festival holidays occur throughout the world during autumn , including in",
+            "seconds": 0.5037978999898769
+          },
+          "contrast_beam4": {
+            "text": "festival holidays occur throughout the world during autumn , including in",
+            "seconds": 0.5088588999933563
+          }
+        },
+        {
+          "index": 13,
+          "truth": "Canada, Grenada, Saint Lucia and Liberia. It began as a day of giving thanks for the",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "Canada , On Evelyn Smith tried a job to train that began as a day of giving thanks for the",
+            "seconds": 0.4099500000011176
+          },
+          "beam4": {
+            "text": "Candy Grinsley Smith tried a bigtoria that began as a day of giving thanks for the",
+            "seconds": 0.8344762999913655
+          },
+          "contrast_beam4": {
+            "text": "Canada , Granada , Saint Lucia and Tiberia . It began as a day of giving thanks for the",
+            "seconds": 0.9211884999967879
+          }
+        },
+        {
+          "index": 14,
+          "truth": "United States and around the same part of the year in other",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "United States and around the same part off telegram in other",
+            "seconds": 0.2681461999891326
+          },
+          "beam4": {
+            "text": "United States and around the same part off telegram in other",
+            "seconds": 0.5267932999995537
+          },
+          "contrast_beam4": {
+            "text": "United States and around the same part of the year in other",
+            "seconds": 0.5553113999922061
+          }
+        },
+        {
+          "index": 16,
+          "truth": "in Chicago. The Blackhawks compete in the National Hockey League",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "in Chicago . The Blackhawks compete in the National Hockey League",
+            "seconds": 0.26959809999971185
+          },
+          "beam4": {
+            "text": "in Chicago . The Blackhawks compete in the National Hockey League",
+            "seconds": 0.551836300001014
+          },
+          "contrast_beam4": {
+            "text": "in Chicago . The Blackhawks compete in the National Hockey League",
+            "seconds": 0.5850425999960862
+          }
+        },
+        {
+          "index": 17,
+          "truth": "the Detroit Red Wings, Montreal Canadiens, Toronto Maple Leafs,",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "the Delviaist Reid's was , Montreal Canadians . Toronto , Maybe to look",
+            "seconds": 0.36450219999824185
+          },
+          "beam4": {
+            "text": "the Detroit Redskins , Montreal Canadiens , Toronto Maple Trail",
+            "seconds": 0.5041233999945689
+          },
+          "contrast_beam4": {
+            "text": "the Detroit Red Wings , Montreal Canadiens Toronto Maple Leafs",
+            "seconds": 0.5122249999985797
+          }
+        },
+        {
+          "index": 18,
+          "truth": "colloquially as The Hawks) are a professional ice hockey team based",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "colloquially as the flats , are a professoral ice hockey has a broad",
+            "seconds": 0.33811989999958314
+          },
+          "beam4": {
+            "text": "colloquially as the flanks , are a professor of ice hockey has a broad",
+            "seconds": 0.6975090000050841
+          },
+          "contrast_beam4": {
+            "text": "Colonially as the flanks , are a professional ice hockey team based",
+            "seconds": 0.6681640000024345
+          }
+        },
+        {
+          "index": 19,
+          "truth": "The Chicago Blackhawks (spelled Black Hawks ⟦⟧ until 1986, and known",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "The Clinic of the Cultural Capital State Acts . In it 1 98 & , and he was",
+            "seconds": 0.40127940000093076
+          },
+          "beam4": {
+            "text": "The Clinic is a Bluebourne Capital State state Sheriff 1 98 & , and he was a",
+            "seconds": 0.8055478999885963
+          },
+          "contrast_beam4": {
+            "text": "The Chicago Blackhawks ( spelled Black Yorkshire until 1980 , and himself",
+            "seconds": 0.621481499998481
+          }
+        },
+        {
+          "index": 20,
+          "truth": "(NHL) as a member of the Central Division in the Western Conference",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "( NHL ) is a member of the Senate 1 Division in The Nebraska Indiana",
+            "seconds": 0.34616439999081194
+          },
+          "beam4": {
+            "text": "( NHL ) is a member of the Senate 1 Divisions in The Nebraska Indiana",
+            "seconds": 0.7616568999947049
+          },
+          "contrast_beam4": {
+            "text": "( NHL ) is a member of the Central Division in the Western Carolina",
+            "seconds": 0.6171619999950053
+          }
+        },
+        {
+          "index": 21,
+          "truth": "and have won six Stanley Cup championships since their founding",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "and have won six States Cup championships since their founding",
+            "seconds": 0.25495230000524316
+          },
+          "beam4": {
+            "text": "and have won six States Cup championships since their founding",
+            "seconds": 0.47039200000290293
+          },
+          "contrast_beam4": {
+            "text": "and have won six Stanley Cup championships since their founding",
+            "seconds": 0.46743330000026617
+          }
+        },
+        {
+          "index": 22,
+          "truth": "in 1926. They are one of the \"Original Six\" NHL teams, along with",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "in 1920 military evidence of financial Sir N.H.F.A.A.s.s , along with",
+            "seconds": 0.4737965000094846
+          },
+          "beam4": {
+            "text": "in 1920 military evidence of financial Sir N.H. Fenns , along with",
+            "seconds": 1.053594000011799
+          },
+          "contrast_beam4": {
+            "text": "in 1920 . They are one of the original six NHL teams , along with",
+            "seconds": 0.7096137000044109
+          }
+        },
+        {
+          "index": 23,
+          "truth": "Boston Bruins, and New York Rangers.",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "Boston Bruins , and I Never Not Kings as",
+            "seconds": 0.2413754000008339
+          },
+          "beam4": {
+            "text": "Boston Bruins , and I Never Not Kings as",
+            "seconds": 0.4354983999946853
+          },
+          "contrast_beam4": {
+            "text": "Boston Bruins , and New York Rangers",
+            "seconds": 0.4018367999960901
+          }
+        },
+        {
+          "index": 24,
+          "truth": "name to the Walt Disney Company in 1986.",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "a b c d e f g h e fma f. It is a young younger girl Mr. W.",
+            "seconds": 0.4857155000063358
+          },
+          "beam4": {
+            "text": "a member of the Senate to the Assembly of Germany in 1943 to",
+            "seconds": 0.5966393999988213
+          },
+          "contrast_beam4": {
+            "text": "name to the State Disney Company in 1983 to .",
+            "seconds": 0.47389040001144167
+          }
+        },
+        {
+          "index": 25,
+          "truth": "Studio and Walt Disney Productions before changing its",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "is the and oldest Disney Federation's theatre meeting in the",
+            "seconds": 0.2883451999950921
+          },
+          "beam4": {
+            "text": "so also and didn't doing a better than there relating to",
+            "seconds": 0.710341400001198
+          },
+          "contrast_beam4": {
+            "text": "studio and Walt Disney Productions before changing to",
+            "seconds": 0.3957721000042511
+          }
+        },
+        {
+          "index": 26,
+          "truth": "by brothers Walt and Roy O. Disney as the Disney Brothers",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "for the brothers . What I think they are if I believe my death is always my husband",
+            "seconds": 0.3832934999954887
+          },
+          "beam4": {
+            "text": "for the brothers . What I think they are if I believe you must be always my husband",
+            "seconds": 0.80812380000134
+          },
+          "contrast_beam4": {
+            "text": "by brothers Whitland Roy D. Disney is the busy brother",
+            "seconds": 0.5871599000092829
+          }
+        },
+        {
+          "index": 27,
+          "truth": "California. Disney was originally founded on October 16, 1923,",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "California Dodgers assigns a partnership to the United States",
+            "seconds": 0.2539385999989463
+          },
+          "beam4": {
+            "text": "California Dodgers assigns a partnership to the United States",
+            "seconds": 0.4595409000030486
+          },
+          "contrast_beam4": {
+            "text": "California Disney was originally founded on October 10 1923",
+            "seconds": 0.46229830000083894
+          }
+        },
+        {
+          "index": 28,
+          "truth": "Studio; it also operated under the names the Walt Disney",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "Students of the war was expected to understand the commercial health of the Treasury",
+            "seconds": 0.3135658999963198
+          },
+          "beam4": {
+            "text": "Students of the war as a graduate of the Order of Commerce which had been the Treasury",
+            "seconds": 0.7392039999976987
+          },
+          "contrast_beam4": {
+            "text": "Studio . A also operated under the names the Walt Disney",
+            "seconds": 0.5031072999991011
+          }
+        },
+        {
+          "index": 29,
+          "truth": "multinational mass media and entertainment conglomerate ⟦⟧",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "which is a small man and a small man to be the most successful",
+            "seconds": 0.3108879999927012
+          },
+          "beam4": {
+            "text": "which was an assistant to the National Commission between",
+            "seconds": 0.46289349999278784
+          },
+          "contrast_beam4": {
+            "text": "multinational mass media and entertainment conglomerate declared",
+            "seconds": 0.38430089999746997
+          }
+        },
+        {
+          "index": 31,
+          "truth": "headquartered at the Walt Disney Studios complex in Burbank,",
+          "shelfmark": "nobs_cremma-wikipedia_b06_en",
+          "project": "CREMMA",
+          "greedy": {
+            "text": "a decade that the last half days that would be a small time in the last time",
+            "seconds": 0.3616467000101693
+          },
+          "beam4": {
+            "text": "and made back for the last days that a complete amount of interest .",
+            "seconds": 0.6604278000013437
+          },
+          "contrast_beam4": {
+            "text": "indicated at the Walt Disney studios complex in Burbank ,",
+            "seconds": 0.4575928999984171
+          }
+        }
+      ]
+    }
+  },
+  "combined_test": {
+    "greedy": {
+      "samples": 42,
+      "cer": 0.4965415019762846,
+      "wer": 0.8859649122807017,
+      "exact_accuracy": 0.0,
+      "mean_seconds": 0.2826737595241866
+    },
+    "beam4": {
+      "samples": 42,
+      "cer": 0.508893280632411,
+      "wer": 0.8245614035087719,
+      "exact_accuracy": 0.0,
+      "mean_seconds": 0.552081999999895
+    },
+    "contrast_beam4": {
+      "samples": 42,
+      "cer": 0.13537549407114624,
+      "wer": 0.3830409356725146,
+      "exact_accuracy": 0.09523809523809523,
+      "mean_seconds": 0.4674973880960135
+    }
+  }
+}

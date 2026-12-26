@@ -1,0 +1,1048 @@
+{
+  "selection": "One query per distinct image, balanced human/generated groups; excludes earlier test images",
+  "selected_on_validation": "ocr_context",
+  "validation": {
+    "summary": {
+      "baseline": {
+        "samples": 12,
+        "exact_accuracy": 0.0,
+        "relaxed_accuracy": 0.0,
+        "mean_seconds": 2.029735008334683
+      },
+      "ocr_context": {
+        "samples": 12,
+        "exact_accuracy": 0.25,
+        "relaxed_accuracy": 0.3333333333333333,
+        "mean_seconds": 2.8033314416679787
+      }
+    },
+    "rows": [
+      {
+        "index": 0,
+        "image_sha256": "fc5d9c30ad94d3aafcb4bb43c5fd0974f0ecd4de6399b1dd48295ffcba718bbd",
+        "kind": 0,
+        "query": "What's the color of graph with 56 as the highest value?",
+        "gold": [
+          "Blue"
+        ],
+        "baseline": {
+          "prediction": "Germany\u2019s image of China has been a major source of concern for Americans, but the country\u2019s image has also",
+          "seconds": 3.033620799993514,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "U.S.",
+          "seconds": 4.025371700001415,
+          "exact": false,
+          "relaxed": false
+        }
+      },
+      {
+        "index": 2,
+        "image_sha256": "f868efa80a45fd8dd79469e5b737fa06c2ca11d4aca1bc23565246bee767af8e",
+        "kind": 0,
+        "query": "What does the blue line represent?",
+        "gold": [
+          "Not too much/not at all"
+        ],
+        "baseline": {
+          "prediction": "The U.S. is a world leader in international affairs, and it is the only country in the world that has",
+          "seconds": 2.6637455000018235,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "Belief thatU.S.considersothercountries'interestin: foreignpolicyreturnsto2007level.",
+          "seconds": 4.9920029000059,
+          "exact": false,
+          "relaxed": false
+        }
+      },
+      {
+        "index": 4,
+        "image_sha256": "263e964fa157755c17a8827d169f11849e7809b861c9a32eaa98b03c0ec73bb0",
+        "kind": 0,
+        "query": "What's the percentage of respondents who say Job is a top priority for the president and Congress in 2016?",
+        "gold": [
+          "68"
+        ],
+        "baseline": {
+          "prediction": "The public\u2019s views of the economy have changed dramatically since 2012, when 62% said",
+          "seconds": 2.1799589000002015,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "74.",
+          "seconds": 2.9542573999933666,
+          "exact": false,
+          "relaxed": false
+        }
+      },
+      {
+        "index": 6,
+        "image_sha256": "7b877d4b19ee00841003a49427e3da3ef11e01b593d8397ea5adc6af80091449",
+        "kind": 0,
+        "query": "What is the unfavourable value in 2014?",
+        "gold": [
+          "64"
+        ],
+        "baseline": {
+          "prediction": "The negative views of the Ennahda party are especially widespread in the Middle East. In 2014,",
+          "seconds": 2.5507138000102714,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "31.",
+          "seconds": 2.8649178000050597,
+          "exact": false,
+          "relaxed": false
+        }
+      },
+      {
+        "index": 8,
+        "image_sha256": "b9fa39512b25fb89a2d96e4c7db5082f7b675770e25e4fc468a5c75af11a757b",
+        "kind": 0,
+        "query": "Which answer response has the highest value on this graph?",
+        "gold": [
+          "Disapprove"
+        ],
+        "baseline": {
+          "prediction": "Obama\u2019s job rating has been consistently positive since January, when 53% of Americans said they thought he was",
+          "seconds": 3.0568605000007665,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "Disapprove.",
+          "seconds": 3.067012200001045,
+          "exact": true,
+          "relaxed": true
+        }
+      },
+      {
+        "index": 10,
+        "image_sha256": "3bf7e6f8df6e3182f4c6f6df39580ce275b0fd5bc368e79ff0989d6e3fce2862",
+        "kind": 0,
+        "query": "Which indicator remains all time lowest from Dec. 2008 to Sep. 2011?",
+        "gold": [
+          "Mostly good news"
+        ],
+        "baseline": {
+          "prediction": "The latest national survey by the Pew Research Center for the People & the Press finds that Americans are hearing mixed news about the",
+          "seconds": 1.8525427999993553,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "Jan.",
+          "seconds": 2.5170784999936586,
+          "exact": false,
+          "relaxed": false
+        }
+      },
+      {
+        "index": 960,
+        "image_sha256": "a3191bf3dd3f86e12e5203e58db848ff0bae65c8086a33667162a4ce7548de88",
+        "kind": 1,
+        "query": "Who portrayed Jon Snow?",
+        "gold": [
+          "Kit Harington"
+        ],
+        "baseline": {
+          "prediction": "Peper.",
+          "seconds": 1.0062036000017542,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "Peper Dinklage.",
+          "seconds": 2.128867299994454,
+          "exact": false,
+          "relaxed": false
+        }
+      },
+      {
+        "index": 963,
+        "image_sha256": "fc69db5a6e350750f37d6d25b8ce484a6ece89052f988f80072236236b635dbc",
+        "kind": 1,
+        "query": "What is the most popular cross-platform mobile framwork used by global developers?",
+        "gold": [
+          "React Native"
+        ],
+        "baseline": {
+          "prediction": "The most popular mobile framwork used by global developers is the \"React Native\" framework. The framework is used by",
+          "seconds": 1.8261793999990914,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "React.",
+          "seconds": 1.952275900010136,
+          "exact": false,
+          "relaxed": false
+        }
+      },
+      {
+        "index": 964,
+        "image_sha256": "649446c58e930770395cc3b084fc7d4f903eb490edca5bacb43f12e9a05ff1d0",
+        "kind": 1,
+        "query": "When did the population of the Dominican Republic begin to increase?",
+        "gold": [
+          "2008"
+        ],
+        "baseline": {
+          "prediction": "In 2018, the Dominican Republic's population amounted to approximately 10.2 million people.",
+          "seconds": 1.8563710000016727,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "2008",
+          "seconds": 2.1717799000034574,
+          "exact": true,
+          "relaxed": true
+        }
+      },
+      {
+        "index": 966,
+        "image_sha256": "204e1ce1bfa57e3e19f7bb257fe50b8cb44f4aff5af92155c8494b4a7e4cdd0f",
+        "kind": 1,
+        "query": "Which Supreme Court justice did 32 percent of respondents not know if they had a favorable or unfavorable opinion of?",
+        "gold": [
+          "Brett Kavanaugh"
+        ],
+        "baseline": {
+          "prediction": "Sonia Sotomayor.",
+          "seconds": 1.4624174000055064,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "Brett Kavanaugh.",
+          "seconds": 2.6325413000013214,
+          "exact": true,
+          "relaxed": true
+        }
+      },
+      {
+        "index": 967,
+        "image_sha256": "26d877be887764031c76b1fbc08e465344b607159cf760761976698432e03f4a",
+        "kind": 1,
+        "query": "When did the population of Antigua & Barbuda begin to increase?",
+        "gold": [
+          "2008"
+        ],
+        "baseline": {
+          "prediction": "In 2019, the population of Antigua & Barbuda amounted to approximately 1.9 million inhabitants",
+          "seconds": 1.7787286000093445,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "2011",
+          "seconds": 2.243733900002553,
+          "exact": false,
+          "relaxed": true
+        }
+      },
+      {
+        "index": 968,
+        "image_sha256": "ae25a50bf190064338e2dd4224f79556d1b83396d92d45241cb30e9926ba4136",
+        "kind": 1,
+        "query": "How many Macy's branded stores did Macy's operate in 2020?",
+        "gold": [
+          "572"
+        ],
+        "baseline": {
+          "prediction": "614.",
+          "seconds": 1.089477799992892,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "737.",
+          "seconds": 2.090138500003377,
+          "exact": false,
+          "relaxed": false
+        }
+      }
+    ]
+  },
+  "test": {
+    "summary": {
+      "baseline": {
+        "samples": 36,
+        "exact_accuracy": 0.08333333333333333,
+        "relaxed_accuracy": 0.1111111111111111,
+        "mean_seconds": 1.4679241083330352
+      },
+      "ocr_context": {
+        "samples": 36,
+        "exact_accuracy": 0.3333333333333333,
+        "relaxed_accuracy": 0.3888888888888889,
+        "mean_seconds": 2.358128769445304
+      }
+    },
+    "rows": [
+      {
+        "index": 24,
+        "image_sha256": "5cfcf5a6bb97aefb5da454be0a2a64c68fea22582e07cd51f9150cc578e505e3",
+        "kind": 0,
+        "query": "Is the percentage value of \"STEM\" segment 52?",
+        "gold": [
+          "Yes"
+        ],
+        "baseline": {
+          "prediction": "The STEM (Science, Technology, Engineering and Math) segment of the workforce is the most common type of job among STEM",
+          "seconds": 1.7827075999957742,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "Yes.",
+          "seconds": 3.235509899997851,
+          "exact": true,
+          "relaxed": true
+        }
+      },
+      {
+        "index": 26,
+        "image_sha256": "52fc79b732fe85478e5ba46e677e9349d781bc9dd29ba736012dcdb909c31cc4",
+        "kind": 0,
+        "query": "What's the percentage of biggest segment?",
+        "gold": [
+          "80"
+        ],
+        "baseline": {
+          "prediction": "The U.S. military has been at odds with drug traffickers for decades. But the U.S. military",
+          "seconds": 1.784567499998957,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "80",
+          "seconds": 1.710465900003328,
+          "exact": true,
+          "relaxed": true
+        }
+      },
+      {
+        "index": 28,
+        "image_sha256": "fc1ae6ecff02f014e888d40258e27a7843696a36bf0f2c2f7dc1f41be9c5b141",
+        "kind": 0,
+        "query": "How many percent are fewer refugees in Jordan??",
+        "gold": [
+          "0.6"
+        ],
+        "baseline": {
+          "prediction": "The number of Syrian refugees in Jordan has declined by more than half since 2015, when 11",
+          "seconds": 1.8218197000096552,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "0.08.",
+          "seconds": 3.0835737000015797,
+          "exact": false,
+          "relaxed": false
+        }
+      },
+      {
+        "index": 30,
+        "image_sha256": "a0983971db2f9409100170f25f637852af1be88d8db60ab9fc5ce8a94291f272",
+        "kind": 0,
+        "query": "How many years are represented on this graph?",
+        "gold": [
+          "13"
+        ],
+        "baseline": {
+          "prediction": "17.",
+          "seconds": 1.097129000001587,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "12.",
+          "seconds": 2.8284279000072274,
+          "exact": false,
+          "relaxed": false
+        }
+      },
+      {
+        "index": 32,
+        "image_sha256": "703c0953508baf588161b6bf0652a5cf3d9fdf9ca43b8707844bab09dc1ff90f",
+        "kind": 0,
+        "query": "How many are Somewhat confident that Donald Trump can Mange the executive branch effectively?",
+        "gold": [
+          "24"
+        ],
+        "baseline": {
+          "prediction": "About half of Americans (48%) say they are \u201cvery\u201d or \u201csomewhat\u201d confident that Trump can handle",
+          "seconds": 1.7843212000007043,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "44.",
+          "seconds": 3.0698609000100987,
+          "exact": false,
+          "relaxed": false
+        }
+      },
+      {
+        "index": 34,
+        "image_sha256": "1ece7393dfc313f61797abad269a451461d37f89776e3ea2557012e4a9987fc2",
+        "kind": 0,
+        "query": "Which country has highest secondary graduation rate in 2018?",
+        "gold": [
+          "Italy"
+        ],
+        "baseline": {
+          "prediction": "Spain.",
+          "seconds": 0.9577257999917492,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "Spain.",
+          "seconds": 2.234959200010053,
+          "exact": false,
+          "relaxed": false
+        }
+      },
+      {
+        "index": 36,
+        "image_sha256": "73ce90e86c9a775973e0acaec49403f3be20503258f2b26f0db01351b233e6d7",
+        "kind": 0,
+        "query": "How many waited in Total for 10mins?",
+        "gold": [
+          "33"
+        ],
+        "baseline": {
+          "prediction": "In the U.S., the share of Black adults who have had to wait in line to vote is higher than in",
+          "seconds": 1.7827494999946794,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "33",
+          "seconds": 3.73762749999878,
+          "exact": true,
+          "relaxed": true
+        }
+      },
+      {
+        "index": 38,
+        "image_sha256": "9d8c0f65583c8e2ea207f31d64919f5e744ec62f9369572e004a89cc9ac4ccb7",
+        "kind": 0,
+        "query": "How many categories are there in the chart??",
+        "gold": [
+          "4"
+        ],
+        "baseline": {
+          "prediction": "The Census Bureau\u2019s American Community Survey (ACS) has asked about the educational attainment of U.S. adults across",
+          "seconds": 1.7727431999956025,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "4.",
+          "seconds": 2.491990299997269,
+          "exact": true,
+          "relaxed": true
+        }
+      },
+      {
+        "index": 40,
+        "image_sha256": "b15aac9c0072bafc78ae4debb77d8e5bb4f4abfdeb89d7db48de65e4e51c90f5",
+        "kind": 0,
+        "query": "What is the value of Favor on the blue bar?",
+        "gold": [
+          "92"
+        ],
+        "baseline": {
+          "prediction": "Latinos are more likely than whites to support legal status for immigrants who are not U.S. citizens. About six-",
+          "seconds": 1.7870801999961259,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "0.86\n\nThe value of the blue bar is 0.86.\n\nThe blue",
+          "seconds": 3.5879585000075167,
+          "exact": false,
+          "relaxed": false
+        }
+      },
+      {
+        "index": 42,
+        "image_sha256": "ac6d9f4e4065d9fbe36657b2cfedc107c2eb1b0c83bf90b30ea5b04a6a23f7f3",
+        "kind": 0,
+        "query": "What's the percentage of people choosing approve in Sep 2015?",
+        "gold": [
+          "21"
+        ],
+        "baseline": {
+          "prediction": "The public continues to express strong opposition to the Iran nuclear deal. In a survey conducted Sept. 3-7,",
+          "seconds": 1.774777400001767,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "49.",
+          "seconds": 2.567944399997941,
+          "exact": false,
+          "relaxed": false
+        }
+      },
+      {
+        "index": 44,
+        "image_sha256": "4c75d7a421a17eaec72a4cba8187e7423ed79c0e6700ae1768561ff9024d742d",
+        "kind": 0,
+        "query": "In which year the value of Satisfied is 20?",
+        "gold": [
+          "2009"
+        ],
+        "baseline": {
+          "prediction": "The survey, conducted by the Pew Research Center\u2019s Project for Excellence in Journalism (PEJ), finds that Mexicans are",
+          "seconds": 1.8026621000026353,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "2009.",
+          "seconds": 2.8784531999990577,
+          "exact": true,
+          "relaxed": true
+        }
+      },
+      {
+        "index": 46,
+        "image_sha256": "9649fe4ed18c0d760b5394b32da6da03f485ee48bc460bf910a1969cfa327d41",
+        "kind": 0,
+        "query": "What's the percentage of respondents who say economic ties between the U.S. and China are Bad in 2020?",
+        "gold": [
+          "68"
+        ],
+        "baseline": {
+          "prediction": "The share of Americans who say the U.S. economic ties with China are bad has risen from 41%",
+          "seconds": 1.8142354000010528,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "41.5%",
+          "seconds": 3.0793479999992996,
+          "exact": false,
+          "relaxed": false
+        }
+      },
+      {
+        "index": 48,
+        "image_sha256": "a01d0722eab927730e9102cad319f247ca3166459926b7e4a3b83c16e7c87aa3",
+        "kind": 0,
+        "query": "What % of the people approve of the way Vladimir Putin is handling relations with Ukraine?",
+        "gold": [
+          "83"
+        ],
+        "baseline": {
+          "prediction": "The public is divided on how Putin is handling relations with the EU, the U.S. and China.\nAbout",
+          "seconds": 1.749688600000809,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "90.",
+          "seconds": 2.3659323999891058,
+          "exact": false,
+          "relaxed": false
+        }
+      },
+      {
+        "index": 50,
+        "image_sha256": "7e5a4f85d7b36f975e3674e66bd78bdba84ea042f860c5b7c3533f9bbf3d9350",
+        "kind": 0,
+        "query": "What's the least popular game in the chart?",
+        "gold": [
+          "Simulation"
+        ],
+        "baseline": {
+          "prediction": "The most popular video game is strategy, with 62% of respondents saying they play it often or sometimes. The",
+          "seconds": 1.887421399995219,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "Simulation.",
+          "seconds": 3.0902081000094768,
+          "exact": true,
+          "relaxed": true
+        }
+      },
+      {
+        "index": 52,
+        "image_sha256": "27a49d651e76f08cd14706b7b5194bccf3a0334d38427d08953fc9d71d683161",
+        "kind": 0,
+        "query": "Does the light blue bar have smallest value which is 22?",
+        "gold": [
+          "Yes"
+        ],
+        "baseline": {
+          "prediction": "Chinese people are more likely than Americans to trust information about the coronavirus in general. About half of Chinese (58%)",
+          "seconds": 1.9329192000004696,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "Yes.",
+          "seconds": 2.7061956000106875,
+          "exact": true,
+          "relaxed": true
+        }
+      },
+      {
+        "index": 54,
+        "image_sha256": "29f329c98b5f3d1f9bc8fbeefe66818a14ca6a1393b803a79f0c30215b69de4d",
+        "kind": 0,
+        "query": "Is the color of 15% segment light green?",
+        "gold": [
+          "Yes"
+        ],
+        "baseline": {
+          "prediction": "The Germans are more likely than Americans to say that strong ties with Russia are more important to them than any other factor.",
+          "seconds": 1.7176976000046125,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "15% segment light green.",
+          "seconds": 2.392021299994667,
+          "exact": false,
+          "relaxed": false
+        }
+      },
+      {
+        "index": 56,
+        "image_sha256": "2cb7d467b78a3d5642d6e28eb14391fe8111b8ef5b2a6ab581c5d9cc70340504",
+        "kind": 0,
+        "query": "What political party has the highest rate of 'confirmed respondents'?",
+        "gold": [
+          "Democrat (scores 60 to 100)"
+        ],
+        "baseline": {
+          "prediction": "The RBS study found that the Republican-leaning party has a higher rate of full-time voters than the Democratic",
+          "seconds": 1.7003888000035658,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "Republican.",
+          "seconds": 2.7953553999977885,
+          "exact": false,
+          "relaxed": false
+        }
+      },
+      {
+        "index": 58,
+        "image_sha256": "d5e04182f8e269fa0aa2d986ef21afb772356c3a1804fb44408ea8b1be04df4c",
+        "kind": 0,
+        "query": "Which country is represented by brown color bar?",
+        "gold": [
+          "Libya"
+        ],
+        "baseline": {
+          "prediction": "Ecuador.",
+          "seconds": 0.9023643999971682,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "Ecuador.",
+          "seconds": 2.9423994999960996,
+          "exact": false,
+          "relaxed": false
+        }
+      },
+      {
+        "index": 1250,
+        "image_sha256": "c5f40c29a6c5bae15168ab92e8702ab42e536b284caa2227da93cf8cfe25c955",
+        "kind": 1,
+        "query": "How many stores did Saint Laurent operate in Western Europe in 2020?",
+        "gold": [
+          "47"
+        ],
+        "baseline": {
+          "prediction": "101",
+          "seconds": 1.023872299992945,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "47",
+          "seconds": 2.037828900007298,
+          "exact": true,
+          "relaxed": true
+        }
+      },
+      {
+        "index": 1251,
+        "image_sha256": "e4f1c12829f8db00d1e2b8da11195774b41d15f5787e6100e648abd7d15ee055",
+        "kind": 1,
+        "query": "In what year did online sales make up 6.8 percent of retail sales of jewelry, watches and accessories in Germany?",
+        "gold": [
+          "2013"
+        ],
+        "baseline": {
+          "prediction": "2013\n2018\n\nThe statistic shows the share of online sales of jewelry, watches",
+          "seconds": 1.715750700008357,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "2018",
+          "seconds": 1.9575299999996787,
+          "exact": false,
+          "relaxed": true
+        }
+      },
+      {
+        "index": 1254,
+        "image_sha256": "47ef0a4784388549be0f1f24f938ce6e93f5dd9855a41ff6736f992d98f25526",
+        "kind": 1,
+        "query": "How many companies were in Hungary's insurance market in 2013?",
+        "gold": [
+          "36"
+        ],
+        "baseline": {
+          "prediction": "36.",
+          "seconds": 1.0474010999896564,
+          "exact": true,
+          "relaxed": true
+        },
+        "ocr_context": {
+          "prediction": "39",
+          "seconds": 1.6644750999985263,
+          "exact": false,
+          "relaxed": false
+        }
+      },
+      {
+        "index": 1256,
+        "image_sha256": "962f42e1577f912016cd942d59bc30f4694500c990810c4b323cba5468464929",
+        "kind": 1,
+        "query": "How many drone strikes did the U.S. carry out in Somalia in 2019?",
+        "gold": [
+          "63"
+        ],
+        "baseline": {
+          "prediction": "14.",
+          "seconds": 0.9892294999881415,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "56.3",
+          "seconds": 1.906283500007703,
+          "exact": false,
+          "relaxed": false
+        }
+      },
+      {
+        "index": 1257,
+        "image_sha256": "e84c4b7542eae705fc52a73e613696451f50093d91d2137dc26eff6417a890a6",
+        "kind": 1,
+        "query": "In what year did both genders achieve their highest pass rates?",
+        "gold": [
+          "2011"
+        ],
+        "baseline": {
+          "prediction": "2010\n2011\n2012\n2013\n201",
+          "seconds": 1.8161076999967918,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "2019",
+          "seconds": 1.9515181000024313,
+          "exact": false,
+          "relaxed": true
+        }
+      },
+      {
+        "index": 1260,
+        "image_sha256": "e831fd6cc702d4477ca37eb2af38519f82af00f0d2cd536e4ff4542e03532a6e",
+        "kind": 1,
+        "query": "Who is predicted to have the highest gross profit margin?",
+        "gold": [
+          "Ted Baker"
+        ],
+        "baseline": {
+          "prediction": "58.6 percent\n\nThe statistic shows the distribution of the gross profit margin of the leading 10",
+          "seconds": 1.7189160999987507,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "58.",
+          "seconds": 1.7804178999940632,
+          "exact": false,
+          "relaxed": false
+        }
+      },
+      {
+        "index": 1261,
+        "image_sha256": "a715523617c2ee1247067ba95b4a68cdbd2881b1b84a4307f4a97ceb06a4a092",
+        "kind": 1,
+        "query": "How many of the civilians killed in the first six months of 2021 were Black?",
+        "gold": [
+          "74"
+        ],
+        "baseline": {
+          "prediction": "136.",
+          "seconds": 1.0386629999993602,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "457.",
+          "seconds": 1.7188409000082174,
+          "exact": false,
+          "relaxed": false
+        }
+      },
+      {
+        "index": 1262,
+        "image_sha256": "d7b3afe098a0591b3e075b45286d1b1ca2e59553b88c8e2415bc2329c4f50fe7",
+        "kind": 1,
+        "query": "How many journalists were murdered in 2020?",
+        "gold": [
+          "32"
+        ],
+        "baseline": {
+          "prediction": "11\nThe leading candidate for the position of media worker in the United Kingdom (UK) was a member of",
+          "seconds": 1.7666401000024052,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "11",
+          "seconds": 2.0588404000009177,
+          "exact": false,
+          "relaxed": false
+        }
+      },
+      {
+        "index": 1264,
+        "image_sha256": "c2b2839e4b94cfd58c95aea705904e2493fdce65ffb6bb92ac416f5bdb6eb403",
+        "kind": 1,
+        "query": "What new generation of mobile technology is forecast to gain market revenue in the coming years?",
+        "gold": [
+          "5G"
+        ],
+        "baseline": {
+          "prediction": "5G.",
+          "seconds": 1.007563899998786,
+          "exact": true,
+          "relaxed": true
+        },
+        "ocr_context": {
+          "prediction": "5G.",
+          "seconds": 1.9635644999943906,
+          "exact": true,
+          "relaxed": true
+        }
+      },
+      {
+        "index": 1266,
+        "image_sha256": "b04172a5077fda4f01b41ec43559c997bc1a47dc91de729438d54d362bae6c1b",
+        "kind": 1,
+        "query": "How many women in Russia were married in 2010?",
+        "gold": [
+          "524"
+        ],
+        "baseline": {
+          "prediction": "172.",
+          "seconds": 1.0280977000074927,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "172",
+          "seconds": 1.6712360000092303,
+          "exact": false,
+          "relaxed": false
+        }
+      },
+      {
+        "index": 1269,
+        "image_sha256": "32c5bcaf9d376f1c1b1699c748a682de321714316f3fb8363785b98d90902895",
+        "kind": 1,
+        "query": "What was the average number of applications per job posting on LinkedIn in the United States?",
+        "gold": [
+          "2.5"
+        ],
+        "baseline": {
+          "prediction": "2.1.",
+          "seconds": 1.0512638999935007,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "2.1",
+          "seconds": 1.791619299998274,
+          "exact": false,
+          "relaxed": false
+        }
+      },
+      {
+        "index": 1270,
+        "image_sha256": "89be4b96308b03b70f56b9d29c750266b2244f4b7b9937b93caa83d3256f0d9e",
+        "kind": 1,
+        "query": "How many Starwood Hotels & Resorts properties were in the Asia Pacific region in 2015?",
+        "gold": [
+          "317"
+        ],
+        "baseline": {
+          "prediction": "100.",
+          "seconds": 1.05825050000567,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "317",
+          "seconds": 1.9975357999937842,
+          "exact": true,
+          "relaxed": true
+        }
+      },
+      {
+        "index": 1271,
+        "image_sha256": "c6723f204e226f8373ee0d82016e7204dd607f62f235d5ca2bf39d63d82a66ab",
+        "kind": 1,
+        "query": "Which late night host had the highest favorability ratings?",
+        "gold": [
+          "Jimmy Fallon"
+        ],
+        "baseline": {
+          "prediction": "Jimmi Rankin.",
+          "seconds": 1.0828303000016604,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "Kimmel",
+          "seconds": 2.2888044999999693,
+          "exact": false,
+          "relaxed": false
+        }
+      },
+      {
+        "index": 1272,
+        "image_sha256": "f755f248f1e2bb00af45aa60354afe2a3045a564e837d76e3ded545b8d54ab61",
+        "kind": 1,
+        "query": "How many Swedish companies operated on the total market between 2011 and 2018?",
+        "gold": [
+          "315"
+        ],
+        "baseline": {
+          "prediction": "302",
+          "seconds": 1.0261707000026945,
+          "exact": false,
+          "relaxed": true
+        },
+        "ocr_context": {
+          "prediction": "347",
+          "seconds": 1.7113060999981826,
+          "exact": false,
+          "relaxed": false
+        }
+      },
+      {
+        "index": 1274,
+        "image_sha256": "b54f8463193c948213d3b421c5ad9af8b365fd47b8d81f3720b8f371c018e5f2",
+        "kind": 1,
+        "query": "What country had the highest percentage of collected PET plastics and bottles?",
+        "gold": [
+          "Germany"
+        ],
+        "baseline": {
+          "prediction": "Germany.",
+          "seconds": 0.9442320000089239,
+          "exact": true,
+          "relaxed": true
+        },
+        "ocr_context": {
+          "prediction": "Germany",
+          "seconds": 1.9239642999891657,
+          "exact": true,
+          "relaxed": true
+        }
+      },
+      {
+        "index": 1275,
+        "image_sha256": "0612c89adc5cabddcf6749f95649c453902aa8ad99e7b78a2cf42727f479fb30",
+        "kind": 1,
+        "query": "Which company accounted for 15.4 percent of the global WFE market in 2020?",
+        "gold": [
+          "ASML"
+        ],
+        "baseline": {
+          "prediction": "Applied Materials.",
+          "seconds": 0.972438400000101,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "Applied Materials.",
+          "seconds": 1.8722172999987379,
+          "exact": false,
+          "relaxed": false
+        }
+      },
+      {
+        "index": 1276,
+        "image_sha256": "e87c8e51e6400f1ed1bbe9940f57217c806e0f75e52d907eec81de84e4213a97",
+        "kind": 1,
+        "query": "How many restaurants were owned by Jack in the Box Inc. in 2020?",
+        "gold": [
+          "144"
+        ],
+        "baseline": {
+          "prediction": "2019\n1999\n2009\n2011\n201",
+          "seconds": 1.7810233000054723,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "144",
+          "seconds": 2.1204077000002144,
+          "exact": true,
+          "relaxed": true
+        }
+      },
+      {
+        "index": 1277,
+        "image_sha256": "6dc19ecfe9d0dd731ad8855e65b1aee42f238f978553e58199210b194dd5034c",
+        "kind": 1,
+        "query": "What is the most popular social media for women?",
+        "gold": [
+          "WhatsApp"
+        ],
+        "baseline": {
+          "prediction": "Pinterest was the most popular social media platform for women in the United States in 2019, with 2",
+          "seconds": 1.9238180999964243,
+          "exact": false,
+          "relaxed": false
+        },
+        "ocr_context": {
+          "prediction": "Pinterest.",
+          "seconds": 1.6780137000023387,
+          "exact": false,
+          "relaxed": false
+        }
+      }
+    ]
+  }
+}
