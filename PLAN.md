@@ -30,7 +30,7 @@ Status **complete (local baseline)** means the capability is implemented and exe
 | 24 | Matched clean, blur, noise, low-resolution and rotation experiments on actual CORD test receipts | Complete (local baseline) |
 | 25 | E0–E8 matched external receipt pilot, paired statistics, synthetic comparisons and failure analysis | Complete (local baseline) |
 | 26 | Actual offline MLflow SQLite tracking and registered model versions, integrity registry | Complete |
-| 27 | 45 local tests, security review and remediation, guarded CLI, pinned CI, tested wheel | Complete (local baseline; hosted CI verification tracked in STATUS.md) |
+| 27 | 45 local tests, security review and remediation, guarded CLI, pinned CI, tested wheel | Complete (local and hosted CI verified; see STATUS.md) |
 | 28 | Final technical report, research manuscript, PDFs, architecture, reproduction and security guides | Complete (local baseline; no peer review claimed) |
 
 ## Explicit scope limits

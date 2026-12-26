@@ -82,3 +82,5 @@ Final verification: 24/24 integration tests passed in 13.67 seconds, 221 dataset
 - 15 benchmark manifests, 265 hashed files, 25 pretrained files, 35 registry checks, 33 MLflow runs, 13 registered models. Initial repository commit 9ca3415 pushed to main at https://github.com/omkararmugam-glitch/VERIDOC-Multimodal-Document-Intelligence-Engine. Initial hosted job passed dependency installation and reached local test/build but wheel build failed because setuptools was absent; the next workflow explicitly installs setuptools and updates pip.
 - Pillow advisory upstream remains unfixed; see SECURITY.md. Paper manuscript and PDF intentionally unchanged and excluded from Git as requested.
 Follow-up local release verification: 45/45 tests passed in 14.96 seconds; wheel build and installed-target extraction passed.
+
+Hosted CI verified: GitHub Actions run 51966637660 for commit 42b8835 completed successfully, including dependency installation, tests, wheel build, installed-package smoke and the dependency audit with the documented Pillow exception. https://github.com/omkararmugam-glitch/VERIDOC-Multimodal-Document-Intelligence-Engine/actions/runs/51966637660
