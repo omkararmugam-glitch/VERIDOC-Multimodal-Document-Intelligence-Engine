@@ -1,0 +1,139 @@
+{
+  "created_utc": "2026-12-25T20:24:12.420566+00:00",
+  "models": [
+    {
+      "name": "field-model-v1.json",
+      "artifact": "models/field-model-v1.json",
+      "sha256": "441959f1ff1e2a0af0d6e0ce905fcd1c17aea05714b8009149ef87aebbb3689c",
+      "bytes": 28381,
+      "evaluation": "models/field-model-evaluation.json",
+      "evaluation_sha256": "18b9bd25bf86d438c83b2019ec9d98b9b68f56730ff7c3e0df44696ffd3d5db0"
+    },
+    {
+      "name": "field-model-v2.json",
+      "artifact": "models/field-model-v2.json",
+      "sha256": "d1886afe3c5ade74a212699f027d0d820e3209bd6eac696513db8ad72e3e2f54",
+      "bytes": 290306,
+      "evaluation": "models/multidomain-evaluation.json",
+      "evaluation_sha256": "0d9a96b99312d8d9917f83ad1fd698928cd58d0ac94d5795c20123ed28a7b8e3"
+    },
+    {
+      "name": "field-model-domain-v2.json",
+      "artifact": "models/field-model-domain-v2.json",
+      "sha256": "846a4f0279a67a366e040aba62472c9b7e68cc482913a0be05bba1750584e169",
+      "bytes": 290723,
+      "evaluation": "results/domain-experiment.json",
+      "evaluation_sha256": "ca21fd0449230caa87c3f82a9fbe7b931ef9c3f3830f6d728d3450a75950bfc7"
+    },
+    {
+      "name": "document-model-v1.json",
+      "artifact": "models/document-model-v1.json",
+      "sha256": "1644ce55497de8a42975d63827e9f078f09107cbdb67f8ae2a465012ba86a176",
+      "bytes": 58665,
+      "evaluation": "models/multidomain-evaluation.json",
+      "evaluation_sha256": "0d9a96b99312d8d9917f83ad1fd698928cd58d0ac94d5795c20123ed28a7b8e3"
+    },
+    {
+      "name": "document-text-v1.json",
+      "artifact": "models/document-text-v1.json",
+      "sha256": "c84f95bd14b9b736864621bbbb81091a777c51669bc7b8f29fbe20e3ccca9d78",
+      "bytes": 57943,
+      "evaluation": "models/multidomain-evaluation.json",
+      "evaluation_sha256": "0d9a96b99312d8d9917f83ad1fd698928cd58d0ac94d5795c20123ed28a7b8e3"
+    },
+    {
+      "name": "handwritten-digit-v1.json",
+      "artifact": "models/handwritten-digit-v1.json",
+      "sha256": "63a6189b465c1c93ffc511dc3b1dde5013e5cc3aadff590896ae8c35807b9a3b",
+      "bytes": 13399,
+      "evaluation": "models/handwritten-digit-evaluation.json",
+      "evaluation_sha256": "d9231b3b9f04e03c413da422c66ad846cd9ea85e583668a5f0f88d6669923961"
+    },
+    {
+      "name": "receipt-total-v1.json",
+      "artifact": "models/receipt-total-v1.json",
+      "sha256": "eeef53ca0f8eca5813ecedbf0709808ee0fe699ed377f5638a68540ed71728aa",
+      "bytes": 524,
+      "evaluation": "results/external-experiment.json",
+      "evaluation_sha256": "578f83a3454a34160cb2098ef75eda027db003961bc91e815844c80f85127e79"
+    },
+    {
+      "name": "receipt-total-rapid-v1.json",
+      "artifact": "models/receipt-total-rapid-v1.json",
+      "sha256": "c255b4a939dcba8eaff955387516ccea1f0ef504108de42abc7452b14090116c",
+      "bytes": 561,
+      "evaluation": "results/external-rapid-experiment.json",
+      "evaluation_sha256": "a29483c117ee2dee19ee40ce56b3b92227f288bdbc42295a5a4f37eb2b8f70d8"
+    },
+    {
+      "name": "document-model-v2.json",
+      "artifact": "models/document-model-v2.json",
+      "sha256": "c396a96835529209effccef115801cc8f102526f20795ca259bf4b1f0233e546",
+      "bytes": 262101,
+      "evaluation": "results/real-classification-experiment.json",
+      "evaluation_sha256": "a3a48f4c912a5274b7cf18bc66d7ea4584f475b20625dc03183dbd340f73d92e"
+    },
+    {
+      "name": "texture-anomaly-v1.json",
+      "artifact": "models/texture-anomaly-v1.json",
+      "sha256": "b01bfe74d556a38cd7279a3c53af5d50bb50a4ddeb22dee66a89f30bbad3e2b7",
+      "bytes": 238,
+      "evaluation": "results/texture-anomaly-experiment.json",
+      "evaluation_sha256": "c9b63d69d5641a47715384969ae802f3af11b6b467b9ced58f3d40039a4467bd"
+    }
+  ],
+  "manifests": [
+    {
+      "path": "datasets/advanced-audit-v1/manifest.json",
+      "sha256": "da7b953f748b44fe906f1f6b709798ad9f5635353b880f4d8b9a39db2a41b691"
+    },
+    {
+      "path": "datasets/chartqa-external/manifest.json",
+      "sha256": "9f4a1670a4ddcb56f967e29399287d14b08e1505fcfeb9d1031adcd42e4edee8"
+    },
+    {
+      "path": "datasets/cord-v2-external/manifest.json",
+      "sha256": "53c7b7534b19f6d71015d1a3bd918138867fa81e23030b7939423475a1a5eb43"
+    },
+    {
+      "path": "datasets/field-model-v1/manifest.json",
+      "sha256": "4aebcfa5af566c324bd3556eb39bf4d457a6dca0f915639c9bd10373fa134acd"
+    },
+    {
+      "path": "datasets/geometry-v1/manifest.json",
+      "sha256": "e3f659ec68d23e54582bd596e7116db12756b0001cc74e35f74f405c1df8759d"
+    },
+    {
+      "path": "datasets/handwritten-lines-v1/manifest.json",
+      "sha256": "ff444850f2cce5f3f2130ca13470af9eb61029dfa6883a02ad461ed0d2f7e3c0"
+    },
+    {
+      "path": "datasets/multidomain-v1/manifest.json",
+      "sha256": "089cbff30542561002a770e54dde7281c25552dff03176d2182f09724e78a2dd"
+    },
+    {
+      "path": "datasets/multipage-v1/manifest.json",
+      "sha256": "b9c1ce04c9f1983f258b959330c1ecd6edbddf8ff5ef664535f0b9800be3844c"
+    },
+    {
+      "path": "datasets/orientation-v1/manifest.json",
+      "sha256": "e4eaa2667930e2f4074467714920605a55a31075dba457cc54cd0c6569a504ef"
+    },
+    {
+      "path": "datasets/perception-v1/manifest.json",
+      "sha256": "d28324442f995991aa80ac2e3888ee84b3edf3d7f5396908d22a68c669423a10"
+    },
+    {
+      "path": "datasets/table-transformer-v1/manifest.json",
+      "sha256": "19d94e52345a4d498892e47fbb1f6b4ef8005999e9e8cbc9abbede9a545abe62"
+    },
+    {
+      "path": "datasets/veridoc-bench-v1/laptop/manifest.json",
+      "sha256": "fd85d65b74a14d53be8aad85cc9330c444c2085b613478751dcabb046a6d7fa5"
+    },
+    {
+      "path": "datasets/veridoc-bench-v1/smoke/manifest.json",
+      "sha256": "3884cff99562d1e0d462e4fb1c064c53f94dae0bb1801c3e88e1ae7fcee54cee"
+    }
+  ]
+}

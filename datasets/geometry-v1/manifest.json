@@ -1,0 +1,133 @@
+{
+  "provenance": "Original synthetic geometry documents",
+  "records": [
+    {
+      "path": "layout-0.pdf",
+      "sha256": "2dcf1b723bc69bbca7bc6adc553e92ee24fc24518de6f0b82fe8127f071c8618",
+      "truth": [
+        "Left section 0 item 0",
+        "Left section 1 item 0",
+        "Left section 2 item 0",
+        "Right section 0 item 0",
+        "Right section 1 item 0",
+        "Right section 2 item 0"
+      ],
+      "source": "native"
+    },
+    {
+      "path": "layout-1.pdf",
+      "sha256": "c25787e805a7c17897899387cc2af10fb06040d9d3fed1fc893acf9261ff56cf",
+      "truth": [
+        "Left section 0 item 1",
+        "Left section 1 item 1",
+        "Left section 2 item 1",
+        "Right section 0 item 1",
+        "Right section 1 item 1",
+        "Right section 2 item 1"
+      ],
+      "source": "native"
+    },
+    {
+      "path": "layout-2.pdf",
+      "sha256": "6f78c7e0e445a5a797b2ca15d7ec2f66582832bb9a94ed3a1070082d49258a31",
+      "truth": [
+        "Left section 0 item 2",
+        "Left section 1 item 2",
+        "Left section 2 item 2",
+        "Right section 0 item 2",
+        "Right section 1 item 2",
+        "Right section 2 item 2"
+      ],
+      "source": "native"
+    },
+    {
+      "path": "layout-3.pdf",
+      "sha256": "2b1aa6fe2afaa477f605eb48a31d5240e92eaeb5fe8e09545274ee0ab8991c65",
+      "truth": [
+        "Left section 0 item 3",
+        "Left section 1 item 3",
+        "Left section 2 item 3",
+        "Right section 0 item 3",
+        "Right section 1 item 3",
+        "Right section 2 item 3"
+      ],
+      "source": "scanned"
+    },
+    {
+      "path": "layout-4.pdf",
+      "sha256": "cc1053434c2f43b5ee3f34a6af6f5e8e6cdb1edb19806c26173bdb0d60aeb5c2",
+      "truth": [
+        "Left section 0 item 4",
+        "Left section 1 item 4",
+        "Left section 2 item 4",
+        "Right section 0 item 4",
+        "Right section 1 item 4",
+        "Right section 2 item 4"
+      ],
+      "source": "scanned"
+    },
+    {
+      "path": "layout-5.pdf",
+      "sha256": "1ed80b60b9c00491eba441f9ff15e10224643148c9430eaa3a9a9124cf15a947",
+      "truth": [
+        "Left section 0 item 5",
+        "Left section 1 item 5",
+        "Left section 2 item 5",
+        "Right section 0 item 5",
+        "Right section 1 item 5",
+        "Right section 2 item 5"
+      ],
+      "source": "scanned"
+    },
+    {
+      "path": "skew--8.png",
+      "sha256": "5ab3e7ac36c5307ebe485ca41611d4361807bdcf9917cc3a630451cc0f25bdfe",
+      "truth": [
+        "Invoice ID: VD-12345",
+        "Date: 2026-12-26",
+        "Total: 123.45"
+      ],
+      "rotation": -8
+    },
+    {
+      "path": "skew--4.png",
+      "sha256": "5f2b0d3cfd001e081ac910aaecb87fdee377cf40c8ad956a8f803bc9735ba329",
+      "truth": [
+        "Invoice ID: VD-12345",
+        "Date: 2026-12-26",
+        "Total: 123.45"
+      ],
+      "rotation": -4
+    },
+    {
+      "path": "skew-0.png",
+      "sha256": "cf5f0f82fb8b7ca2174e65f56ee0addba931715129cb404a21ed1fc8af66a6c7",
+      "truth": [
+        "Invoice ID: VD-12345",
+        "Date: 2026-12-26",
+        "Total: 123.45"
+      ],
+      "rotation": 0
+    },
+    {
+      "path": "skew-4.png",
+      "sha256": "1a6af330d63c24321a8f853306133415b790704fd62d3331a38c5a6c77a49696",
+      "truth": [
+        "Invoice ID: VD-12345",
+        "Date: 2026-12-26",
+        "Total: 123.45"
+      ],
+      "rotation": 4
+    },
+    {
+      "path": "skew-8.png",
+      "sha256": "7c92dceb9320dd59f7339c611802cd73175a2978a68171c64382d24793c70911",
+      "truth": [
+        "Invoice ID: VD-12345",
+        "Date: 2026-12-26",
+        "Total: 123.45"
+      ],
+      "rotation": 8
+    }
+  ]
+}

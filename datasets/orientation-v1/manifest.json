@@ -1,0 +1,45 @@
+{
+  "provenance": "Original synthetic rotated invoice",
+  "records": [
+    {
+      "path": "rotation-0.png",
+      "rotation": 0,
+      "truth": [
+        "Invoice Number: IN-02345",
+        "Billing Date: 2026-12-27",
+        "Total Amount: 315.50"
+      ],
+      "sha256": "96151e45f05294a65d27740f6a4138587e6dc22d9f2a4e7d99d8c743054b6e8c"
+    },
+    {
+      "path": "rotation-90.png",
+      "rotation": 90,
+      "truth": [
+        "Invoice Number: IN-02345",
+        "Billing Date: 2026-12-27",
+        "Total Amount: 315.50"
+      ],
+      "sha256": "518cf2c29a4f809dfc3625b2b601ab94dee4b214d601a05e44cf9b45db3f7ab5"
+    },
+    {
+      "path": "rotation-180.png",
+      "rotation": 180,
+      "truth": [
+        "Invoice Number: IN-02345",
+        "Billing Date: 2026-12-27",
+        "Total Amount: 315.50"
+      ],
+      "sha256": "5426b141be378fad69d9a5f7d5c9a22fdb709f46897ac53100d0d9aa51027d10"
+    },
+    {
+      "path": "rotation-270.png",
+      "rotation": 270,
+      "truth": [
+        "Invoice Number: IN-02345",
+        "Billing Date: 2026-12-27",
+        "Total Amount: 315.50"
+      ],
+      "sha256": "da6a188ec650a79a09f403b922e955e29389ca30e712a3395d92d554f15d3f47"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "source": "datasets/field-model-v1/test-2-0.png",
+  "pages": [
+    {
+      "page": 1,
+      "width": 900,
+      "height": 320,
+      "quality": {
+        "contrast": 39.631996154785156,
+        "blur_score": 2062.63916015625,
+        "noise_score": 0.0
+      },
+      "method": "windows_ocr",
+      "lines": [
+        {
+          "text": "Total Payable: 1060.41",
+          "bbox": [
+            54,
+            31,
+            380,
+            60
+          ]
+        },
+        {
+          "text": "Customer: 51",
+          "bbox": [
+            55,
+            98,
+            242,
+            121
+          ]
+        },
+        {
+          "text": "Invoice Reference: VD-70515",
+          "bbox": [
+            57,
+            165,
+            476,
+            188
+          ]
+        },
+        {
+          "text": "Issue Day: 2026-04-15",
+          "bbox": [
+            57,
+            232,
+            380,
+            261
+          ]
+        }
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "key": "total",
+      "value": "1060.41",
+      "page": 1,
+      "bbox": [
+        54,
+        31,
+        380,
+        60
+      ],
+      "evidence": "Total Payable: 1060.41",
+      "confidence": 0.9998730811603955
+    },
+    {
+      "key": "date",
+      "value": "2026-04-15",
+      "page": 1,
+      "bbox": [
+        57,
+        232,
+        380,
+        261
+      ],
+      "evidence": "Issue Day: 2026-04-15",
+      "confidence": 0.990722832363465
+    },
+    {
+      "key": "invoice id",
+      "value": "VD-70515",
+      "page": 1,
+      "bbox": [
+        57,
+        165,
+        476,
+        188
+      ],
+      "evidence": "Invoice Reference: VD-70515",
+      "confidence": null
+    }
+  ],
+  "review": [],
+  "classification": "invoice",
+  "review_history": [
+    {
+      "action": "accept",
+      "original": {
+        "key": "invoice id",
+        "value": "VD-70515",
+        "page": 1,
+        "bbox": [
+          57,
+          165,
+          476,
+          188
+        ],
+        "evidence": "Invoice Reference: VD-70515",
+        "confidence": 0.6219216275372587,
+        "reason": "uncertain_model_prediction"
+      },
+      "key": null,
+      "value": null
+    }
+  ]
+}

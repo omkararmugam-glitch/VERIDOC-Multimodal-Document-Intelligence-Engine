@@ -1,0 +1,160 @@
+{
+  "E3_layout": {
+    "row_order_error": 0.6666666666666666,
+    "column_order_error": 0.0
+  },
+  "E6_verification": {
+    "injected": 32,
+    "detected": 32,
+    "clean_issues": 0
+  },
+  "E7_routing": {
+    "fixed_ocr": {
+      "mean_seconds": 0.7267743000005188,
+      "mean_order_error": 0.0
+    },
+    "resource_route": {
+      "mean_seconds": 0.40610053333330143,
+      "mean_order_error": 0.0
+    }
+  },
+  "review": {
+    "queued": 4,
+    "correct_candidates": 4,
+    "test_candidates": 48
+  },
+  "deskew": {
+    "raw_cer": 0.011764705882352941,
+    "auto_cer": 0.011764705882352941
+  },
+  "rows": [
+    {
+      "document": "layout-0.pdf",
+      "route": "fixed_ocr",
+      "method": "windows_ocr",
+      "seconds": 0.8769724000012502,
+      "layout_order_error": 0.0,
+      "row_order_error": 0.6666666666666666
+    },
+    {
+      "document": "layout-0.pdf",
+      "route": "resource_route",
+      "method": "native",
+      "seconds": 0.13433190000068862,
+      "layout_order_error": 0.0,
+      "row_order_error": 0.6666666666666666
+    },
+    {
+      "document": "layout-1.pdf",
+      "route": "fixed_ocr",
+      "method": "windows_ocr",
+      "seconds": 0.7145907999984047,
+      "layout_order_error": 0.0,
+      "row_order_error": 0.6666666666666666
+    },
+    {
+      "document": "layout-1.pdf",
+      "route": "resource_route",
+      "method": "native",
+      "seconds": 0.08985720000055153,
+      "layout_order_error": 0.0,
+      "row_order_error": 0.6666666666666666
+    },
+    {
+      "document": "layout-2.pdf",
+      "route": "fixed_ocr",
+      "method": "windows_ocr",
+      "seconds": 0.6674094000009063,
+      "layout_order_error": 0.0,
+      "row_order_error": 0.6666666666666666
+    },
+    {
+      "document": "layout-2.pdf",
+      "route": "resource_route",
+      "method": "native",
+      "seconds": 0.10660339999958524,
+      "layout_order_error": 0.0,
+      "row_order_error": 0.6666666666666666
+    },
+    {
+      "document": "layout-3.pdf",
+      "route": "fixed_ocr",
+      "method": "windows_ocr",
+      "seconds": 0.6997956999985036,
+      "layout_order_error": 0.0,
+      "row_order_error": 0.6666666666666666
+    },
+    {
+      "document": "layout-3.pdf",
+      "route": "resource_route",
+      "method": "windows_ocr",
+      "seconds": 0.7465651999991678,
+      "layout_order_error": 0.0,
+      "row_order_error": 0.6666666666666666
+    },
+    {
+      "document": "layout-4.pdf",
+      "route": "fixed_ocr",
+      "method": "windows_ocr",
+      "seconds": 0.7318536000020686,
+      "layout_order_error": 0.0,
+      "row_order_error": 0.6666666666666666
+    },
+    {
+      "document": "layout-4.pdf",
+      "route": "resource_route",
+      "method": "windows_ocr",
+      "seconds": 0.7424155000007886,
+      "layout_order_error": 0.0,
+      "row_order_error": 0.6666666666666666
+    },
+    {
+      "document": "layout-5.pdf",
+      "route": "fixed_ocr",
+      "method": "windows_ocr",
+      "seconds": 0.6700239000019792,
+      "layout_order_error": 0.0,
+      "row_order_error": 0.6666666666666666
+    },
+    {
+      "document": "layout-5.pdf",
+      "route": "resource_route",
+      "method": "windows_ocr",
+      "seconds": 0.6168299999990268,
+      "layout_order_error": 0.0,
+      "row_order_error": 0.6666666666666666
+    }
+  ],
+  "skew_rows": [
+    {
+      "rotation": -8,
+      "estimated_correction": 8.0,
+      "raw_cer": 0.0196078431372549,
+      "auto_cer": 0.0
+    },
+    {
+      "rotation": -4,
+      "estimated_correction": 4.0,
+      "raw_cer": 0.0,
+      "auto_cer": 0.0196078431372549
+    },
+    {
+      "rotation": 0,
+      "estimated_correction": 0.0,
+      "raw_cer": 0.0,
+      "auto_cer": 0.0
+    },
+    {
+      "rotation": 4,
+      "estimated_correction": -4.0,
+      "raw_cer": 0.0196078431372549,
+      "auto_cer": 0.0196078431372549
+    },
+    {
+      "rotation": 8,
+      "estimated_correction": -8.0,
+      "raw_cer": 0.0196078431372549,
+      "auto_cer": 0.0196078431372549
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "source": "datasets/handwritten-lines-v1/handwritten-page.png",
+  "pages": [
+    {
+      "page": 1,
+      "width": 360,
+      "height": 240,
+      "quality": {
+        "contrast": 64.107666015625,
+        "blur_score": 335.9114685058594,
+        "noise_score": 0.0,
+        "skew_correction_degrees": 0.0,
+        "foreground_fraction": 0.1365162037037037
+      },
+      "method": "trocr",
+      "deskew_degrees": 0.0,
+      "columns": 1,
+      "complexity": "simple",
+      "lines": [
+        {
+          "text": "? # 7 6",
+          "bbox": [
+            26,
+            16,
+            317,
+            84
+          ]
+        },
+        {
+          "text": "86 & 5",
+          "bbox": [
+            29,
+            136,
+            317,
+            204
+          ]
+        }
+      ]
+    }
+  ],
+  "fields": [],
+  "review": [],
+  "classification": "unknown"
+}

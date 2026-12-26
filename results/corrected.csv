@@ -1,0 +1,4 @@
+key,value,page,bbox,evidence,confidence
+total,1060.41,1,"[54, 31, 380, 60]",Total Payable: 1060.41,0.9998730811603955
+date,2026-04-15,1,"[57, 232, 380, 261]",Issue Day: 2026-04-15,0.990722832363465
+invoice id,VD-70515,1,"[57, 165, 476, 188]",Invoice Reference: VD-70515,

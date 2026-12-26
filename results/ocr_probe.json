@@ -1,0 +1,44 @@
+{
+  "source": "results/ocr_probe.png",
+  "pages": [
+    {
+      "page": 1,
+      "width": 800,
+      "height": 200,
+      "quality": {
+        "contrast": 31.853734970092773,
+        "blur_score": 1000.542724609375,
+        "noise_score": 0.0
+      },
+      "method": "windows_ocr",
+      "lines": [
+        {
+          "text": "Invoice total: 123.45",
+          "bbox": [
+            23,
+            48,
+            374,
+            77
+          ]
+        }
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "key": "invoice total",
+      "value": "123.45",
+      "page": 1,
+      "bbox": [
+        23,
+        48,
+        374,
+        77
+      ],
+      "evidence": "Invoice total: 123.45",
+      "confidence": null
+    }
+  ],
+  "review": [],
+  "classification": "invoice"
+}

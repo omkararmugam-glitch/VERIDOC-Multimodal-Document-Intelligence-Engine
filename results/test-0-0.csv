@@ -1,0 +1,4 @@
+key,value,page,bbox,evidence,confidence
+date,2026-03-12,1,"[33, 98, 495, 121]",Invoice Issued Date: 2026-03-12,0.9999946051727562
+total,1984.44,1,"[32, 165, 315, 188]",Final Total: 1984.44,0.9999849378444535
+invoice id,VD-38043,1,"[33, 232, 380, 255]",Invoice Code: VD-38043,0.9995874764763674

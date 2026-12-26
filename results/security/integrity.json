@@ -1,0 +1,10 @@
+{
+  "dataset_manifests": 13,
+  "dataset_files": 221,
+  "pretrained_manifests": 3,
+  "pretrained_files": 25,
+  "registry_checks": 33,
+  "mlflow_runs": 29,
+  "registered_models": 13,
+  "verified": true
+}

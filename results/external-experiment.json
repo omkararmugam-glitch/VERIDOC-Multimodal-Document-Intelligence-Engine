@@ -1,0 +1,668 @@
+{
+  "cord": {
+    "train_receipts": 16,
+    "calibration_receipts": 8,
+    "test_receipts": 12,
+    "candidate_count": 81,
+    "threshold": 0.32,
+    "summary": {
+      "E0": {
+        "exact_match": 0.0,
+        "coverage": 0.08333333333333333,
+        "accepted_accuracy": 0.0,
+        "unsupported_rate": 0.0,
+        "mean_component_seconds": 0.5484749416664272
+      },
+      "E1": {
+        "exact_match": 0.0,
+        "coverage": 0.0,
+        "accepted_accuracy": 0.0,
+        "unsupported_rate": 0.0,
+        "mean_component_seconds": 0.6323005250002703
+      },
+      "E2": {
+        "exact_match": 0.0,
+        "coverage": 0.08333333333333333,
+        "accepted_accuracy": 0.0,
+        "unsupported_rate": 0.0,
+        "mean_component_seconds": 0.6652026250006505
+      },
+      "E3": {
+        "exact_match": 0.16666666666666666,
+        "coverage": 0.75,
+        "accepted_accuracy": 0.2222222222222222,
+        "unsupported_rate": 0.0,
+        "mean_component_seconds": 0.5484749416664272
+      },
+      "E4": {
+        "exact_match": 0.5833333333333334,
+        "coverage": 0.8333333333333334,
+        "accepted_accuracy": 0.7,
+        "unsupported_rate": 0.9,
+        "mean_component_seconds": 1.199873316666223
+      },
+      "E5": {
+        "exact_match": 0.08333333333333333,
+        "coverage": 0.08333333333333333,
+        "accepted_accuracy": 1.0,
+        "unsupported_rate": 0.0,
+        "mean_component_seconds": 1.7483482583326502
+      },
+      "E6": {
+        "exact_match": 0.08333333333333333,
+        "coverage": 0.08333333333333333,
+        "accepted_accuracy": 1.0,
+        "unsupported_rate": 0.0,
+        "mean_component_seconds": 1.7483482583326502
+      },
+      "E7": {
+        "exact_match": 0.5,
+        "coverage": 1.0,
+        "accepted_accuracy": 0.5,
+        "unsupported_rate": 0.5,
+        "mean_component_seconds": 1.1426696833329213
+      },
+      "E8": {
+        "exact_match": 0.16666666666666666,
+        "coverage": 0.5,
+        "accepted_accuracy": 0.3333333333333333,
+        "unsupported_rate": 0.0,
+        "mean_component_seconds": 1.1426696833329213
+      }
+    },
+    "records": [
+      {
+        "id": 0,
+        "gold": "60000",
+        "raw_gold": "60.000",
+        "ranked": {
+          "value": "50000",
+          "text": "50.000",
+          "bbox": [
+            320,
+            586,
+            362,
+            601
+          ],
+          "features": {
+            "total": 0.0,
+            "row_total": 0.0,
+            "subtotal": 0.0,
+            "cash": 0.0,
+            "tax": 0.0,
+            "end": 1.0,
+            "digits": 0.5,
+            "y": 0.9274691358024691,
+            "right": 0.8379629629629629,
+            "amount_format": 1.0
+          },
+          "raw": "50.000",
+          "confidence": 0.6590441368359227
+        },
+        "visual": {
+          "proposal": "2.000",
+          "seconds": 1.1601467000000412,
+          "status": "unverified_visual_proposal"
+        },
+        "visual_evidence": null,
+        "predictions": {
+          "E0": "0",
+          "E1": null,
+          "E2": "0",
+          "E3": "50000",
+          "E4": "2000",
+          "E5": null,
+          "E6": null,
+          "E7": "50000",
+          "E8": "50000"
+        },
+        "review": false
+      },
+      {
+        "id": 1,
+        "gold": "91000",
+        "raw_gold": "91000",
+        "ranked": {
+          "value": "46000",
+          "text": "46000",
+          "bbox": [
+            683,
+            727,
+            821,
+            763
+          ],
+          "features": {
+            "total": 0.0,
+            "row_total": 0.0,
+            "subtotal": 0.0,
+            "cash": 0.0,
+            "tax": 0.0,
+            "end": 1.0,
+            "digits": 0.5,
+            "y": 0.59609375,
+            "right": 0.8552083333333333,
+            "amount_format": 0.0
+          },
+          "raw": "46000",
+          "confidence": 0.15695829873642136
+        },
+        "visual": {
+          "proposal": "91000",
+          "seconds": 1.0717383999981394,
+          "status": "unverified_visual_proposal"
+        },
+        "visual_evidence": null,
+        "predictions": {
+          "E0": null,
+          "E1": null,
+          "E2": null,
+          "E3": "46000",
+          "E4": "91000",
+          "E5": null,
+          "E6": null,
+          "E7": "91000",
+          "E8": null
+        },
+        "review": true
+      },
+      {
+        "id": 2,
+        "gold": "28000",
+        "raw_gold": "28,000",
+        "ranked": {
+          "value": "20000",
+          "text": "20,000",
+          "bbox": [
+            684,
+            766,
+            750,
+            789
+          ],
+          "features": {
+            "total": 0.0,
+            "row_total": 0.0,
+            "subtotal": 0.0,
+            "cash": 0.0,
+            "tax": 0.0,
+            "end": 1.0,
+            "digits": 0.5,
+            "y": 0.6087962962962963,
+            "right": 0.8680555555555556,
+            "amount_format": 1.0
+          },
+          "raw": "20,000",
+          "confidence": 0.6494270670614841
+        },
+        "visual": {
+          "proposal": "2400 \n- 2800 \n-",
+          "seconds": 1.4289806999986467,
+          "status": "unverified_visual_proposal"
+        },
+        "visual_evidence": null,
+        "predictions": {
+          "E0": null,
+          "E1": null,
+          "E2": null,
+          "E3": "20000",
+          "E4": null,
+          "E5": null,
+          "E6": null,
+          "E7": "20000",
+          "E8": "20000"
+        },
+        "review": false
+      },
+      {
+        "id": 3,
+        "gold": "11000",
+        "raw_gold": "11,000",
+        "ranked": {
+          "value": "11",
+          "text": "11 ,ooo",
+          "bbox": [
+            579,
+            814,
+            676,
+            849
+          ],
+          "features": {
+            "total": 0.0,
+            "row_total": 1.0,
+            "subtotal": 0.0,
+            "cash": 0.0,
+            "tax": 0.0,
+            "end": 0.0,
+            "digits": 0.2,
+            "y": 0.6550925925925926,
+            "right": 0.7824074074074074,
+            "amount_format": 0.0
+          },
+          "raw": "11",
+          "confidence": 0.16876923925931897
+        },
+        "visual": {
+          "proposal": "The final total amount on this receipt is $11,000.",
+          "seconds": 1.4121298999998544,
+          "status": "unverified_visual_proposal"
+        },
+        "visual_evidence": null,
+        "predictions": {
+          "E0": null,
+          "E1": null,
+          "E2": null,
+          "E3": "11",
+          "E4": "11000",
+          "E5": null,
+          "E6": null,
+          "E7": "11000",
+          "E8": null
+        },
+        "review": true
+      },
+      {
+        "id": 4,
+        "gold": "174600",
+        "raw_gold": "174,600",
+        "ranked": null,
+        "visual": {
+          "proposal": "174,000",
+          "seconds": 1.130323800000042,
+          "status": "unverified_visual_proposal"
+        },
+        "visual_evidence": null,
+        "predictions": {
+          "E0": null,
+          "E1": null,
+          "E2": null,
+          "E3": null,
+          "E4": "174000",
+          "E5": null,
+          "E6": null,
+          "E7": "174000",
+          "E8": null
+        },
+        "review": true
+      },
+      {
+        "id": 5,
+        "gold": "31000",
+        "raw_gold": "31.000",
+        "ranked": {
+          "value": "28182",
+          "text": "28.182",
+          "bbox": [
+            1630.5,
+            2034.89,
+            1830.42,
+            2095.51
+          ],
+          "features": {
+            "total": 0.0,
+            "row_total": 0.0,
+            "subtotal": 0.0,
+            "cash": 0.0,
+            "tax": 0.0,
+            "end": 1.0,
+            "digits": 0.5,
+            "y": 0.51159912109375,
+            "right": 0.794453125,
+            "amount_format": 1.0
+          },
+          "raw": "28.182",
+          "confidence": 0.6448370658934577
+        },
+        "visual": {
+          "proposal": "31.000",
+          "seconds": 1.1167480000003707,
+          "status": "unverified_visual_proposal"
+        },
+        "visual_evidence": null,
+        "predictions": {
+          "E0": null,
+          "E1": null,
+          "E2": null,
+          "E3": "28182",
+          "E4": "31000",
+          "E5": null,
+          "E6": null,
+          "E7": "28182",
+          "E8": "28182"
+        },
+        "review": false
+      },
+      {
+        "id": 6,
+        "gold": "46000",
+        "raw_gold": "46,000",
+        "ranked": {
+          "value": "13000",
+          "text": "13,000",
+          "bbox": [
+            652,
+            575,
+            750,
+            610
+          ],
+          "features": {
+            "total": 0.0,
+            "row_total": 0.0,
+            "subtotal": 0.0,
+            "cash": 0.0,
+            "tax": 0.0,
+            "end": 1.0,
+            "digits": 0.5,
+            "y": 0.470679012345679,
+            "right": 0.8680555555555556,
+            "amount_format": 1.0
+          },
+          "raw": "13,000",
+          "confidence": 0.6449630127213744
+        },
+        "visual": {
+          "proposal": "46000",
+          "seconds": 1.063173899998219,
+          "status": "unverified_visual_proposal"
+        },
+        "visual_evidence": null,
+        "predictions": {
+          "E0": null,
+          "E1": null,
+          "E2": null,
+          "E3": "13000",
+          "E4": "46000",
+          "E5": null,
+          "E6": null,
+          "E7": "13000",
+          "E8": "13000"
+        },
+        "review": false
+      },
+      {
+        "id": 7,
+        "gold": "111000",
+        "raw_gold": "111,000",
+        "ranked": null,
+        "visual": {
+          "proposal": "111,000",
+          "seconds": 1.137304399999266,
+          "status": "unverified_visual_proposal"
+        },
+        "visual_evidence": null,
+        "predictions": {
+          "E0": null,
+          "E1": null,
+          "E2": null,
+          "E3": null,
+          "E4": "111000",
+          "E5": null,
+          "E6": null,
+          "E7": "111000",
+          "E8": null
+        },
+        "review": true
+      },
+      {
+        "id": 8,
+        "gold": "50000",
+        "raw_gold": "50,000",
+        "ranked": {
+          "value": "50000",
+          "text": "50,000",
+          "bbox": [
+            719,
+            909,
+            854,
+            949
+          ],
+          "features": {
+            "total": 0.0,
+            "row_total": 1.0,
+            "subtotal": 0.0,
+            "cash": 0.0,
+            "tax": 0.0,
+            "end": 1.0,
+            "digits": 0.5,
+            "y": 0.7322530864197531,
+            "right": 0.9884259259259259,
+            "amount_format": 1.0
+          },
+          "raw": "50,000",
+          "confidence": 0.841794252278669
+        },
+        "visual": {
+          "proposal": "50,000",
+          "seconds": 1.0883639999992738,
+          "status": "unverified_visual_proposal"
+        },
+        "visual_evidence": {
+          "value": "50000",
+          "text": "50,000",
+          "bbox": [
+            719,
+            909,
+            854,
+            949
+          ],
+          "features": {
+            "total": 0.0,
+            "row_total": 1.0,
+            "subtotal": 0.0,
+            "cash": 0.0,
+            "tax": 0.0,
+            "end": 1.0,
+            "digits": 0.5,
+            "y": 0.7322530864197531,
+            "right": 0.9884259259259259,
+            "amount_format": 1.0
+          },
+          "raw": "50,000"
+        },
+        "predictions": {
+          "E0": null,
+          "E1": null,
+          "E2": null,
+          "E3": "50000",
+          "E4": "50000",
+          "E5": "50000",
+          "E6": "50000",
+          "E7": "50000",
+          "E8": "50000"
+        },
+        "review": false
+      },
+      {
+        "id": 10,
+        "gold": "17000",
+        "raw_gold": "17,000",
+        "ranked": {
+          "value": "17000",
+          "text": "17,000",
+          "bbox": [
+            454,
+            586,
+            523,
+            608
+          ],
+          "features": {
+            "total": 0.0,
+            "row_total": 1.0,
+            "subtotal": 0.0,
+            "cash": 0.0,
+            "tax": 0.0,
+            "end": 1.0,
+            "digits": 0.5,
+            "y": 0.7037037037037037,
+            "right": 0.9079861111111112,
+            "amount_format": 1.0
+          },
+          "raw": "17,000",
+          "confidence": 0.8403274586379024
+        },
+        "visual": {
+          "proposal": "17,000\n3,000\nThe final",
+          "seconds": 1.4107296000001952,
+          "status": "unverified_visual_proposal"
+        },
+        "visual_evidence": null,
+        "predictions": {
+          "E0": null,
+          "E1": null,
+          "E2": null,
+          "E3": "17000",
+          "E4": null,
+          "E5": null,
+          "E6": null,
+          "E7": "17000",
+          "E8": "17000"
+        },
+        "review": false
+      },
+      {
+        "id": 11,
+        "gold": "230000",
+        "raw_gold": "230,000",
+        "ranked": {
+          "value": "230",
+          "text": "230 ooo",
+          "bbox": [
+            290,
+            414,
+            400,
+            445
+          ],
+          "features": {
+            "total": 0.0,
+            "row_total": 1.0,
+            "subtotal": 0.0,
+            "cash": 0.0,
+            "tax": 0.0,
+            "end": 0.0,
+            "digits": 0.3,
+            "y": 0.5150462962962963,
+            "right": 0.6944444444444444,
+            "amount_format": 0.0
+          },
+          "raw": "230",
+          "confidence": 0.17546965170778842
+        },
+        "visual": {
+          "proposal": "The final total amount on this receipt is 230,000",
+          "seconds": 1.4033553000008396,
+          "status": "unverified_visual_proposal"
+        },
+        "visual_evidence": null,
+        "predictions": {
+          "E0": null,
+          "E1": null,
+          "E2": null,
+          "E3": "230",
+          "E4": "230000",
+          "E5": null,
+          "E6": null,
+          "E7": "230000",
+          "E8": null
+        },
+        "review": true
+      },
+      {
+        "id": 12,
+        "gold": "120000",
+        "raw_gold": "120,000",
+        "ranked": null,
+        "visual": {
+          "proposal": "229",
+          "seconds": 0.975485099999787,
+          "status": "unverified_visual_proposal"
+        },
+        "visual_evidence": null,
+        "predictions": {
+          "E0": null,
+          "E1": null,
+          "E2": null,
+          "E3": null,
+          "E4": "229",
+          "E5": null,
+          "E6": null,
+          "E7": "229",
+          "E8": null
+        },
+        "review": true
+      }
+    ],
+    "latency_note": "Components measured once and summed per policy; excludes one-time model load."
+  },
+  "chartqa": {
+    "samples": 6,
+    "exact_accuracy": 0.16666666666666666,
+    "relaxed_accuracy": 0.16666666666666666,
+    "rows": [
+      {
+        "index": 0,
+        "query": "How many food item is shown in the bar graph?",
+        "gold": [
+          "14"
+        ],
+        "prediction": "10.",
+        "exact": false,
+        "within_5_percent": false,
+        "seconds": 0.9903807999980927
+      },
+      {
+        "index": 1,
+        "query": "What is the difference in value between Lamb and Corn?",
+        "gold": [
+          "0.57"
+        ],
+        "prediction": "16.69.",
+        "exact": false,
+        "within_5_percent": false,
+        "seconds": 1.1136485999995784
+      },
+      {
+        "index": 2,
+        "query": "How many bars are shown in the chart?",
+        "gold": [
+          "3"
+        ],
+        "prediction": "3",
+        "exact": true,
+        "within_5_percent": true,
+        "seconds": 0.9052914000021701
+      },
+      {
+        "index": 3,
+        "query": "Is the sum value of Madagascar more then Fiji?",
+        "gold": [
+          "No"
+        ],
+        "prediction": "Yes.",
+        "exact": false,
+        "within_5_percent": false,
+        "seconds": 0.908674999998766
+      },
+      {
+        "index": 4,
+        "query": "What's the value of the lowest bar?",
+        "gold": [
+          "23"
+        ],
+        "prediction": "The Japanese public is divided on the issue of whether Japan should be a member of the United States military alliance. In a",
+        "exact": false,
+        "within_5_percent": false,
+        "seconds": 1.8271501999988686
+      },
+      {
+        "index": 5,
+        "query": "What is the difference between the highest and the lowest green bar??",
+        "gold": [
+          "6"
+        ],
+        "prediction": "The Japanese public is divided over whether it should continue to play a more active military role in the Asia-Pacific region.",
+        "exact": false,
+        "within_5_percent": false,
+        "seconds": 1.7838983000001463
+      }
+    ]
+  },
+  "rss_mib": 1557.859375
+}

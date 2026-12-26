@@ -1,0 +1,577 @@
+{
+  "summary": {
+    "clean": {
+      "exact_match": 1.0,
+      "selective_correct": 0.75,
+      "coverage": 0.75,
+      "mean_seconds": 0.5754634833338059
+    },
+    "blur": {
+      "exact_match": 0.75,
+      "selective_correct": 0.5833333333333334,
+      "coverage": 0.5833333333333334,
+      "mean_seconds": 0.4034829833335607
+    },
+    "noise": {
+      "exact_match": 0.5,
+      "selective_correct": 0.3333333333333333,
+      "coverage": 0.3333333333333333,
+      "mean_seconds": 0.40134439999959187
+    },
+    "low_resolution": {
+      "exact_match": 0.75,
+      "selective_correct": 0.5833333333333334,
+      "coverage": 0.6666666666666666,
+      "mean_seconds": 0.36102004999914544
+    },
+    "rotation": {
+      "exact_match": 0.6666666666666666,
+      "selective_correct": 0.5,
+      "coverage": 0.75,
+      "mean_seconds": 0.410848566666876
+    }
+  },
+  "rows": [
+    {
+      "id": 0,
+      "condition": "clean",
+      "prediction": "60000",
+      "gold": "60000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 1.061874999999418
+    },
+    {
+      "id": 0,
+      "condition": "blur",
+      "prediction": "60000",
+      "gold": "60000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.49173739999969257
+    },
+    {
+      "id": 0,
+      "condition": "noise",
+      "prediction": "10000",
+      "gold": "60000",
+      "correct": false,
+      "accepted": false,
+      "seconds": 0.5451732000001357
+    },
+    {
+      "id": 0,
+      "condition": "low_resolution",
+      "prediction": "20060000",
+      "gold": "60000",
+      "correct": false,
+      "accepted": true,
+      "seconds": 0.5402528999984497
+    },
+    {
+      "id": 0,
+      "condition": "rotation",
+      "prediction": "60000",
+      "gold": "60000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.3793461000022944
+    },
+    {
+      "id": 1,
+      "condition": "clean",
+      "prediction": "91000",
+      "gold": "91000",
+      "correct": true,
+      "accepted": false,
+      "seconds": 0.6702929000020958
+    },
+    {
+      "id": 1,
+      "condition": "blur",
+      "prediction": "91000",
+      "gold": "91000",
+      "correct": true,
+      "accepted": false,
+      "seconds": 0.3387570000013511
+    },
+    {
+      "id": 1,
+      "condition": "noise",
+      "prediction": "91000",
+      "gold": "91000",
+      "correct": true,
+      "accepted": false,
+      "seconds": 0.4713506000007328
+    },
+    {
+      "id": 1,
+      "condition": "low_resolution",
+      "prediction": "91000",
+      "gold": "91000",
+      "correct": true,
+      "accepted": false,
+      "seconds": 0.4441880000013043
+    },
+    {
+      "id": 1,
+      "condition": "rotation",
+      "prediction": "91000",
+      "gold": "91000",
+      "correct": true,
+      "accepted": false,
+      "seconds": 0.44121699999959674
+    },
+    {
+      "id": 2,
+      "condition": "clean",
+      "prediction": "28000",
+      "gold": "28000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.5881009000004269
+    },
+    {
+      "id": 2,
+      "condition": "blur",
+      "prediction": "28000",
+      "gold": "28000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.3666029999985767
+    },
+    {
+      "id": 2,
+      "condition": "noise",
+      "prediction": "72000",
+      "gold": "28000",
+      "correct": false,
+      "accepted": false,
+      "seconds": 0.3864501999996719
+    },
+    {
+      "id": 2,
+      "condition": "low_resolution",
+      "prediction": "28000",
+      "gold": "28000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.21976699999868288
+    },
+    {
+      "id": 2,
+      "condition": "rotation",
+      "prediction": "72000",
+      "gold": "28000",
+      "correct": false,
+      "accepted": true,
+      "seconds": 0.3691396999965946
+    },
+    {
+      "id": 3,
+      "condition": "clean",
+      "prediction": "11000",
+      "gold": "11000",
+      "correct": true,
+      "accepted": false,
+      "seconds": 0.3290342000000237
+    },
+    {
+      "id": 3,
+      "condition": "blur",
+      "prediction": "11000",
+      "gold": "11000",
+      "correct": true,
+      "accepted": false,
+      "seconds": 0.43065950000163866
+    },
+    {
+      "id": 3,
+      "condition": "noise",
+      "prediction": "11000",
+      "gold": "11000",
+      "correct": true,
+      "accepted": false,
+      "seconds": 0.31928379999953904
+    },
+    {
+      "id": 3,
+      "condition": "low_resolution",
+      "prediction": "11000",
+      "gold": "11000",
+      "correct": true,
+      "accepted": false,
+      "seconds": 0.22399999999834108
+    },
+    {
+      "id": 3,
+      "condition": "rotation",
+      "prediction": "11000",
+      "gold": "11000",
+      "correct": true,
+      "accepted": false,
+      "seconds": 0.5280571000002965
+    },
+    {
+      "id": 4,
+      "condition": "clean",
+      "prediction": "174600",
+      "gold": "174600",
+      "correct": true,
+      "accepted": false,
+      "seconds": 0.5717375999993237
+    },
+    {
+      "id": 4,
+      "condition": "blur",
+      "prediction": "109",
+      "gold": "174600",
+      "correct": false,
+      "accepted": false,
+      "seconds": 0.3266083000016806
+    },
+    {
+      "id": 4,
+      "condition": "noise",
+      "prediction": null,
+      "gold": "174600",
+      "correct": false,
+      "accepted": false,
+      "seconds": 0.26150309999866295
+    },
+    {
+      "id": 4,
+      "condition": "low_resolution",
+      "prediction": null,
+      "gold": "174600",
+      "correct": false,
+      "accepted": false,
+      "seconds": 0.23388669999985723
+    },
+    {
+      "id": 4,
+      "condition": "rotation",
+      "prediction": "174600",
+      "gold": "174600",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.38938380000035977
+    },
+    {
+      "id": 5,
+      "condition": "clean",
+      "prediction": "31000",
+      "gold": "31000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 1.3363282999998773
+    },
+    {
+      "id": 5,
+      "condition": "blur",
+      "prediction": "31000",
+      "gold": "31000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.9124879000009969
+    },
+    {
+      "id": 5,
+      "condition": "noise",
+      "prediction": "31000",
+      "gold": "31000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.719209700000647
+    },
+    {
+      "id": 5,
+      "condition": "low_resolution",
+      "prediction": "31000",
+      "gold": "31000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.6573842999969202
+    },
+    {
+      "id": 5,
+      "condition": "rotation",
+      "prediction": "31000",
+      "gold": "31000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.8872456000026432
+    },
+    {
+      "id": 6,
+      "condition": "clean",
+      "prediction": "46000",
+      "gold": "46000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.5349239000024681
+    },
+    {
+      "id": 6,
+      "condition": "blur",
+      "prediction": "46000",
+      "gold": "46000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.5394352000002982
+    },
+    {
+      "id": 6,
+      "condition": "noise",
+      "prediction": "46000",
+      "gold": "46000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.5287981000001309
+    },
+    {
+      "id": 6,
+      "condition": "low_resolution",
+      "prediction": "46000",
+      "gold": "46000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.4340173999989929
+    },
+    {
+      "id": 6,
+      "condition": "rotation",
+      "prediction": "50000",
+      "gold": "46000",
+      "correct": false,
+      "accepted": true,
+      "seconds": 0.3266350000012608
+    },
+    {
+      "id": 7,
+      "condition": "clean",
+      "prediction": "111000",
+      "gold": "111000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.23058139999920968
+    },
+    {
+      "id": 7,
+      "condition": "blur",
+      "prediction": null,
+      "gold": "111000",
+      "correct": false,
+      "accepted": false,
+      "seconds": 0.1734004999998433
+    },
+    {
+      "id": 7,
+      "condition": "noise",
+      "prediction": null,
+      "gold": "111000",
+      "correct": false,
+      "accepted": false,
+      "seconds": 0.202876200000901
+    },
+    {
+      "id": 7,
+      "condition": "low_resolution",
+      "prediction": "111000",
+      "gold": "111000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.30836769999950775
+    },
+    {
+      "id": 7,
+      "condition": "rotation",
+      "prediction": "111000",
+      "gold": "111000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.23183000000062748
+    },
+    {
+      "id": 8,
+      "condition": "clean",
+      "prediction": "50000",
+      "gold": "50000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.6784299999999348
+    },
+    {
+      "id": 8,
+      "condition": "blur",
+      "prediction": "50000",
+      "gold": "50000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.5414934000000358
+    },
+    {
+      "id": 8,
+      "condition": "noise",
+      "prediction": "50000",
+      "gold": "50000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.559103799998411
+    },
+    {
+      "id": 8,
+      "condition": "low_resolution",
+      "prediction": "50000",
+      "gold": "50000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.44673079999847687
+    },
+    {
+      "id": 8,
+      "condition": "rotation",
+      "prediction": "45455",
+      "gold": "50000",
+      "correct": false,
+      "accepted": false,
+      "seconds": 0.4621533999998064
+    },
+    {
+      "id": 10,
+      "condition": "clean",
+      "prediction": "17000",
+      "gold": "17000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.40256790000057663
+    },
+    {
+      "id": 10,
+      "condition": "blur",
+      "prediction": "17000",
+      "gold": "17000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.39453510000021197
+    },
+    {
+      "id": 10,
+      "condition": "noise",
+      "prediction": "17000",
+      "gold": "17000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.23759839999911492
+    },
+    {
+      "id": 10,
+      "condition": "low_resolution",
+      "prediction": "17000",
+      "gold": "17000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.39370319999943604
+    },
+    {
+      "id": 10,
+      "condition": "rotation",
+      "prediction": "20000",
+      "gold": "17000",
+      "correct": false,
+      "accepted": true,
+      "seconds": 0.42181429999982356
+    },
+    {
+      "id": 11,
+      "condition": "clean",
+      "prediction": "230000",
+      "gold": "230000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.2371400000010908
+    },
+    {
+      "id": 11,
+      "condition": "blur",
+      "prediction": "230000",
+      "gold": "230000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.17431349999969825
+    },
+    {
+      "id": 11,
+      "condition": "noise",
+      "prediction": "296090",
+      "gold": "230000",
+      "correct": false,
+      "accepted": false,
+      "seconds": 0.4397774999997637
+    },
+    {
+      "id": 11,
+      "condition": "low_resolution",
+      "prediction": "230000",
+      "gold": "230000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.17036670000015874
+    },
+    {
+      "id": 11,
+      "condition": "rotation",
+      "prediction": "230000",
+      "gold": "230000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.23614100000122562
+    },
+    {
+      "id": 12,
+      "condition": "clean",
+      "prediction": "120000",
+      "gold": "120000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.2645497000012256
+    },
+    {
+      "id": 12,
+      "condition": "blur",
+      "prediction": "27",
+      "gold": "120000",
+      "correct": false,
+      "accepted": false,
+      "seconds": 0.1517649999987043
+    },
+    {
+      "id": 12,
+      "condition": "noise",
+      "prediction": "29",
+      "gold": "120000",
+      "correct": false,
+      "accepted": false,
+      "seconds": 0.14500819999739178
+    },
+    {
+      "id": 12,
+      "condition": "low_resolution",
+      "prediction": "29",
+      "gold": "120000",
+      "correct": false,
+      "accepted": false,
+      "seconds": 0.25957589999961783
+    },
+    {
+      "id": 12,
+      "condition": "rotation",
+      "prediction": "120000",
+      "gold": "120000",
+      "correct": true,
+      "accepted": true,
+      "seconds": 0.2572197999979835
+    }
+  ],
+  "protocol": "Frozen RapidOCR receipt ranker, 12 CORD test documents, deterministic distortions"
+}

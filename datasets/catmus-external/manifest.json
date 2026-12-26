@@ -1,0 +1,30 @@
+{
+  "repository": "CATMuS/modern",
+  "revision": "a23ea5136db7512c1d9ef08698aac8335c3e3be0",
+  "license": "cc-by-4.0",
+  "records": [
+    {
+      "path": "README.md",
+      "sha256": "c2d391dfc0414b81cc779a74971d3c110832c00f0fcfba2eed829d707b2eedbd",
+      "bytes": 14081
+    },
+    {
+      "path": "data/calibration-letter249.parquet",
+      "sha256": "5d36038d26627f3f069651738a23b12fd1a27337a2020ac46e40c9cc408ec87f",
+      "bytes": 3802603,
+      "remote_path": "data/train/L<eng>.C<19>.T<handwritten>.Californie__OAC__SC0033B__Letter_249_.H<80c28>.Part<0>.parquet"
+    },
+    {
+      "path": "data/test-letter245.parquet",
+      "sha256": "2af69a81ef5ecd00c1ad9b34ae500b69d1ec353a2bc45f3e0a894d411c8ee647",
+      "bytes": 4248941,
+      "remote_path": "data/test/L<eng>.C<19>.T<handwritten>.Californie__OAC__SC0033B__Letter_245_.H<27acb>.Part<0>.parquet"
+    },
+    {
+      "path": "data/test-modern.parquet",
+      "sha256": "12978243596d939f9580b24860b72fa009c5406e8e9e1c5c76680ab5f7c0577a",
+      "bytes": 6965638,
+      "remote_path": "data/test/L<eng>.C<20>.T<handwritten>.nobs_cremma_wikipedia_b06_en.H<24d5c>.Part<0>.parquet"
+    }
+  ]
+}

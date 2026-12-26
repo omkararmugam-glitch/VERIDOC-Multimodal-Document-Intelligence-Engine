@@ -1,0 +1,193 @@
+{
+  "classification_accuracy": 0.75,
+  "classification_predictions": [
+    {
+      "truth": "invoice",
+      "prediction": "invoice",
+      "path": "class-0.png"
+    },
+    {
+      "truth": "research_paper",
+      "prediction": "research_paper",
+      "path": "class-1.png"
+    },
+    {
+      "truth": "financial_report",
+      "prediction": "financial_report",
+      "path": "class-2.png"
+    },
+    {
+      "truth": "unknown",
+      "prediction": "unknown",
+      "path": "class-3.png"
+    },
+    {
+      "truth": "invoice",
+      "prediction": "unknown",
+      "path": "class-4.png"
+    },
+    {
+      "truth": "research_paper",
+      "prediction": "unknown",
+      "path": "class-5.png"
+    },
+    {
+      "truth": "financial_report",
+      "prediction": "financial_report",
+      "path": "class-6.png"
+    },
+    {
+      "truth": "unknown",
+      "prediction": "unknown",
+      "path": "class-7.png"
+    }
+  ],
+  "chart_exact_height_count": 3,
+  "chart_total": 3,
+  "chart_rows": [
+    {
+      "truth": [
+        40,
+        95,
+        140
+      ],
+      "prediction": [
+        40,
+        95,
+        140
+      ]
+    },
+    {
+      "truth": [
+        120,
+        60,
+        180
+      ],
+      "prediction": [
+        120,
+        60,
+        180
+      ]
+    },
+    {
+      "truth": [
+        75,
+        150,
+        50
+      ],
+      "prediction": [
+        75,
+        150,
+        50
+      ]
+    }
+  ],
+  "texture_clean_flagged": 0,
+  "texture_altered_flagged": 4,
+  "texture_rows": [
+    {
+      "condition": "clean",
+      "flagged": false,
+      "indicators": []
+    },
+    {
+      "condition": "altered",
+      "flagged": true,
+      "indicators": [
+        {
+          "kind": "local_texture_outlier",
+          "sample_bbox": [
+            96,
+            96,
+            128,
+            128
+          ],
+          "sample_size": [
+            320,
+            320
+          ],
+          "score": 250.66028639651464,
+          "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+        }
+      ]
+    },
+    {
+      "condition": "clean",
+      "flagged": false,
+      "indicators": []
+    },
+    {
+      "condition": "altered",
+      "flagged": true,
+      "indicators": [
+        {
+          "kind": "local_texture_outlier",
+          "sample_bbox": [
+            96,
+            96,
+            128,
+            128
+          ],
+          "sample_size": [
+            320,
+            320
+          ],
+          "score": 211.35667881754816,
+          "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+        }
+      ]
+    },
+    {
+      "condition": "clean",
+      "flagged": false,
+      "indicators": []
+    },
+    {
+      "condition": "altered",
+      "flagged": true,
+      "indicators": [
+        {
+          "kind": "local_texture_outlier",
+          "sample_bbox": [
+            96,
+            96,
+            128,
+            128
+          ],
+          "sample_size": [
+            320,
+            320
+          ],
+          "score": 241.1675567166599,
+          "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+        }
+      ]
+    },
+    {
+      "condition": "clean",
+      "flagged": false,
+      "indicators": []
+    },
+    {
+      "condition": "altered",
+      "flagged": true,
+      "indicators": [
+        {
+          "kind": "local_texture_outlier",
+          "sample_bbox": [
+            96,
+            96,
+            128,
+            128
+          ],
+          "sample_size": [
+            320,
+            320
+          ],
+          "score": 218.73996700825992,
+          "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+        }
+      ]
+    }
+  ]
+}

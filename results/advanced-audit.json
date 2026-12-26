@@ -1,0 +1,2396 @@
+{
+  "evidence": {
+    "accepted": 11,
+    "iou_at_least_half": 9,
+    "mean_iou_accepted": 0.7491577399695427,
+    "rows": [
+      {
+        "id": 0,
+        "accepted": true,
+        "correct": true,
+        "annotated_amount_boxes": [
+          [
+            280,
+            532,
+            368,
+            555
+          ]
+        ],
+        "iou": 0.3603988603988604
+      },
+      {
+        "id": 1,
+        "accepted": true,
+        "correct": true,
+        "annotated_amount_boxes": [
+          [
+            539,
+            826,
+            813,
+            867
+          ]
+        ],
+        "iou": 0.8479770531400966
+      },
+      {
+        "id": 2,
+        "accepted": true,
+        "correct": true,
+        "annotated_amount_boxes": [
+          [
+            686,
+            842,
+            762,
+            870
+          ]
+        ],
+        "iou": 0.8267288267288267
+      },
+      {
+        "id": 3,
+        "accepted": true,
+        "correct": true,
+        "annotated_amount_boxes": [
+          [
+            584,
+            798,
+            691,
+            842
+          ]
+        ],
+        "iou": 0.0
+      },
+      {
+        "id": 4,
+        "accepted": false,
+        "correct": false,
+        "annotated_amount_boxes": [
+          [
+            624,
+            855,
+            743,
+            902
+          ]
+        ],
+        "iou": 0
+      },
+      {
+        "id": 5,
+        "accepted": true,
+        "correct": true,
+        "annotated_amount_boxes": [
+          [
+            1425,
+            2167,
+            1834,
+            2240
+          ]
+        ],
+        "iou": 0.9522726649596055
+      },
+      {
+        "id": 6,
+        "accepted": true,
+        "correct": true,
+        "annotated_amount_boxes": [
+          [
+            545,
+            723,
+            752,
+            796
+          ]
+        ],
+        "iou": 0.9311097875719675
+      },
+      {
+        "id": 7,
+        "accepted": true,
+        "correct": true,
+        "annotated_amount_boxes": [
+          [
+            416,
+            708,
+            492,
+            734
+          ]
+        ],
+        "iou": 0.8444444444444444
+      },
+      {
+        "id": 8,
+        "accepted": true,
+        "correct": true,
+        "annotated_amount_boxes": [
+          [
+            718,
+            906,
+            858,
+            950
+          ]
+        ],
+        "iou": 0.873015873015873
+      },
+      {
+        "id": 10,
+        "accepted": true,
+        "correct": true,
+        "annotated_amount_boxes": [
+          [
+            450,
+            584,
+            528,
+            610
+          ]
+        ],
+        "iou": 0.7363834422657952
+      },
+      {
+        "id": 11,
+        "accepted": true,
+        "correct": true,
+        "annotated_amount_boxes": [
+          [
+            286,
+            410,
+            407,
+            450
+          ]
+        ],
+        "iou": 0.967741935483871
+      },
+      {
+        "id": 12,
+        "accepted": true,
+        "correct": true,
+        "annotated_amount_boxes": [
+          [
+            344,
+            484,
+            432,
+            516
+          ]
+        ],
+        "iou": 0.9006622516556292
+      }
+    ]
+  },
+  "tamper": {
+    "original_flagged": 10,
+    "injected_flagged": 10,
+    "samples_per_condition": 12,
+    "rows": [
+      {
+        "id": 0,
+        "condition": "original",
+        "flagged": true,
+        "alerts": [
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              160,
+              384,
+              192,
+              416
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 6.373027078093057,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          }
+        ]
+      },
+      {
+        "id": 0,
+        "condition": "injected",
+        "flagged": false,
+        "alerts": []
+      },
+      {
+        "id": 1,
+        "condition": "original",
+        "flagged": false,
+        "alerts": []
+      },
+      {
+        "id": 1,
+        "condition": "injected",
+        "flagged": false,
+        "alerts": []
+      },
+      {
+        "id": 2,
+        "condition": "original",
+        "flagged": true,
+        "alerts": [
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              96,
+              256,
+              128,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 6.770702084760331,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              32,
+              352,
+              64,
+              384
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 9.773323200620434,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "condition": "injected",
+        "flagged": true,
+        "alerts": [
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              96,
+              256,
+              128,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 6.5595923945749295,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              32,
+              352,
+              64,
+              384
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 9.554365718703323,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "condition": "original",
+        "flagged": true,
+        "alerts": [
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              64,
+              256,
+              96,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 6.0387947491701865,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              160,
+              256,
+              192,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 7.206297912818142,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              64,
+              288,
+              96,
+              320
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 7.21907793870592,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              64,
+              320,
+              96,
+              352
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 7.789136697333965,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              224,
+              320,
+              256,
+              352
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 7.735280792579226,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              256,
+              320,
+              288,
+              352
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 7.719762374766984,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "condition": "injected",
+        "flagged": true,
+        "alerts": [
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              64,
+              256,
+              96,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 6.145048339110687,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              160,
+              256,
+              192,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 6.454671981700123,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              64,
+              288,
+              96,
+              320
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 7.347280055012224,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              160,
+              288,
+              192,
+              320
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 6.0618315754242085,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              64,
+              320,
+              96,
+              352
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 7.927939616739672,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              224,
+              320,
+              256,
+              352
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 7.873082208484805,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              256,
+              320,
+              288,
+              352
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 7.85727521043561,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "condition": "original",
+        "flagged": true,
+        "alerts": [
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              0,
+              256,
+              32,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 6.418377950051788,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              0,
+              288,
+              32,
+              320
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 7.444295075909281,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "condition": "injected",
+        "flagged": true,
+        "alerts": [
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              0,
+              256,
+              32,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 6.546924272331533,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              0,
+              288,
+              32,
+              320
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 7.594707026051036,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "condition": "original",
+        "flagged": true,
+        "alerts": [
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              96,
+              224,
+              128,
+              256
+            ],
+            "sample_size": [
+              288,
+              512
+            ],
+            "score": 14.235346158394446,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              128,
+              224,
+              160,
+              256
+            ],
+            "sample_size": [
+              288,
+              512
+            ],
+            "score": 17.49956199899788,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              64,
+              256,
+              96,
+              288
+            ],
+            "sample_size": [
+              288,
+              512
+            ],
+            "score": 7.4391953527922965,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              96,
+              256,
+              128,
+              288
+            ],
+            "sample_size": [
+              288,
+              512
+            ],
+            "score": 27.13298262904683,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              192,
+              256,
+              224,
+              288
+            ],
+            "sample_size": [
+              288,
+              512
+            ],
+            "score": 21.41032298060432,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              224,
+              256,
+              256,
+              288
+            ],
+            "sample_size": [
+              288,
+              512
+            ],
+            "score": 9.297462635933174,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "condition": "injected",
+        "flagged": true,
+        "alerts": [
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              96,
+              224,
+              128,
+              256
+            ],
+            "sample_size": [
+              288,
+              512
+            ],
+            "score": 14.431042712459716,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              128,
+              224,
+              160,
+              256
+            ],
+            "sample_size": [
+              288,
+              512
+            ],
+            "score": 18.329046484263195,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              64,
+              256,
+              96,
+              288
+            ],
+            "sample_size": [
+              288,
+              512
+            ],
+            "score": 7.541463669934787,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              96,
+              256,
+              128,
+              288
+            ],
+            "sample_size": [
+              288,
+              512
+            ],
+            "score": 27.505985936654216,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              192,
+              256,
+              224,
+              288
+            ],
+            "sample_size": [
+              288,
+              512
+            ],
+            "score": 21.70465557934186,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              224,
+              256,
+              256,
+              288
+            ],
+            "sample_size": [
+              288,
+              512
+            ],
+            "score": 9.425276977724208,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "condition": "original",
+        "flagged": true,
+        "alerts": [
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              64,
+              224,
+              96,
+              256
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 9.87646110073493,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              96,
+              224,
+              128,
+              256
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 13.415934354999523,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              128,
+              224,
+              160,
+              256
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 6.353800889026277,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              256,
+              224,
+              288,
+              256
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 12.902045286018643,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              96,
+              256,
+              128,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 8.353800543249653,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              128,
+              256,
+              160,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 8.915935132996927,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              64,
+              288,
+              96,
+              320
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 9.491227214833264,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              96,
+              288,
+              128,
+              320
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 16.052630487021187,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              224,
+              288,
+              256,
+              320
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 11.23537982957016,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              256,
+              288,
+              288,
+              320
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 22.78216280166201,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              64,
+              320,
+              96,
+              352
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 9.169589948688477,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              96,
+              320,
+              128,
+              352
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 21.98464699923808,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              128,
+              320,
+              160,
+              352
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 9.251461554566749,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              224,
+              320,
+              256,
+              352
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 6.901315351565789,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              256,
+              320,
+              288,
+              352
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 23.62426719127896,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "condition": "injected",
+        "flagged": true,
+        "alerts": [
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              64,
+              224,
+              96,
+              256
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 9.397623450673859,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              96,
+              224,
+              128,
+              256
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 12.781270923020145,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              128,
+              224,
+              160,
+              256
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 6.0300488244433925,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              160,
+              224,
+              192,
+              256
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 6.6603771651478,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              256,
+              224,
+              288,
+              256
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 12.290005888815267,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              96,
+              256,
+              128,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 7.941998227240175,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              128,
+              256,
+              160,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 8.479384766727383,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              64,
+              288,
+              96,
+              320
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 9.029349537960215,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              96,
+              288,
+              128,
+              320
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 15.30188615629276,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              224,
+              288,
+              256,
+              320
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 10.696715601294647,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              256,
+              288,
+              288,
+              320
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 21.735149913568456,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              64,
+              320,
+              96,
+              352
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 8.721872395339656,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              96,
+              320,
+              128,
+              352
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 20.972744850674818,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              128,
+              320,
+              160,
+              352
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 8.800139592853625,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              224,
+              320,
+              256,
+              352
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 6.5534588897723856,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              256,
+              320,
+              288,
+              352
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 22.54018054515918,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "condition": "original",
+        "flagged": true,
+        "alerts": [
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              0,
+              0,
+              32,
+              32
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": -7.232352090063468,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "condition": "injected",
+        "flagged": true,
+        "alerts": [
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              0,
+              0,
+              32,
+              32
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": -7.221736403179532,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              160,
+              224,
+              192,
+              256
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 7.886953839192983,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              160,
+              256,
+              192,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 6.973911106083821,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "condition": "original",
+        "flagged": true,
+        "alerts": [
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              32,
+              224,
+              64,
+              256
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 8.28435663115591,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              64,
+              224,
+              96,
+              256
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 7.924806390914044,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              96,
+              224,
+              128,
+              256
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 8.48401055204014,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              128,
+              224,
+              160,
+              256
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 9.092481007043212,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              160,
+              224,
+              192,
+              256
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 9.95332797077645,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              288,
+              224,
+              320,
+              256
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 10.94554926516958,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              32,
+              256,
+              64,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 12.121003200158627,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              64,
+              256,
+              96,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 11.095938527518197,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              96,
+              256,
+              128,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 12.15211884025679,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              128,
+              256,
+              160,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 9.724287783284563,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              288,
+              288,
+              320,
+              320
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 11.580813970721257,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              0,
+              320,
+              32,
+              352
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 8.741573545900454,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              32,
+              320,
+              64,
+              352
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 10.949870654719135,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              64,
+              320,
+              96,
+              352
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 7.073466484189827,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              288,
+              320,
+              320,
+              352
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 6.028522601950757,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              32,
+              352,
+              64,
+              384
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 7.286085391393403,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              288,
+              352,
+              320,
+              384
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 15.726880208178956,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              288,
+              416,
+              320,
+              448
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 7.356093537437563,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "condition": "injected",
+        "flagged": true,
+        "alerts": [
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              32,
+              224,
+              64,
+              256
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 8.28435663115591,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              64,
+              224,
+              96,
+              256
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 7.924806390914044,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              96,
+              224,
+              128,
+              256
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 8.48401055204014,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              128,
+              224,
+              160,
+              256
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 9.092481007043212,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              160,
+              224,
+              192,
+              256
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 12.1607616193559,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              288,
+              224,
+              320,
+              256
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 10.94554926516958,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              32,
+              256,
+              64,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 12.121003200158627,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              64,
+              256,
+              96,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 11.095938527518197,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              96,
+              256,
+              128,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 12.15211884025679,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              128,
+              256,
+              160,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 9.724287783284563,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              288,
+              288,
+              320,
+              320
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 11.580813970721257,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              0,
+              320,
+              32,
+              352
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 8.741573545900454,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              32,
+              320,
+              64,
+              352
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 10.949870654719135,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              64,
+              320,
+              96,
+              352
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 7.073466484189827,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              288,
+              320,
+              320,
+              352
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 6.028522601950757,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              32,
+              352,
+              64,
+              384
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 7.286085391393403,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              288,
+              352,
+              320,
+              384
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 15.726880208178956,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              288,
+              416,
+              320,
+              448
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 7.356093537437563,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "condition": "original",
+        "flagged": true,
+        "alerts": [
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              32,
+              96,
+              64,
+              128
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 6.25032570402177,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              64,
+              256,
+              96,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 7.412864011183147,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              96,
+              256,
+              128,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 7.1816598442273945,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "condition": "injected",
+        "flagged": true,
+        "alerts": [
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              32,
+              96,
+              64,
+              128
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 6.073971616698324,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              64,
+              256,
+              96,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 7.207926925752395,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              96,
+              256,
+              128,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 6.9824073097708235,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "condition": "original",
+        "flagged": true,
+        "alerts": [
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              160,
+              224,
+              192,
+              256
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 7.6933150406548165,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              192,
+              224,
+              224,
+              256
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 9.564874275548865,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              64,
+              256,
+              96,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 9.448229312322791,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              96,
+              256,
+              128,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 13.664480513864733,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              192,
+              256,
+              224,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 6.363039717451271,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              224,
+              256,
+              256,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 8.495410969965558,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "condition": "injected",
+        "flagged": true,
+        "alerts": [
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              160,
+              224,
+              192,
+              256
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 18.809333016303192,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              192,
+              224,
+              224,
+              256
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 9.694666388319247,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              64,
+              256,
+              96,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 9.575999567342153,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              96,
+              256,
+              128,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 13.865332880072732,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              160,
+              256,
+              192,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 12.138666051527279,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              192,
+              256,
+              224,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 6.437333042792447,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              224,
+              256,
+              256,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 8.606665611301073,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "condition": "original",
+        "flagged": false,
+        "alerts": []
+      },
+      {
+        "id": 12,
+        "condition": "injected",
+        "flagged": true,
+        "alerts": [
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              160,
+              224,
+              192,
+              256
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 9.83254930764458,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          },
+          {
+            "kind": "local_texture_outlier",
+            "sample_bbox": [
+              160,
+              256,
+              192,
+              288
+            ],
+            "sample_size": [
+              341,
+              512
+            ],
+            "score": 9.131799072436873,
+            "interpretation": "Suspicious texture variation; possible ordinary content or scanning variation"
+          }
+        ]
+      }
+    ]
+  },
+  "tables": {
+    "topology_exact": 3,
+    "samples": 3,
+    "cell_exact_accuracy": 1.0,
+    "rows": [
+      {
+        "size": 2,
+        "truth": [
+          [
+            "11",
+            "12"
+          ],
+          [
+            "21",
+            "22"
+          ]
+        ],
+        "prediction": [
+          [
+            "11",
+            "12"
+          ],
+          [
+            "21",
+            "22"
+          ]
+        ],
+        "correct_cells": 4,
+        "target_cells": 4,
+        "topology_exact": true
+      },
+      {
+        "size": 3,
+        "truth": [
+          [
+            "11",
+            "12",
+            "13"
+          ],
+          [
+            "21",
+            "22",
+            "23"
+          ],
+          [
+            "31",
+            "32",
+            "33"
+          ]
+        ],
+        "prediction": [
+          [
+            "11",
+            "12",
+            "13"
+          ],
+          [
+            "21",
+            "22",
+            "23"
+          ],
+          [
+            "31",
+            "32",
+            "33"
+          ]
+        ],
+        "correct_cells": 9,
+        "target_cells": 9,
+        "topology_exact": true
+      },
+      {
+        "size": 4,
+        "truth": [
+          [
+            "11",
+            "12",
+            "13",
+            "14"
+          ],
+          [
+            "21",
+            "22",
+            "23",
+            "24"
+          ],
+          [
+            "31",
+            "32",
+            "33",
+            "34"
+          ],
+          [
+            "41",
+            "42",
+            "43",
+            "44"
+          ]
+        ],
+        "prediction": [
+          [
+            "11",
+            "12",
+            "13",
+            "14"
+          ],
+          [
+            "21",
+            "22",
+            "23",
+            "24"
+          ],
+          [
+            "31",
+            "32",
+            "33",
+            "34"
+          ],
+          [
+            "41",
+            "42",
+            "43",
+            "44"
+          ]
+        ],
+        "correct_cells": 16,
+        "target_cells": 16,
+        "topology_exact": true
+      }
+    ]
+  },
+  "multilingual": {
+    "mean_cer": 0.016666666666666666,
+    "rows": [
+      {
+        "language": "Indonesian",
+        "truth": "Jumlah pembayaran: 15000",
+        "prediction": "Jumlah pembayaran: 15000",
+        "cer": 0.0
+      },
+      {
+        "language": "Spanish",
+        "truth": "TOTAL factura: 25,50",
+        "prediction": "TOTAL factura:25,50",
+        "cer": 0.05
+      },
+      {
+        "language": "French",
+        "truth": "Montant total: 32,40",
+        "prediction": "Montant total: 32,40",
+        "cer": 0.0
+      }
+    ]
+  },
+  "paired_e8_minus_e3_accuracy_95_ci": [
+    -0.25,
+    0.0
+  ]
+}

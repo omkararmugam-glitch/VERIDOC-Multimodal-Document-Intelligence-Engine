@@ -1,0 +1,686 @@
+{
+  "train_documents": 86,
+  "calibration_documents": 20,
+  "test_documents": 48,
+  "accuracy": 0.6458333333333334,
+  "real_accuracy": 0.8333333333333334,
+  "coverage": 0.6041666666666666,
+  "per_class": {
+    "chart": {
+      "samples": 12,
+      "accuracy": 0.6666666666666666
+    },
+    "financial_report": {
+      "samples": 4,
+      "accuracy": 0.25
+    },
+    "form": {
+      "samples": 4,
+      "accuracy": 0.5
+    },
+    "invoice": {
+      "samples": 4,
+      "accuracy": 0.5
+    },
+    "receipt": {
+      "samples": 12,
+      "accuracy": 1.0
+    },
+    "research_paper": {
+      "samples": 4,
+      "accuracy": 0.25
+    },
+    "technical_manual": {
+      "samples": 4,
+      "accuracy": 0.25
+    },
+    "unknown": {
+      "samples": 4,
+      "accuracy": 1.0
+    }
+  },
+  "rows": [
+    {
+      "truth": "invoice",
+      "id": "invoice-4-0.png",
+      "prediction": {
+        "label": "invoice",
+        "candidate": "invoice",
+        "confidence": 0.8535562550540129,
+        "abstained": false
+      }
+    },
+    {
+      "truth": "invoice",
+      "id": "invoice-4-1.png",
+      "prediction": {
+        "label": "unknown",
+        "candidate": "receipt",
+        "confidence": 0.5347786164498204,
+        "abstained": true
+      }
+    },
+    {
+      "truth": "invoice",
+      "id": "invoice-5-0.png",
+      "prediction": {
+        "label": "invoice",
+        "candidate": "invoice",
+        "confidence": 0.7612702311344849,
+        "abstained": false
+      }
+    },
+    {
+      "truth": "invoice",
+      "id": "invoice-5-1.png",
+      "prediction": {
+        "label": "unknown",
+        "candidate": "receipt",
+        "confidence": 0.33282029511413197,
+        "abstained": true
+      }
+    },
+    {
+      "truth": "financial_report",
+      "id": "financial_report-4-0.png",
+      "prediction": {
+        "label": "financial_report",
+        "candidate": "financial_report",
+        "confidence": 0.7930578756214043,
+        "abstained": false
+      }
+    },
+    {
+      "truth": "financial_report",
+      "id": "financial_report-4-1.png",
+      "prediction": {
+        "label": "unknown",
+        "candidate": "receipt",
+        "confidence": 0.48135761986346703,
+        "abstained": true
+      }
+    },
+    {
+      "truth": "financial_report",
+      "id": "financial_report-5-0.png",
+      "prediction": {
+        "label": "unknown",
+        "candidate": "financial_report",
+        "confidence": 0.48300223911279283,
+        "abstained": true
+      }
+    },
+    {
+      "truth": "financial_report",
+      "id": "financial_report-5-1.png",
+      "prediction": {
+        "label": "unknown",
+        "candidate": "receipt",
+        "confidence": 0.6151677821346528,
+        "abstained": true
+      }
+    },
+    {
+      "truth": "research_paper",
+      "id": "research_paper-4-0.png",
+      "prediction": {
+        "label": "unknown",
+        "candidate": "financial_report",
+        "confidence": 0.2795038662705001,
+        "abstained": true
+      }
+    },
+    {
+      "truth": "research_paper",
+      "id": "research_paper-4-1.png",
+      "prediction": {
+        "label": "unknown",
+        "candidate": "receipt",
+        "confidence": 0.6117883581819743,
+        "abstained": true
+      }
+    },
+    {
+      "truth": "research_paper",
+      "id": "research_paper-5-0.png",
+      "prediction": {
+        "label": "research_paper",
+        "candidate": "research_paper",
+        "confidence": 0.7895791208133914,
+        "abstained": false
+      }
+    },
+    {
+      "truth": "research_paper",
+      "id": "research_paper-5-1.png",
+      "prediction": {
+        "label": "unknown",
+        "candidate": "receipt",
+        "confidence": 0.5656541317906127,
+        "abstained": true
+      }
+    },
+    {
+      "truth": "form",
+      "id": "form-4-0.png",
+      "prediction": {
+        "label": "form",
+        "candidate": "form",
+        "confidence": 0.9293566237017731,
+        "abstained": false
+      }
+    },
+    {
+      "truth": "form",
+      "id": "form-4-1.png",
+      "prediction": {
+        "label": "unknown",
+        "candidate": "receipt",
+        "confidence": 0.45327073071331275,
+        "abstained": true
+      }
+    },
+    {
+      "truth": "form",
+      "id": "form-5-0.png",
+      "prediction": {
+        "label": "form",
+        "candidate": "form",
+        "confidence": 0.6938051944809246,
+        "abstained": false
+      }
+    },
+    {
+      "truth": "form",
+      "id": "form-5-1.png",
+      "prediction": {
+        "label": "unknown",
+        "candidate": "receipt",
+        "confidence": 0.45277369162338077,
+        "abstained": true
+      }
+    },
+    {
+      "truth": "technical_manual",
+      "id": "technical_manual-4-0.png",
+      "prediction": {
+        "label": "technical_manual",
+        "candidate": "technical_manual",
+        "confidence": 0.733202357019669,
+        "abstained": false
+      }
+    },
+    {
+      "truth": "technical_manual",
+      "id": "technical_manual-4-1.png",
+      "prediction": {
+        "label": "unknown",
+        "candidate": "receipt",
+        "confidence": 0.5071985434830144,
+        "abstained": true
+      }
+    },
+    {
+      "truth": "technical_manual",
+      "id": "technical_manual-5-0.png",
+      "prediction": {
+        "label": "unknown",
+        "candidate": "technical_manual",
+        "confidence": 0.5845088639173759,
+        "abstained": true
+      }
+    },
+    {
+      "truth": "technical_manual",
+      "id": "technical_manual-5-1.png",
+      "prediction": {
+        "label": "unknown",
+        "candidate": "receipt",
+        "confidence": 0.5513137846551671,
+        "abstained": true
+      }
+    },
+    {
+      "truth": "unknown",
+      "id": "unknown-4-0.png",
+      "prediction": {
+        "label": "unknown",
+        "candidate": "unknown",
+        "confidence": 0.8744090303040211,
+        "abstained": false
+      }
+    },
+    {
+      "truth": "unknown",
+      "id": "unknown-4-1.png",
+      "prediction": {
+        "label": "unknown",
+        "candidate": "receipt",
+        "confidence": 0.6122501604034227,
+        "abstained": true
+      }
+    },
+    {
+      "truth": "unknown",
+      "id": "unknown-5-0.png",
+      "prediction": {
+        "label": "unknown",
+        "candidate": "unknown",
+        "confidence": 0.8754354811484384,
+        "abstained": false
+      }
+    },
+    {
+      "truth": "unknown",
+      "id": "unknown-5-1.png",
+      "prediction": {
+        "label": "unknown",
+        "candidate": "receipt",
+        "confidence": 0.6146486152391588,
+        "abstained": true
+      }
+    },
+    {
+      "truth": "receipt",
+      "id": "cord-test-0",
+      "prediction": {
+        "label": "receipt",
+        "candidate": "receipt",
+        "confidence": 0.9113048325070074,
+        "abstained": false
+      }
+    },
+    {
+      "truth": "receipt",
+      "id": "cord-test-1",
+      "prediction": {
+        "label": "receipt",
+        "candidate": "receipt",
+        "confidence": 0.9614998854610141,
+        "abstained": false
+      }
+    },
+    {
+      "truth": "receipt",
+      "id": "cord-test-2",
+      "prediction": {
+        "label": "receipt",
+        "candidate": "receipt",
+        "confidence": 0.9610393466481655,
+        "abstained": false
+      }
+    },
+    {
+      "truth": "receipt",
+      "id": "cord-test-3",
+      "prediction": {
+        "label": "receipt",
+        "candidate": "receipt",
+        "confidence": 0.9771248002584426,
+        "abstained": false
+      }
+    },
+    {
+      "truth": "receipt",
+      "id": "cord-test-4",
+      "prediction": {
+        "label": "receipt",
+        "candidate": "receipt",
+        "confidence": 0.8828086524911255,
+        "abstained": false
+      }
+    },
+    {
+      "truth": "receipt",
+      "id": "cord-test-5",
+      "prediction": {
+        "label": "receipt",
+        "candidate": "receipt",
+        "confidence": 0.9727244888169788,
+        "abstained": false
+      }
+    },
+    {
+      "truth": "receipt",
+      "id": "cord-test-6",
+      "prediction": {
+        "label": "receipt",
+        "candidate": "receipt",
+        "confidence": 0.9689927503062149,
+        "abstained": false
+      }
+    },
+    {
+      "truth": "receipt",
+      "id": "cord-test-7",
+      "prediction": {
+        "label": "receipt",
+        "candidate": "receipt",
+        "confidence": 0.9848455047502354,
+        "abstained": false
+      }
+    },
+    {
+      "truth": "receipt",
+      "id": "cord-test-8",
+      "prediction": {
+        "label": "receipt",
+        "candidate": "receipt",
+        "confidence": 0.9029361831878554,
+        "abstained": false
+      }
+    },
+    {
+      "truth": "receipt",
+      "id": "cord-test-10",
+      "prediction": {
+        "label": "receipt",
+        "candidate": "receipt",
+        "confidence": 0.8294389002170146,
+        "abstained": false
+      }
+    },
+    {
+      "truth": "receipt",
+      "id": "cord-test-11",
+      "prediction": {
+        "label": "receipt",
+        "candidate": "receipt",
+        "confidence": 0.9807323869122545,
+        "abstained": false
+      }
+    },
+    {
+      "truth": "receipt",
+      "id": "cord-test-12",
+      "prediction": {
+        "label": "receipt",
+        "candidate": "receipt",
+        "confidence": 0.8583383401972474,
+        "abstained": false
+      }
+    },
+    {
+      "truth": "chart",
+      "id": "chart-test-b986643f98b6195fa7176bb6591d256daa4dfb906ea706d4f487c123ff3486ad",
+      "prediction": {
+        "label": "unknown",
+        "candidate": "receipt",
+        "confidence": 0.5974895393068984,
+        "abstained": true
+      }
+    },
+    {
+      "truth": "chart",
+      "id": "chart-test-c3d54c82ff54f80abec3472dccc98de941c42bbb621ec38368ad426cea1aef05",
+      "prediction": {
+        "label": "unknown",
+        "candidate": "receipt",
+        "confidence": 0.4613030262195208,
+        "abstained": true
+      }
+    },
+    {
+      "truth": "chart",
+      "id": "chart-test-f38b2ce0c35be252f1e1fe8ff0949e50b195870114884b12cb1761f2b76443b8",
+      "prediction": {
+        "label": "chart",
+        "candidate": "chart",
+        "confidence": 0.945253148189499,
+        "abstained": false
+      }
+    },
+    {
+      "truth": "chart",
+      "id": "chart-test-4ddd444e90f1c4ba5415a5cfd719210d6da1b84b8b19f48750d25dc425221229",
+      "prediction": {
+        "label": "chart",
+        "candidate": "chart",
+        "confidence": 0.9776097939445757,
+        "abstained": false
+      }
+    },
+    {
+      "truth": "chart",
+      "id": "chart-test-23ecda2cdb326b8b0654505a5ccfa4138cb2efd74136ff1dffdd8a68cb29b7ff",
+      "prediction": {
+        "label": "chart",
+        "candidate": "chart",
+        "confidence": 0.9730658187659261,
+        "abstained": false
+      }
+    },
+    {
+      "truth": "chart",
+      "id": "chart-test-5d36bbe81054c8cae20fb602dec839ebe93d20eeba5d406c7df90f9349866ff7",
+      "prediction": {
+        "label": "chart",
+        "candidate": "chart",
+        "confidence": 0.6539232700344098,
+        "abstained": false
+      }
+    },
+    {
+      "truth": "chart",
+      "id": "chart-test-6cffe2d64761d46bb73865eadb17fc31a87c71d6cfb5f415ff28cf7bb2a8fb2c",
+      "prediction": {
+        "label": "chart",
+        "candidate": "chart",
+        "confidence": 0.9930913284270739,
+        "abstained": false
+      }
+    },
+    {
+      "truth": "chart",
+      "id": "chart-test-ad4f88cf12770f47d47ccea815f4679bbdb4c92c381d0c792ece412f543e75f1",
+      "prediction": {
+        "label": "chart",
+        "candidate": "chart",
+        "confidence": 0.8446752547669393,
+        "abstained": false
+      }
+    },
+    {
+      "truth": "chart",
+      "id": "chart-test-49a44ffa0f423a9b50654651d77693d56c0eda48e43c25e21068f42ab29def59",
+      "prediction": {
+        "label": "unknown",
+        "candidate": "chart",
+        "confidence": 0.598335512371203,
+        "abstained": true
+      }
+    },
+    {
+      "truth": "chart",
+      "id": "chart-test-40ff033c018407aa05735366340e6d1b9f0d4bb22e2b69caab9e6e4a9dfa2525",
+      "prediction": {
+        "label": "unknown",
+        "candidate": "receipt",
+        "confidence": 0.48257007845136285,
+        "abstained": true
+      }
+    },
+    {
+      "truth": "chart",
+      "id": "chart-test-d04d01ed449d4ea7a6f0368fa7cd3897c717b258ee12563eefe60073fe828d8f",
+      "prediction": {
+        "label": "chart",
+        "candidate": "chart",
+        "confidence": 0.7295338398850196,
+        "abstained": false
+      }
+    },
+    {
+      "truth": "chart",
+      "id": "chart-test-671ebbd29c04c496da8bef01398ee5fd2bc1d769d1760818c315e5019612afaa",
+      "prediction": {
+        "label": "chart",
+        "candidate": "chart",
+        "confidence": 0.8806042469146053,
+        "abstained": false
+      }
+    }
+  ],
+  "partitions": {
+    "train": [
+      "invoice-0-0.png",
+      "invoice-0-1.png",
+      "invoice-0-2.png",
+      "invoice-1-0.png",
+      "invoice-1-1.png",
+      "invoice-1-2.png",
+      "invoice-2-0.png",
+      "invoice-2-1.png",
+      "invoice-2-2.png",
+      "financial_report-0-0.png",
+      "financial_report-0-1.png",
+      "financial_report-0-2.png",
+      "financial_report-1-0.png",
+      "financial_report-1-1.png",
+      "financial_report-1-2.png",
+      "financial_report-2-0.png",
+      "financial_report-2-1.png",
+      "financial_report-2-2.png",
+      "research_paper-0-0.png",
+      "research_paper-0-1.png",
+      "research_paper-0-2.png",
+      "research_paper-1-0.png",
+      "research_paper-1-1.png",
+      "research_paper-1-2.png",
+      "research_paper-2-0.png",
+      "research_paper-2-1.png",
+      "research_paper-2-2.png",
+      "form-0-0.png",
+      "form-0-1.png",
+      "form-0-2.png",
+      "form-1-0.png",
+      "form-1-1.png",
+      "form-1-2.png",
+      "form-2-0.png",
+      "form-2-1.png",
+      "form-2-2.png",
+      "technical_manual-0-0.png",
+      "technical_manual-0-1.png",
+      "technical_manual-0-2.png",
+      "technical_manual-1-0.png",
+      "technical_manual-1-1.png",
+      "technical_manual-1-2.png",
+      "technical_manual-2-0.png",
+      "technical_manual-2-1.png",
+      "technical_manual-2-2.png",
+      "unknown-0-0.png",
+      "unknown-0-1.png",
+      "unknown-0-2.png",
+      "unknown-1-0.png",
+      "unknown-1-1.png",
+      "unknown-1-2.png",
+      "unknown-2-0.png",
+      "unknown-2-1.png",
+      "unknown-2-2.png",
+      "cord-validation-0",
+      "cord-validation-1",
+      "cord-validation-2",
+      "cord-validation-3",
+      "cord-validation-4",
+      "cord-validation-5",
+      "cord-validation-6",
+      "cord-validation-7",
+      "cord-validation-8",
+      "cord-validation-9",
+      "cord-validation-10",
+      "cord-validation-11",
+      "cord-validation-12",
+      "cord-validation-13",
+      "cord-validation-14",
+      "cord-validation-15",
+      "chart-val-fc5d9c30ad94d3aafcb4bb43c5fd0974f0ecd4de6399b1dd48295ffcba718bbd",
+      "chart-val-f868efa80a45fd8dd79469e5b737fa06c2ca11d4aca1bc23565246bee767af8e",
+      "chart-val-263e964fa157755c17a8827d169f11849e7809b861c9a32eaa98b03c0ec73bb0",
+      "chart-val-7b877d4b19ee00841003a49427e3da3ef11e01b593d8397ea5adc6af80091449",
+      "chart-val-b9fa39512b25fb89a2d96e4c7db5082f7b675770e25e4fc468a5c75af11a757b",
+      "chart-val-3bf7e6f8df6e3182f4c6f6df39580ce275b0fd5bc368e79ff0989d6e3fce2862",
+      "chart-val-0193b15f5ad1904410a54ffc0974dd3909fd62a50f360f98126f1e9cf28f24c5",
+      "chart-val-b567a241a1c8135c6125844a0e34d7b3c9780e10d3792b782971d257a97b54ce",
+      "chart-val-7a2b5b4edef8ef08b3964cc16d7eb84c44b071a2cc8d20fabc870dd8f3eeb383",
+      "chart-val-b4fb50a173c7af2c035ffafb10760764457e065939db18fce4e975d50f40b017",
+      "chart-val-9c9883319b04176ef8a125402954febaf6e8c86430df70d0cec9b9b7a2049312",
+      "chart-val-0393910b5b735c497d81031f0bbe9078cfc2f2897bc73c62968fc2f31b6f35b5",
+      "chart-val-47ada075ed50be76d7a564b95e81c39d8909933b0300bdbb51b3a3e6fd8c0de9",
+      "chart-val-28f0a834d7ca0d247da2bafc287915ef824b2263a154c6f36a934057e5645b50",
+      "chart-val-7a8de722258c28c5fdc0ad35b2dd0d27fb97fcb84704986f7bc0896166b8dbc8",
+      "chart-val-0b7090a3f819a2691f7dd696b01158224b339ffa034b9c74c1c64ec716235c2f"
+    ],
+    "calibration": [
+      "invoice-3-0.png",
+      "invoice-3-1.png",
+      "financial_report-3-0.png",
+      "financial_report-3-1.png",
+      "research_paper-3-0.png",
+      "research_paper-3-1.png",
+      "form-3-0.png",
+      "form-3-1.png",
+      "technical_manual-3-0.png",
+      "technical_manual-3-1.png",
+      "unknown-3-0.png",
+      "unknown-3-1.png",
+      "cord-validation-16",
+      "cord-validation-17",
+      "cord-validation-18",
+      "cord-validation-19",
+      "chart-val-17dbfa6b6cefc98f93cf02b66679765274c41e3b84291186dbe22bc63ee210d7",
+      "chart-val-9b95943b65efb87f162f022a654daaf5a6f9d432a599750cfdb04b5a5b9f0a97",
+      "chart-val-987a5cd6768dec549062ba0162168dadd69e224320bd4f6c2aa3a9c95e2944cb",
+      "chart-val-7707f5471087203fc872296cf1eea05c2a18fa0f4289c7ef083490497ea0c161"
+    ],
+    "test": [
+      "invoice-4-0.png",
+      "invoice-4-1.png",
+      "invoice-5-0.png",
+      "invoice-5-1.png",
+      "financial_report-4-0.png",
+      "financial_report-4-1.png",
+      "financial_report-5-0.png",
+      "financial_report-5-1.png",
+      "research_paper-4-0.png",
+      "research_paper-4-1.png",
+      "research_paper-5-0.png",
+      "research_paper-5-1.png",
+      "form-4-0.png",
+      "form-4-1.png",
+      "form-5-0.png",
+      "form-5-1.png",
+      "technical_manual-4-0.png",
+      "technical_manual-4-1.png",
+      "technical_manual-5-0.png",
+      "technical_manual-5-1.png",
+      "unknown-4-0.png",
+      "unknown-4-1.png",
+      "unknown-5-0.png",
+      "unknown-5-1.png",
+      "cord-test-0",
+      "cord-test-1",
+      "cord-test-2",
+      "cord-test-3",
+      "cord-test-4",
+      "cord-test-5",
+      "cord-test-6",
+      "cord-test-7",
+      "cord-test-8",
+      "cord-test-10",
+      "cord-test-11",
+      "cord-test-12",
+      "chart-test-b986643f98b6195fa7176bb6591d256daa4dfb906ea706d4f487c123ff3486ad",
+      "chart-test-c3d54c82ff54f80abec3472dccc98de941c42bbb621ec38368ad426cea1aef05",
+      "chart-test-f38b2ce0c35be252f1e1fe8ff0949e50b195870114884b12cb1761f2b76443b8",
+      "chart-test-4ddd444e90f1c4ba5415a5cfd719210d6da1b84b8b19f48750d25dc425221229",
+      "chart-test-23ecda2cdb326b8b0654505a5ccfa4138cb2efd74136ff1dffdd8a68cb29b7ff",
+      "chart-test-5d36bbe81054c8cae20fb602dec839ebe93d20eeba5d406c7df90f9349866ff7",
+      "chart-test-6cffe2d64761d46bb73865eadb17fc31a87c71d6cfb5f415ff28cf7bb2a8fb2c",
+      "chart-test-ad4f88cf12770f47d47ccea815f4679bbdb4c92c381d0c792ece412f543e75f1",
+      "chart-test-49a44ffa0f423a9b50654651d77693d56c0eda48e43c25e21068f42ab29def59",
+      "chart-test-40ff033c018407aa05735366340e6d1b9f0d4bb22e2b69caab9e6e4a9dfa2525",
+      "chart-test-d04d01ed449d4ea7a6f0368fa7cd3897c717b258ee12563eefe60073fe828d8f",
+      "chart-test-671ebbd29c04c496da8bef01398ee5fd2bc1d769d1760818c315e5019612afaa"
+    ]
+  }
+}

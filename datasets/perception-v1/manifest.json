@@ -1,0 +1,113 @@
+{
+  "provenance": "Original synthetic perception fixtures",
+  "seed": 2026,
+  "records": [
+    {
+      "path": "class-0.png",
+      "sha256": "8dfbf145d07a5a565cf50e65ffdcb34289047e827c8847320b6500e003dc5ecf",
+      "class": "invoice"
+    },
+    {
+      "path": "class-1.png",
+      "sha256": "25e2738894a034e54085104b5029e049798885a6afeecb41c817143d29dc796a",
+      "class": "research_paper"
+    },
+    {
+      "path": "class-2.png",
+      "sha256": "c300a8207710cbe17cef5be444f77638f22a08c5eecae0525b99fde9ff1b1e7b",
+      "class": "financial_report"
+    },
+    {
+      "path": "class-3.png",
+      "sha256": "9a8fec3396cfacb4955b87f41c8eb741367dc2443ec9e33b572f0725a4bacf9f",
+      "class": "unknown"
+    },
+    {
+      "path": "class-4.png",
+      "sha256": "adefd197c136798d2bb42eddcfcb933ed3f69f73a5c443b065b6a39844b27128",
+      "class": "invoice"
+    },
+    {
+      "path": "class-5.png",
+      "sha256": "375c1d0fedaa3a7519f6bd02a283c7c150eebf8f3561ee70a745eb048d90b9cd",
+      "class": "research_paper"
+    },
+    {
+      "path": "class-6.png",
+      "sha256": "f109e64ab24b837bc768541c8185bec6feb8dc8b54417d4dcdf6a2bebeb3f35c",
+      "class": "financial_report"
+    },
+    {
+      "path": "class-7.png",
+      "sha256": "0900b8d92ce5425ad7f6ad71da56f90dd994b8a58e22a7b0e2eedbb94de730ef",
+      "class": "unknown"
+    },
+    {
+      "path": "chart-0.png",
+      "sha256": "73edff739ca9bacebf2275933e0aafe6aa3ef82508c1a59644dedfbffff18607",
+      "heights": [
+        40,
+        95,
+        140
+      ]
+    },
+    {
+      "path": "chart-1.png",
+      "sha256": "b294c0b570ecee77e3ccc9d9970370385907e4f407d97ade353a946ee90446c6",
+      "heights": [
+        120,
+        60,
+        180
+      ]
+    },
+    {
+      "path": "chart-2.png",
+      "sha256": "ab54a95c20394590b33564c1694bee948ed9c10028601296b1ac526ba3664aab",
+      "heights": [
+        75,
+        150,
+        50
+      ]
+    },
+    {
+      "path": "texture-0-clean.png",
+      "sha256": "a73bca9ad7e8939d6dfee1948879c738e245103040ea6b33330a757648e8ad3e",
+      "condition": "clean"
+    },
+    {
+      "path": "texture-0-altered.png",
+      "sha256": "9fd4177312c130d3b160e8344ae227f826ae86d4ddbcefd74cb9336e8bd32ab1",
+      "condition": "altered"
+    },
+    {
+      "path": "texture-1-clean.png",
+      "sha256": "a32e30e89394689381ffb59a5ddeced2a250b8e00f1d69c37252710bcabd78ee",
+      "condition": "clean"
+    },
+    {
+      "path": "texture-1-altered.png",
+      "sha256": "973c144010a321b613fd6b6817c061c2a419014621fb495f1177ed3c82a9f45e",
+      "condition": "altered"
+    },
+    {
+      "path": "texture-2-clean.png",
+      "sha256": "98d61fa6bc054169e38b9705a516ca10000abf490d77f4598c5584fffe9ff215",
+      "condition": "clean"
+    },
+    {
+      "path": "texture-2-altered.png",
+      "sha256": "06141632761c181282167c61979f5bfc9b6678d93a48af1c64c2b11be542cf4f",
+      "condition": "altered"
+    },
+    {
+      "path": "texture-3-clean.png",
+      "sha256": "96534561b8a5c68b7b8387452e0358529d65c8a55fb6050caaca113d7051f610",
+      "condition": "clean"
+    },
+    {
+      "path": "texture-3-altered.png",
+      "sha256": "84398a6382505b31730965c52c20df95a0726990f831d6831c2bb0fe62102a09",
+      "condition": "altered"
+    }
+  ]
+}

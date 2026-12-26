@@ -1,0 +1,133 @@
+{
+  "samples": 3,
+  "exact_accuracy": 1.0,
+  "rows": [
+    {
+      "path": "expenses-0.pdf",
+      "sha256": "cac15ce9c1c7f879d0a7ff4a32625f4631196a23f584fe0195962e66bb29a665",
+      "truth": "32.75",
+      "question": "What is the sum of total across pages?",
+      "prediction": {
+        "answer": "32.75",
+        "method": "cross_page_sum",
+        "evidence": [
+          {
+            "key": "total",
+            "value": "12.50",
+            "page": 1,
+            "bbox": [
+              90.0,
+              86.35,
+              206.18,
+              116.58
+            ],
+            "evidence": "Total: 12.50",
+            "confidence": null
+          },
+          {
+            "key": "total",
+            "value": "20.25",
+            "page": 2,
+            "bbox": [
+              90.0,
+              86.35,
+              206.18,
+              116.58
+            ],
+            "evidence": "Total: 20.25",
+            "confidence": null
+          }
+        ]
+      }
+    },
+    {
+      "path": "expenses-1.pdf",
+      "sha256": "e60ea7487c63bfea66a8e054cb39cdc15904ff9d4415a697c715b1995b1995d3",
+      "truth": "194.65",
+      "question": "What is the sum of total across pages?",
+      "prediction": {
+        "answer": "194.65",
+        "method": "cross_page_sum",
+        "evidence": [
+          {
+            "key": "total",
+            "value": "100.00",
+            "page": 1,
+            "bbox": [
+              90.0,
+              86.35,
+              218.41,
+              116.58
+            ],
+            "evidence": "Total: 100.00",
+            "confidence": null
+          },
+          {
+            "key": "total",
+            "value": "75.40",
+            "page": 2,
+            "bbox": [
+              90.0,
+              86.35,
+              206.18,
+              116.58
+            ],
+            "evidence": "Total: 75.40",
+            "confidence": null
+          },
+          {
+            "key": "total",
+            "value": "19.25",
+            "page": 3,
+            "bbox": [
+              90.0,
+              86.35,
+              206.18,
+              116.58
+            ],
+            "evidence": "Total: 19.25",
+            "confidence": null
+          }
+        ]
+      }
+    },
+    {
+      "path": "expenses-2.pdf",
+      "sha256": "327563fbe486cebe7d9c54785b529eb8fd86d372558db28719f8ed30c91b0a0f",
+      "truth": "22.99",
+      "question": "What is the sum of total across pages?",
+      "prediction": {
+        "answer": "22.99",
+        "method": "cross_page_sum",
+        "evidence": [
+          {
+            "key": "total",
+            "value": "9.99",
+            "page": 1,
+            "bbox": [
+              90.0,
+              86.35,
+              193.95,
+              116.58
+            ],
+            "evidence": "Total: 9.99",
+            "confidence": null
+          },
+          {
+            "key": "total",
+            "value": "13.00",
+            "page": 2,
+            "bbox": [
+              90.0,
+              86.35,
+              206.18,
+              116.58
+            ],
+            "evidence": "Total: 13.00",
+            "confidence": null
+          }
+        ]
+      }
+    }
+  ]
+}

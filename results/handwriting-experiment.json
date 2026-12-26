@@ -1,0 +1,93 @@
+{
+  "samples": 6,
+  "exact_accuracy": 0.3333333333333333,
+  "mean_cer": 0.16666666666666666,
+  "mean_seconds": 0.16723500000080094,
+  "rows": [
+    {
+      "path": "line-0.png",
+      "sha256": "5349617b2a2bdd77d9862e284ef8a0535ba6fc10d867cee5c6653444a3cbd949",
+      "truth": "3876",
+      "indices": [
+        1118,
+        1149,
+        857,
+        490
+      ],
+      "prediction": "8876",
+      "cer": 0.25,
+      "seconds": 0.2074873999990814
+    },
+    {
+      "path": "line-1.png",
+      "sha256": "d87d0a279ab32fa059ff2566495ea862e0bea091927e7124c498d71f1f5cb6df",
+      "truth": "8685",
+      "indices": [
+        123,
+        680,
+        224,
+        1333
+      ],
+      "prediction": "1685",
+      "cer": 0.25,
+      "seconds": 0.1442869000020437
+    },
+    {
+      "path": "line-2.png",
+      "sha256": "ecae1cf5dd3556d32a2f1aba4e65d699dbe028950b556847b9cbe0222a595aab",
+      "truth": "9701",
+      "indices": [
+        1316,
+        707,
+        1359,
+        1377
+      ],
+      "prediction": "9701",
+      "cer": 0.0,
+      "seconds": 0.14629390000118292
+    },
+    {
+      "path": "line-3.png",
+      "sha256": "96f21ea39ca9cbd5f63acbb20298ef4ff6dc8e0a9a7bbf1d6341d22836146c46",
+      "truth": "0299",
+      "indices": [
+        546,
+        436,
+        1612,
+        849
+      ],
+      "prediction": "0199",
+      "cer": 0.25,
+      "seconds": 0.1488783999993757
+    },
+    {
+      "path": "line-4.png",
+      "sha256": "7e4853fe31595e67643793ce301d11bea20aab848dd48485bbb4b0bf47b0a07a",
+      "truth": "9043",
+      "indices": [
+        295,
+        1598,
+        24,
+        89
+      ],
+      "prediction": "9043",
+      "cer": 0.0,
+      "seconds": 0.20315400000254158
+    },
+    {
+      "path": "line-5.png",
+      "sha256": "5d1c343cb7bc0ec51f1d0b2032261bfd8864b69aca9982b36a8444948a14ff93",
+      "truth": "5134",
+      "indices": [
+        1322,
+        517,
+        649,
+        121
+      ],
+      "prediction": "5139",
+      "cer": 0.25,
+      "seconds": 0.15330940000058035
+    }
+  ],
+  "limitations": "Composited handwritten digit lines, not natural handwritten sentences."
+}

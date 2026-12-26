@@ -1,0 +1,6936 @@
+{
+  "seed": 20261227,
+  "provenance": "Original synthetic multi-domain templates",
+  "records": [
+    {
+      "path": "invoice-0-0.png",
+      "sha256": "cda44e6ef0ca0c9dea8b8bbf5d6c02ab7e2bbf11878c8045b35858931c6419d2",
+      "domain": "invoice",
+      "split": "train",
+      "template": "invoice-0",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "invoice id",
+          "label": "Invoice ID",
+          "value": "IN-26316"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "4"
+        },
+        {
+          "key": "date",
+          "label": "Billing Date",
+          "value": "2026-02-19"
+        },
+        {
+          "key": "total",
+          "label": "Total",
+          "value": "6121.15"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Invoice for services",
+          "bbox": [
+            35,
+            31,
+            351,
+            56
+          ]
+        },
+        {
+          "text": "Invoice ID: IN-26316",
+          "bbox": [
+            35,
+            101,
+            310,
+            123
+          ]
+        },
+        {
+          "text": "Page Number: 4",
+          "bbox": [
+            35,
+            166,
+            255,
+            194
+          ]
+        },
+        {
+          "text": "Billing Date: 2026-02-19",
+          "bbox": [
+            35,
+            231,
+            361,
+            259
+          ]
+        },
+        {
+          "text": "Total: 6121.15",
+          "bbox": [
+            35,
+            296,
+            228,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "invoice-0-1.png",
+      "sha256": "fcd6b5bbe0f6ed7c885cfcd1e804cd10d8eb4c4588c003bb06aefff2d1c67412",
+      "domain": "invoice",
+      "split": "train",
+      "template": "invoice-0",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "total",
+          "label": "Total",
+          "value": "5170.51"
+        },
+        {
+          "key": "date",
+          "label": "Billing Date",
+          "value": "2026-11-08"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice ID",
+          "value": "IN-22329"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "4"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Invoice for services",
+          "bbox": [
+            35,
+            31,
+            351,
+            56
+          ]
+        },
+        {
+          "text": "Total: 5170.51",
+          "bbox": [
+            35,
+            101,
+            228,
+            123
+          ]
+        },
+        {
+          "text": "Billing Date: 2026-11-08",
+          "bbox": [
+            35,
+            166,
+            361,
+            194
+          ]
+        },
+        {
+          "text": "Invoice ID: IN-22329",
+          "bbox": [
+            35,
+            231,
+            310,
+            253
+          ]
+        },
+        {
+          "text": "Page Number: 4",
+          "bbox": [
+            35,
+            296,
+            255,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "invoice-0-2.png",
+      "sha256": "274f956d37cc49cb8ef89c3b2708b229139d2c46c1635748f3e90ef4e580c543",
+      "domain": "invoice",
+      "split": "train",
+      "template": "invoice-0",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "date",
+          "label": "Billing Date",
+          "value": "2026-04-14"
+        },
+        {
+          "key": "total",
+          "label": "Total",
+          "value": "5561.98"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice ID",
+          "value": "IN-96986"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "8"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Invoice for services",
+          "bbox": [
+            35,
+            31,
+            351,
+            56
+          ]
+        },
+        {
+          "text": "Billing Date: 2026-04-14",
+          "bbox": [
+            35,
+            101,
+            361,
+            129
+          ]
+        },
+        {
+          "text": "Total: 5561.98",
+          "bbox": [
+            35,
+            166,
+            228,
+            188
+          ]
+        },
+        {
+          "text": "Invoice ID: IN-96986",
+          "bbox": [
+            35,
+            231,
+            310,
+            253
+          ]
+        },
+        {
+          "text": "Page Number: 8",
+          "bbox": [
+            35,
+            296,
+            255,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "invoice-1-0.png",
+      "sha256": "4d37e07ab612f73ef53edeebe3d22ad3a3d21332d5760c13caab4a8066834080",
+      "domain": "invoice",
+      "split": "train",
+      "template": "invoice-1",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "invoice id",
+          "label": "Invoice Number",
+          "value": "IN-73626"
+        },
+        {
+          "key": "total",
+          "label": "Grand Total",
+          "value": "8024.44"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "1"
+        },
+        {
+          "key": "date",
+          "label": "Issue Date",
+          "value": "2026-09-04"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Purchase invoice",
+          "bbox": [
+            42,
+            31,
+            322,
+            56
+          ]
+        },
+        {
+          "text": "Invoice Number: IN-73626",
+          "bbox": [
+            42,
+            101,
+            395,
+            123
+          ]
+        },
+        {
+          "text": "Grand Total: 8024.44",
+          "bbox": [
+            42,
+            166,
+            327,
+            188
+          ]
+        },
+        {
+          "text": "Page Number: 1",
+          "bbox": [
+            42,
+            231,
+            262,
+            259
+          ]
+        },
+        {
+          "text": "Issue Date: 2026-09-04",
+          "bbox": [
+            42,
+            296,
+            358,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "invoice-1-1.png",
+      "sha256": "73260991ca0c2a6f25759730844d5f8af57d597b9309091ad347f2daafd67475",
+      "domain": "invoice",
+      "split": "train",
+      "template": "invoice-1",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "total",
+          "label": "Grand Total",
+          "value": "5337.43"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Number",
+          "value": "IN-83339"
+        },
+        {
+          "key": "date",
+          "label": "Issue Date",
+          "value": "2026-03-08"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "4"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Purchase invoice",
+          "bbox": [
+            42,
+            31,
+            322,
+            56
+          ]
+        },
+        {
+          "text": "Grand Total: 5337.43",
+          "bbox": [
+            42,
+            101,
+            327,
+            123
+          ]
+        },
+        {
+          "text": "Invoice Number: IN-83339",
+          "bbox": [
+            42,
+            166,
+            395,
+            188
+          ]
+        },
+        {
+          "text": "Issue Date: 2026-03-08",
+          "bbox": [
+            42,
+            231,
+            358,
+            253
+          ]
+        },
+        {
+          "text": "Page Number: 4",
+          "bbox": [
+            42,
+            296,
+            262,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "invoice-1-2.png",
+      "sha256": "ebb64b94541ac93d4eb6fa9d9aed2f61cd4dea8734c2f3a6c67a4d26f5a71256",
+      "domain": "invoice",
+      "split": "train",
+      "template": "invoice-1",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "3"
+        },
+        {
+          "key": "total",
+          "label": "Grand Total",
+          "value": "8276.79"
+        },
+        {
+          "key": "date",
+          "label": "Issue Date",
+          "value": "2026-04-02"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Number",
+          "value": "IN-77718"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Purchase invoice",
+          "bbox": [
+            42,
+            31,
+            322,
+            56
+          ]
+        },
+        {
+          "text": "Page Number: 3",
+          "bbox": [
+            42,
+            101,
+            262,
+            129
+          ]
+        },
+        {
+          "text": "Grand Total: 8276.79",
+          "bbox": [
+            42,
+            166,
+            327,
+            188
+          ]
+        },
+        {
+          "text": "Issue Date: 2026-04-02",
+          "bbox": [
+            42,
+            231,
+            358,
+            253
+          ]
+        },
+        {
+          "text": "Invoice Number: IN-77718",
+          "bbox": [
+            42,
+            296,
+            395,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "invoice-2-0.png",
+      "sha256": "d1ddaa5d52af2e68164a153e2bba8c5d506fbdac1d044c06c331d7dbe85ba30b",
+      "domain": "invoice",
+      "split": "train",
+      "template": "invoice-2",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "total",
+          "label": "Amount Due",
+          "value": "5808.59"
+        },
+        {
+          "key": "date",
+          "label": "Date Issued",
+          "value": "2026-07-05"
+        },
+        {
+          "key": "invoice id",
+          "label": "Bill ID",
+          "value": "IN-62486"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "5"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Billing statement",
+          "bbox": [
+            49,
+            31,
+            321,
+            63
+          ]
+        },
+        {
+          "text": "Amount Due: 5808.59",
+          "bbox": [
+            48,
+            101,
+            343,
+            123
+          ]
+        },
+        {
+          "text": "Date Issued: 2026-07-05",
+          "bbox": [
+            49,
+            166,
+            382,
+            188
+          ]
+        },
+        {
+          "text": "Bill ID: IN-62486",
+          "bbox": [
+            49,
+            231,
+            269,
+            253
+          ]
+        },
+        {
+          "text": "Page Number: 5",
+          "bbox": [
+            49,
+            296,
+            269,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "invoice-2-1.png",
+      "sha256": "ad3d30358c615d1d6e7aab944a07d120dfc62f764a7b0aa3ae93b91dc9c58d36",
+      "domain": "invoice",
+      "split": "train",
+      "template": "invoice-2",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "total",
+          "label": "Amount Due",
+          "value": "7303.26"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "2"
+        },
+        {
+          "key": "date",
+          "label": "Date Issued",
+          "value": "2026-01-05"
+        },
+        {
+          "key": "invoice id",
+          "label": "Bill ID",
+          "value": "IN-59773"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Billing statement",
+          "bbox": [
+            49,
+            31,
+            321,
+            63
+          ]
+        },
+        {
+          "text": "Amount Due: 7303.26",
+          "bbox": [
+            48,
+            101,
+            343,
+            123
+          ]
+        },
+        {
+          "text": "Page Number: 2",
+          "bbox": [
+            49,
+            166,
+            269,
+            194
+          ]
+        },
+        {
+          "text": "Date Issued: 2026-01-05",
+          "bbox": [
+            49,
+            231,
+            382,
+            253
+          ]
+        },
+        {
+          "text": "Bill ID: IN-59773",
+          "bbox": [
+            49,
+            296,
+            269,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "invoice-2-2.png",
+      "sha256": "ad6755984af3d7aeea5e69b67f1ef0b4e08f9f8724be269b6a2d21bb57873d50",
+      "domain": "invoice",
+      "split": "train",
+      "template": "invoice-2",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "invoice id",
+          "label": "Bill ID",
+          "value": "IN-28571"
+        },
+        {
+          "key": "total",
+          "label": "Amount Due",
+          "value": "4122.49"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "5"
+        },
+        {
+          "key": "date",
+          "label": "Date Issued",
+          "value": "2026-11-26"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Billing statement",
+          "bbox": [
+            49,
+            31,
+            321,
+            63
+          ]
+        },
+        {
+          "text": "Bill ID: IN-28571",
+          "bbox": [
+            49,
+            101,
+            269,
+            123
+          ]
+        },
+        {
+          "text": "Amount Due: 4122.49",
+          "bbox": [
+            48,
+            166,
+            343,
+            188
+          ]
+        },
+        {
+          "text": "Page Number: 5",
+          "bbox": [
+            49,
+            231,
+            269,
+            259
+          ]
+        },
+        {
+          "text": "Date Issued: 2026-11-26",
+          "bbox": [
+            49,
+            296,
+            382,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "invoice-3-0.png",
+      "sha256": "f14c3d87310aab72103bfca66ac0b30691177f654b0cb3f3be1f405ffc672ddf",
+      "domain": "invoice",
+      "split": "calibration",
+      "template": "invoice-3",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "date",
+          "label": "Invoice Date",
+          "value": "2026-06-05"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Ref",
+          "value": "IN-50256"
+        },
+        {
+          "key": "total",
+          "label": "Balance Due",
+          "value": "6548.40"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "3"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Invoice payment request",
+          "bbox": [
+            56,
+            31,
+            454,
+            63
+          ]
+        },
+        {
+          "text": "Invoice Date: 2026-06-05",
+          "bbox": [
+            56,
+            101,
+            396,
+            123
+          ]
+        },
+        {
+          "text": "Invoice Ref: IN-50256",
+          "bbox": [
+            56,
+            166,
+            348,
+            188
+          ]
+        },
+        {
+          "text": "Balance Due: 6548.40",
+          "bbox": [
+            56,
+            231,
+            356,
+            253
+          ]
+        },
+        {
+          "text": "Page Number: 3",
+          "bbox": [
+            56,
+            296,
+            276,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "invoice-3-1.png",
+      "sha256": "7141277cfdd9fb4310276f14f369d3566597d5871ae8138ada6f4750bb0311e9",
+      "domain": "invoice",
+      "split": "calibration",
+      "template": "invoice-3",
+      "condition": "blur",
+      "fields": [
+        {
+          "key": "total",
+          "label": "Balance Due",
+          "value": "1677.29"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "4"
+        },
+        {
+          "key": "date",
+          "label": "Invoice Date",
+          "value": "2026-10-23"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Ref",
+          "value": "IN-47624"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Invoice payment request",
+          "bbox": [
+            56,
+            31,
+            454,
+            63
+          ]
+        },
+        {
+          "text": "Balance Due: 1677.29",
+          "bbox": [
+            56,
+            101,
+            356,
+            123
+          ]
+        },
+        {
+          "text": "Page Number: 4",
+          "bbox": [
+            56,
+            166,
+            276,
+            194
+          ]
+        },
+        {
+          "text": "Invoice Date: 2026-10-23",
+          "bbox": [
+            56,
+            231,
+            396,
+            253
+          ]
+        },
+        {
+          "text": "Invoice Ref: IN-47624",
+          "bbox": [
+            56,
+            296,
+            348,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "invoice-4-0.png",
+      "sha256": "bcba7d150cc77abf79dfd6d8af6c69425d8680cf73ca71b8f32febfca26ecbca",
+      "domain": "invoice",
+      "split": "test",
+      "template": "invoice-4",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "total",
+          "label": "Final Total",
+          "value": "949.70"
+        },
+        {
+          "key": "invoice id",
+          "label": "Billing Reference",
+          "value": "IN-17630"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "7"
+        },
+        {
+          "key": "date",
+          "label": "Statement Date",
+          "value": "2026-07-12"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Payment invoice",
+          "bbox": [
+            63,
+            31,
+            331,
+            63
+          ]
+        },
+        {
+          "text": "Final Total: 949.70",
+          "bbox": [
+            63,
+            101,
+            313,
+            123
+          ]
+        },
+        {
+          "text": "Billing Reference: IN-17630",
+          "bbox": [
+            63,
+            166,
+            434,
+            194
+          ]
+        },
+        {
+          "text": "Page Number: 7",
+          "bbox": [
+            63,
+            231,
+            283,
+            259
+          ]
+        },
+        {
+          "text": "Statement Date: 2026-07-12",
+          "bbox": [
+            63,
+            296,
+            444,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "invoice-4-1.png",
+      "sha256": "a6c56e41aa3dce78b38c5fdaa16a429bc94b10958839db26cace0a014218871c",
+      "domain": "invoice",
+      "split": "test",
+      "template": "invoice-4",
+      "condition": "blur",
+      "fields": [
+        {
+          "key": "date",
+          "label": "Statement Date",
+          "value": "2026-11-26"
+        },
+        {
+          "key": "invoice id",
+          "label": "Billing Reference",
+          "value": "IN-46027"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "5"
+        },
+        {
+          "key": "total",
+          "label": "Final Total",
+          "value": "4154.08"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Payment invoice",
+          "bbox": [
+            63,
+            31,
+            331,
+            63
+          ]
+        },
+        {
+          "text": "Statement Date: 2026-11-26",
+          "bbox": [
+            63,
+            101,
+            444,
+            123
+          ]
+        },
+        {
+          "text": "Billing Reference: IN-46027",
+          "bbox": [
+            63,
+            166,
+            434,
+            194
+          ]
+        },
+        {
+          "text": "Page Number: 5",
+          "bbox": [
+            63,
+            231,
+            283,
+            259
+          ]
+        },
+        {
+          "text": "Final Total: 4154.08",
+          "bbox": [
+            63,
+            296,
+            330,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "invoice-5-0.png",
+      "sha256": "fb0a20db2f03a629c6f47b6e0eec754aa1a1c6b37217543f72bafe714780836b",
+      "domain": "invoice",
+      "split": "test",
+      "template": "invoice-5",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "total",
+          "label": "Amount Payable",
+          "value": "5786.40"
+        },
+        {
+          "key": "date",
+          "label": "Charge Date",
+          "value": "2026-03-25"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "1"
+        },
+        {
+          "key": "invoice id",
+          "label": "Billing Number",
+          "value": "IN-76948"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Service bill",
+          "bbox": [
+            70,
+            31,
+            248,
+            56
+          ]
+        },
+        {
+          "text": "Amount Payable: 5786.40",
+          "bbox": [
+            69,
+            101,
+            418,
+            129
+          ]
+        },
+        {
+          "text": "Charge Date: 2026-03-25",
+          "bbox": [
+            70,
+            166,
+            414,
+            194
+          ]
+        },
+        {
+          "text": "Page Number: 1",
+          "bbox": [
+            70,
+            231,
+            290,
+            259
+          ]
+        },
+        {
+          "text": "Billing Number: IN-76948",
+          "bbox": [
+            70,
+            296,
+            409,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "invoice-5-1.png",
+      "sha256": "06d2b00da33fc64f085e22b4775e25ee485707d8b00e59ea7210eac08a947156",
+      "domain": "invoice",
+      "split": "test",
+      "template": "invoice-5",
+      "condition": "blur",
+      "fields": [
+        {
+          "key": "invoice id",
+          "label": "Billing Number",
+          "value": "IN-38832"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "6"
+        },
+        {
+          "key": "date",
+          "label": "Charge Date",
+          "value": "2026-01-10"
+        },
+        {
+          "key": "total",
+          "label": "Amount Payable",
+          "value": "1318.39"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Service bill",
+          "bbox": [
+            70,
+            31,
+            248,
+            56
+          ]
+        },
+        {
+          "text": "Billing Number: IN-38832",
+          "bbox": [
+            70,
+            101,
+            409,
+            129
+          ]
+        },
+        {
+          "text": "Page Number: 6",
+          "bbox": [
+            70,
+            166,
+            290,
+            194
+          ]
+        },
+        {
+          "text": "Charge Date: 2026-01-10",
+          "bbox": [
+            70,
+            231,
+            414,
+            259
+          ]
+        },
+        {
+          "text": "Amount Payable: 1318.39",
+          "bbox": [
+            69,
+            296,
+            418,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "financial_report-0-0.png",
+      "sha256": "c709d2e2048ee1268468b5661ac15e6461307a867b009c35a82eea86840debb6",
+      "domain": "financial_report",
+      "split": "train",
+      "template": "financial_report-0",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "1"
+        },
+        {
+          "key": "liabilities",
+          "label": "Total Liabilities",
+          "value": "6380.88"
+        },
+        {
+          "key": "profit",
+          "label": "Net Profit",
+          "value": "7392.73"
+        },
+        {
+          "key": "assets",
+          "label": "Total Assets",
+          "value": "2802.09"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Annual financial report",
+          "bbox": [
+            35,
+            31,
+            404,
+            63
+          ]
+        },
+        {
+          "text": "Page Number: 1",
+          "bbox": [
+            35,
+            101,
+            255,
+            129
+          ]
+        },
+        {
+          "text": "Total Liabilities: 6380.88",
+          "bbox": [
+            35,
+            166,
+            362,
+            188
+          ]
+        },
+        {
+          "text": "Net Profit: 7392.73",
+          "bbox": [
+            35,
+            231,
+            286,
+            253
+          ]
+        },
+        {
+          "text": "Total Assets: 2802.09",
+          "bbox": [
+            35,
+            296,
+            326,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "financial_report-0-1.png",
+      "sha256": "90cfa2b7091d826e268ddfacf61102290363a19e2f310e11863b7d7924b6d599",
+      "domain": "financial_report",
+      "split": "train",
+      "template": "financial_report-0",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "profit",
+          "label": "Net Profit",
+          "value": "5411.72"
+        },
+        {
+          "key": "assets",
+          "label": "Total Assets",
+          "value": "5860.29"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "5"
+        },
+        {
+          "key": "liabilities",
+          "label": "Total Liabilities",
+          "value": "7766.44"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Annual financial report",
+          "bbox": [
+            35,
+            31,
+            404,
+            63
+          ]
+        },
+        {
+          "text": "Net Profit: 5411.72",
+          "bbox": [
+            35,
+            101,
+            286,
+            123
+          ]
+        },
+        {
+          "text": "Total Assets: 5860.29",
+          "bbox": [
+            35,
+            166,
+            326,
+            188
+          ]
+        },
+        {
+          "text": "Page Number: 5",
+          "bbox": [
+            35,
+            231,
+            255,
+            259
+          ]
+        },
+        {
+          "text": "Total Liabilities: 7766.44",
+          "bbox": [
+            35,
+            296,
+            362,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "financial_report-0-2.png",
+      "sha256": "2430c4b8e00fda9e38c35bde19323dbdca636c68858a146bd2f6196bbf182f28",
+      "domain": "financial_report",
+      "split": "train",
+      "template": "financial_report-0",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "8"
+        },
+        {
+          "key": "profit",
+          "label": "Net Profit",
+          "value": "1526.64"
+        },
+        {
+          "key": "assets",
+          "label": "Total Assets",
+          "value": "7309.44"
+        },
+        {
+          "key": "liabilities",
+          "label": "Total Liabilities",
+          "value": "7838.62"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Annual financial report",
+          "bbox": [
+            35,
+            31,
+            404,
+            63
+          ]
+        },
+        {
+          "text": "Page Number: 8",
+          "bbox": [
+            35,
+            101,
+            255,
+            129
+          ]
+        },
+        {
+          "text": "Net Profit: 1526.64",
+          "bbox": [
+            35,
+            166,
+            286,
+            188
+          ]
+        },
+        {
+          "text": "Total Assets: 7309.44",
+          "bbox": [
+            35,
+            231,
+            326,
+            253
+          ]
+        },
+        {
+          "text": "Total Liabilities: 7838.62",
+          "bbox": [
+            35,
+            296,
+            362,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "financial_report-1-0.png",
+      "sha256": "f1324f1157d8b052315104b5da73b9d7cd8ad0f996634bacac718816ab851fe5",
+      "domain": "financial_report",
+      "split": "train",
+      "template": "financial_report-1",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "assets",
+          "label": "Assets",
+          "value": "5400.21"
+        },
+        {
+          "key": "liabilities",
+          "label": "Liabilities",
+          "value": "2934.21"
+        },
+        {
+          "key": "profit",
+          "label": "Net Income",
+          "value": "5883.02"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "5"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Balance sheet statement",
+          "bbox": [
+            42,
+            31,
+            440,
+            56
+          ]
+        },
+        {
+          "text": "Assets: 5400.21",
+          "bbox": [
+            41,
+            101,
+            258,
+            123
+          ]
+        },
+        {
+          "text": "Liabilities: 2934.21",
+          "bbox": [
+            42,
+            166,
+            294,
+            188
+          ]
+        },
+        {
+          "text": "Net Income: 5883.02",
+          "bbox": [
+            42,
+            231,
+            322,
+            253
+          ]
+        },
+        {
+          "text": "Page Number: 5",
+          "bbox": [
+            42,
+            296,
+            262,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "financial_report-1-1.png",
+      "sha256": "3f701f1265d1245cc364a80f68273bc085a284f3a05748d7d5a7c89b3e7497cb",
+      "domain": "financial_report",
+      "split": "train",
+      "template": "financial_report-1",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "profit",
+          "label": "Net Income",
+          "value": "6570.74"
+        },
+        {
+          "key": "liabilities",
+          "label": "Liabilities",
+          "value": "5881.53"
+        },
+        {
+          "key": "assets",
+          "label": "Assets",
+          "value": "6574.15"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "8"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Balance sheet statement",
+          "bbox": [
+            42,
+            31,
+            440,
+            56
+          ]
+        },
+        {
+          "text": "Net Income: 6570.74",
+          "bbox": [
+            42,
+            101,
+            322,
+            123
+          ]
+        },
+        {
+          "text": "Liabilities: 5881.53",
+          "bbox": [
+            42,
+            166,
+            294,
+            188
+          ]
+        },
+        {
+          "text": "Assets: 6574.15",
+          "bbox": [
+            41,
+            231,
+            258,
+            253
+          ]
+        },
+        {
+          "text": "Page Number: 8",
+          "bbox": [
+            42,
+            296,
+            262,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "financial_report-1-2.png",
+      "sha256": "400f65d3515f921f4f30be2e56d5507a6cc9a338a87bf72cda8c54f59ac6e492",
+      "domain": "financial_report",
+      "split": "train",
+      "template": "financial_report-1",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "liabilities",
+          "label": "Liabilities",
+          "value": "6324.29"
+        },
+        {
+          "key": "profit",
+          "label": "Net Income",
+          "value": "6351.64"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "5"
+        },
+        {
+          "key": "assets",
+          "label": "Assets",
+          "value": "1777.76"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Balance sheet statement",
+          "bbox": [
+            42,
+            31,
+            440,
+            56
+          ]
+        },
+        {
+          "text": "Liabilities: 6324.29",
+          "bbox": [
+            42,
+            101,
+            294,
+            123
+          ]
+        },
+        {
+          "text": "Net Income: 6351.64",
+          "bbox": [
+            42,
+            166,
+            322,
+            188
+          ]
+        },
+        {
+          "text": "Page Number: 5",
+          "bbox": [
+            42,
+            231,
+            262,
+            259
+          ]
+        },
+        {
+          "text": "Assets: 1777.76",
+          "bbox": [
+            41,
+            296,
+            258,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "financial_report-2-0.png",
+      "sha256": "b318524ddfb1a95054e8f4e987022611d82498c6d4064b23c97197cae813e4c7",
+      "domain": "financial_report",
+      "split": "train",
+      "template": "financial_report-2",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "2"
+        },
+        {
+          "key": "profit",
+          "label": "Profit",
+          "value": "5969.98"
+        },
+        {
+          "key": "assets",
+          "label": "Asset Value",
+          "value": "1236.71"
+        },
+        {
+          "key": "liabilities",
+          "label": "Debt",
+          "value": "3848.42"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Financial results summary",
+          "bbox": [
+            49,
+            31,
+            476,
+            63
+          ]
+        },
+        {
+          "text": "Page Number: 2",
+          "bbox": [
+            49,
+            101,
+            269,
+            129
+          ]
+        },
+        {
+          "text": "Profit: 5969.98",
+          "bbox": [
+            49,
+            166,
+            245,
+            188
+          ]
+        },
+        {
+          "text": "Asset Value: 1236.71",
+          "bbox": [
+            48,
+            231,
+            336,
+            253
+          ]
+        },
+        {
+          "text": "Debt: 3848.42",
+          "bbox": [
+            49,
+            296,
+            239,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "financial_report-2-1.png",
+      "sha256": "8bd9bd38d596ac5326a68ae0f6c5579c423c52aece8b3b790897e6565755bdbc",
+      "domain": "financial_report",
+      "split": "train",
+      "template": "financial_report-2",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "5"
+        },
+        {
+          "key": "profit",
+          "label": "Profit",
+          "value": "7106.14"
+        },
+        {
+          "key": "assets",
+          "label": "Asset Value",
+          "value": "4625.04"
+        },
+        {
+          "key": "liabilities",
+          "label": "Debt",
+          "value": "6138.16"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Financial results summary",
+          "bbox": [
+            49,
+            31,
+            476,
+            63
+          ]
+        },
+        {
+          "text": "Page Number: 5",
+          "bbox": [
+            49,
+            101,
+            269,
+            129
+          ]
+        },
+        {
+          "text": "Profit: 7106.14",
+          "bbox": [
+            49,
+            166,
+            245,
+            188
+          ]
+        },
+        {
+          "text": "Asset Value: 4625.04",
+          "bbox": [
+            48,
+            231,
+            336,
+            253
+          ]
+        },
+        {
+          "text": "Debt: 6138.16",
+          "bbox": [
+            49,
+            296,
+            239,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "financial_report-2-2.png",
+      "sha256": "72b841de057d7ec6f95256c685feaa976459f98afd61e942edb6c721024fd0b4",
+      "domain": "financial_report",
+      "split": "train",
+      "template": "financial_report-2",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "liabilities",
+          "label": "Debt",
+          "value": "5281.15"
+        },
+        {
+          "key": "profit",
+          "label": "Profit",
+          "value": "4813.53"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "6"
+        },
+        {
+          "key": "assets",
+          "label": "Asset Value",
+          "value": "4887.68"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Financial results summary",
+          "bbox": [
+            49,
+            31,
+            476,
+            63
+          ]
+        },
+        {
+          "text": "Debt: 5281.15",
+          "bbox": [
+            49,
+            101,
+            239,
+            123
+          ]
+        },
+        {
+          "text": "Profit: 4813.53",
+          "bbox": [
+            49,
+            166,
+            245,
+            188
+          ]
+        },
+        {
+          "text": "Page Number: 6",
+          "bbox": [
+            49,
+            231,
+            269,
+            259
+          ]
+        },
+        {
+          "text": "Asset Value: 4887.68",
+          "bbox": [
+            48,
+            296,
+            336,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "financial_report-3-0.png",
+      "sha256": "6cace7afb507f1af18ca989e8fd1594fd90c0e1c1943a4f75716ef7cf9f518ae",
+      "domain": "financial_report",
+      "split": "calibration",
+      "template": "financial_report-3",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "liabilities",
+          "label": "Liability Total",
+          "value": "1451.52"
+        },
+        {
+          "key": "profit",
+          "label": "Earnings",
+          "value": "1820.95"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "5"
+        },
+        {
+          "key": "assets",
+          "label": "Asset Total",
+          "value": "4884.06"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Quarterly financial position",
+          "bbox": [
+            56,
+            31,
+            493,
+            63
+          ]
+        },
+        {
+          "text": "Liability Total: 1451.52",
+          "bbox": [
+            56,
+            101,
+            359,
+            129
+          ]
+        },
+        {
+          "text": "Earnings: 1820.95",
+          "bbox": [
+            56,
+            166,
+            302,
+            194
+          ]
+        },
+        {
+          "text": "Page Number: 5",
+          "bbox": [
+            56,
+            231,
+            276,
+            259
+          ]
+        },
+        {
+          "text": "Asset Total: 4884.06",
+          "bbox": [
+            55,
+            296,
+            332,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "financial_report-3-1.png",
+      "sha256": "b416eab4a7f97a90dd4521050f58381bb8ff36ab31e61299de6ee2c8bb9c0c6b",
+      "domain": "financial_report",
+      "split": "calibration",
+      "template": "financial_report-3",
+      "condition": "blur",
+      "fields": [
+        {
+          "key": "liabilities",
+          "label": "Liability Total",
+          "value": "3928.32"
+        },
+        {
+          "key": "profit",
+          "label": "Earnings",
+          "value": "7957.02"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "6"
+        },
+        {
+          "key": "assets",
+          "label": "Asset Total",
+          "value": "8829.39"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Quarterly financial position",
+          "bbox": [
+            56,
+            31,
+            493,
+            63
+          ]
+        },
+        {
+          "text": "Liability Total: 3928.32",
+          "bbox": [
+            56,
+            101,
+            359,
+            129
+          ]
+        },
+        {
+          "text": "Earnings: 7957.02",
+          "bbox": [
+            56,
+            166,
+            302,
+            194
+          ]
+        },
+        {
+          "text": "Page Number: 6",
+          "bbox": [
+            56,
+            231,
+            276,
+            259
+          ]
+        },
+        {
+          "text": "Asset Total: 8829.39",
+          "bbox": [
+            55,
+            296,
+            332,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "financial_report-4-0.png",
+      "sha256": "b23d669378f922f11ad948ca660d70c32c6bf1e9a55365111734953702dc13da",
+      "domain": "financial_report",
+      "split": "test",
+      "template": "financial_report-4",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "4"
+        },
+        {
+          "key": "profit",
+          "label": "Net Earnings",
+          "value": "8769.44"
+        },
+        {
+          "key": "assets",
+          "label": "Assets Value",
+          "value": "2930.90"
+        },
+        {
+          "key": "liabilities",
+          "label": "Outstanding Liabilities",
+          "value": "3764.40"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Financial position report",
+          "bbox": [
+            63,
+            31,
+            458,
+            63
+          ]
+        },
+        {
+          "text": "Page Number: 4",
+          "bbox": [
+            63,
+            101,
+            283,
+            129
+          ]
+        },
+        {
+          "text": "Net Earnings: 8769.44",
+          "bbox": [
+            63,
+            166,
+            364,
+            194
+          ]
+        },
+        {
+          "text": "Assets Value: 2930.90",
+          "bbox": [
+            62,
+            231,
+            365,
+            253
+          ]
+        },
+        {
+          "text": "Outstanding Liabilities: 3764.40",
+          "bbox": [
+            63,
+            296,
+            486,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "financial_report-4-1.png",
+      "sha256": "b4f578da012c6ad4c899047cc30c4d64c88e024d274414610a57f96f048a5c06",
+      "domain": "financial_report",
+      "split": "test",
+      "template": "financial_report-4",
+      "condition": "blur",
+      "fields": [
+        {
+          "key": "assets",
+          "label": "Assets Value",
+          "value": "8778.25"
+        },
+        {
+          "key": "liabilities",
+          "label": "Outstanding Liabilities",
+          "value": "109.78"
+        },
+        {
+          "key": "profit",
+          "label": "Net Earnings",
+          "value": "2194.75"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "7"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Financial position report",
+          "bbox": [
+            63,
+            31,
+            458,
+            63
+          ]
+        },
+        {
+          "text": "Assets Value: 8778.25",
+          "bbox": [
+            62,
+            101,
+            365,
+            123
+          ]
+        },
+        {
+          "text": "Outstanding Liabilities: 109.78",
+          "bbox": [
+            63,
+            166,
+            469,
+            194
+          ]
+        },
+        {
+          "text": "Net Earnings: 2194.75",
+          "bbox": [
+            63,
+            231,
+            364,
+            259
+          ]
+        },
+        {
+          "text": "Page Number: 7",
+          "bbox": [
+            63,
+            296,
+            283,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "financial_report-5-0.png",
+      "sha256": "54b7e215d9e2c2e97ee7214417a1b010f04812f4d4585613eb3faada5b79126c",
+      "domain": "financial_report",
+      "split": "test",
+      "template": "financial_report-5",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "liabilities",
+          "label": "Liability Amount",
+          "value": "6760.29"
+        },
+        {
+          "key": "profit",
+          "label": "Profit Amount",
+          "value": "2999.54"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "5"
+        },
+        {
+          "key": "assets",
+          "label": "Assets Total",
+          "value": "4810.03"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Balance sheet review",
+          "bbox": [
+            70,
+            31,
+            414,
+            56
+          ]
+        },
+        {
+          "text": "Liability Amount: 6760.29",
+          "bbox": [
+            70,
+            101,
+            410,
+            129
+          ]
+        },
+        {
+          "text": "Profit Amount: 2999.54",
+          "bbox": [
+            70,
+            166,
+            378,
+            188
+          ]
+        },
+        {
+          "text": "Page Number: 5",
+          "bbox": [
+            70,
+            231,
+            290,
+            259
+          ]
+        },
+        {
+          "text": "Assets Total: 4810.03",
+          "bbox": [
+            69,
+            296,
+            361,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "financial_report-5-1.png",
+      "sha256": "024d61e24b071afaf51100cbaf49d520b7fb179c3ba795a8cbf0ad60967022b9",
+      "domain": "financial_report",
+      "split": "test",
+      "template": "financial_report-5",
+      "condition": "blur",
+      "fields": [
+        {
+          "key": "profit",
+          "label": "Profit Amount",
+          "value": "302.01"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "4"
+        },
+        {
+          "key": "assets",
+          "label": "Assets Total",
+          "value": "5292.12"
+        },
+        {
+          "key": "liabilities",
+          "label": "Liability Amount",
+          "value": "1516.86"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Balance sheet review",
+          "bbox": [
+            70,
+            31,
+            414,
+            56
+          ]
+        },
+        {
+          "text": "Profit Amount: 302.01",
+          "bbox": [
+            70,
+            101,
+            361,
+            123
+          ]
+        },
+        {
+          "text": "Page Number: 4",
+          "bbox": [
+            70,
+            166,
+            290,
+            194
+          ]
+        },
+        {
+          "text": "Assets Total: 5292.12",
+          "bbox": [
+            69,
+            231,
+            361,
+            253
+          ]
+        },
+        {
+          "text": "Liability Amount: 1516.86",
+          "bbox": [
+            70,
+            296,
+            410,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "research_paper-0-0.png",
+      "sha256": "26133a3d0e66d19004c1c39c02fb7b2ee85850306db6f980785ed79e52ce7220",
+      "domain": "research_paper",
+      "split": "train",
+      "template": "research_paper-0",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "date",
+          "label": "Publication Date",
+          "value": "2026-10-28"
+        },
+        {
+          "key": "author",
+          "label": "Author",
+          "value": "Alex Rao"
+        },
+        {
+          "key": "title",
+          "label": "Paper Title",
+          "value": "Study of Material 48179"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "3"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Research article abstract",
+          "bbox": [
+            35,
+            31,
+            438,
+            56
+          ]
+        },
+        {
+          "text": "Publication Date: 2026-10-28",
+          "bbox": [
+            35,
+            101,
+            428,
+            123
+          ]
+        },
+        {
+          "text": "Author: Alex Rao",
+          "bbox": [
+            34,
+            166,
+            263,
+            188
+          ]
+        },
+        {
+          "text": "Paper Title: Study of Material 48179",
+          "bbox": [
+            35,
+            231,
+            516,
+            259
+          ]
+        },
+        {
+          "text": "Page Number: 3",
+          "bbox": [
+            35,
+            296,
+            255,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "research_paper-0-1.png",
+      "sha256": "ea6cebf00388909a03083edfdc37c79447a76aab52a9bd89833b48a3954750db",
+      "domain": "research_paper",
+      "split": "train",
+      "template": "research_paper-0",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "title",
+          "label": "Paper Title",
+          "value": "Study of Material 20835"
+        },
+        {
+          "key": "author",
+          "label": "Author",
+          "value": "Mira Chen"
+        },
+        {
+          "key": "date",
+          "label": "Publication Date",
+          "value": "2026-09-11"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "2"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Research article abstract",
+          "bbox": [
+            35,
+            31,
+            438,
+            56
+          ]
+        },
+        {
+          "text": "Paper Title: Study of Material 20835",
+          "bbox": [
+            35,
+            101,
+            516,
+            129
+          ]
+        },
+        {
+          "text": "Author: Mira Chen",
+          "bbox": [
+            34,
+            166,
+            280,
+            188
+          ]
+        },
+        {
+          "text": "Publication Date: 2026-09-11",
+          "bbox": [
+            35,
+            231,
+            428,
+            253
+          ]
+        },
+        {
+          "text": "Page Number: 2",
+          "bbox": [
+            35,
+            296,
+            255,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "research_paper-0-2.png",
+      "sha256": "4884ad3c01f88fcf4ec012cfc7b7ab604584ff6affd849aa985493bb9ea84248",
+      "domain": "research_paper",
+      "split": "train",
+      "template": "research_paper-0",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "3"
+        },
+        {
+          "key": "author",
+          "label": "Author",
+          "value": "Alex Rao"
+        },
+        {
+          "key": "date",
+          "label": "Publication Date",
+          "value": "2026-03-17"
+        },
+        {
+          "key": "title",
+          "label": "Paper Title",
+          "value": "Study of Material 75360"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Research article abstract",
+          "bbox": [
+            35,
+            31,
+            438,
+            56
+          ]
+        },
+        {
+          "text": "Page Number: 3",
+          "bbox": [
+            35,
+            101,
+            255,
+            129
+          ]
+        },
+        {
+          "text": "Author: Alex Rao",
+          "bbox": [
+            34,
+            166,
+            263,
+            188
+          ]
+        },
+        {
+          "text": "Publication Date: 2026-03-17",
+          "bbox": [
+            35,
+            231,
+            428,
+            253
+          ]
+        },
+        {
+          "text": "Paper Title: Study of Material 75360",
+          "bbox": [
+            35,
+            296,
+            516,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "research_paper-1-0.png",
+      "sha256": "a4e71a759d155c0c326113f947a73c28f080fbd33f8a4d6aed007a7f32e1d24e",
+      "domain": "research_paper",
+      "split": "train",
+      "template": "research_paper-1",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "2"
+        },
+        {
+          "key": "title",
+          "label": "Study Title",
+          "value": "Study of Material 84210"
+        },
+        {
+          "key": "date",
+          "label": "Published Date",
+          "value": "2026-09-12"
+        },
+        {
+          "key": "author",
+          "label": "Primary Author",
+          "value": "Mira Chen"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Scientific research paper",
+          "bbox": [
+            42,
+            31,
+            446,
+            63
+          ]
+        },
+        {
+          "text": "Page Number: 2",
+          "bbox": [
+            42,
+            101,
+            262,
+            129
+          ]
+        },
+        {
+          "text": "Study Title: Study of Material 84210",
+          "bbox": [
+            42,
+            166,
+            519,
+            194
+          ]
+        },
+        {
+          "text": "Published Date: 2026-09-12",
+          "bbox": [
+            42,
+            231,
+            420,
+            253
+          ]
+        },
+        {
+          "text": "Primary Author: Mira Chen",
+          "bbox": [
+            42,
+            296,
+            399,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "research_paper-1-1.png",
+      "sha256": "43ea497ac44a48d2435509b92275068186ed3f3ec5fbb627307a5591f95299af",
+      "domain": "research_paper",
+      "split": "train",
+      "template": "research_paper-1",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "8"
+        },
+        {
+          "key": "title",
+          "label": "Study Title",
+          "value": "Study of Material 16280"
+        },
+        {
+          "key": "date",
+          "label": "Published Date",
+          "value": "2026-12-15"
+        },
+        {
+          "key": "author",
+          "label": "Primary Author",
+          "value": "Alex Rao"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Scientific research paper",
+          "bbox": [
+            42,
+            31,
+            446,
+            63
+          ]
+        },
+        {
+          "text": "Page Number: 8",
+          "bbox": [
+            42,
+            101,
+            262,
+            129
+          ]
+        },
+        {
+          "text": "Study Title: Study of Material 16280",
+          "bbox": [
+            42,
+            166,
+            519,
+            194
+          ]
+        },
+        {
+          "text": "Published Date: 2026-12-15",
+          "bbox": [
+            42,
+            231,
+            420,
+            253
+          ]
+        },
+        {
+          "text": "Primary Author: Alex Rao",
+          "bbox": [
+            42,
+            296,
+            382,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "research_paper-1-2.png",
+      "sha256": "fc2e8021439a06606b7b0867cd8f9ca2d1674bfa0e71c294be1765524bf7eab5",
+      "domain": "research_paper",
+      "split": "train",
+      "template": "research_paper-1",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "5"
+        },
+        {
+          "key": "date",
+          "label": "Published Date",
+          "value": "2026-04-18"
+        },
+        {
+          "key": "author",
+          "label": "Primary Author",
+          "value": "Mira Chen"
+        },
+        {
+          "key": "title",
+          "label": "Study Title",
+          "value": "Study of Material 35823"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Scientific research paper",
+          "bbox": [
+            42,
+            31,
+            446,
+            63
+          ]
+        },
+        {
+          "text": "Page Number: 5",
+          "bbox": [
+            42,
+            101,
+            262,
+            129
+          ]
+        },
+        {
+          "text": "Published Date: 2026-04-18",
+          "bbox": [
+            42,
+            166,
+            420,
+            188
+          ]
+        },
+        {
+          "text": "Primary Author: Mira Chen",
+          "bbox": [
+            42,
+            231,
+            399,
+            259
+          ]
+        },
+        {
+          "text": "Study Title: Study of Material 35823",
+          "bbox": [
+            42,
+            296,
+            519,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "research_paper-2-0.png",
+      "sha256": "6b07349084ca63c5f700413b6f041f09adcfe4f4746c9b4528467ff557d158a3",
+      "domain": "research_paper",
+      "split": "train",
+      "template": "research_paper-2",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "title",
+          "label": "Article Title",
+          "value": "Study of Material 14712"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "6"
+        },
+        {
+          "key": "date",
+          "label": "Date Published",
+          "value": "2026-02-16"
+        },
+        {
+          "key": "author",
+          "label": "Authors",
+          "value": "Alex Rao"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Research findings methods references",
+          "bbox": [
+            49,
+            31,
+            676,
+            63
+          ]
+        },
+        {
+          "text": "Article Title: Study of Material 14712",
+          "bbox": [
+            48,
+            101,
+            533,
+            129
+          ]
+        },
+        {
+          "text": "Page Number: 6",
+          "bbox": [
+            49,
+            166,
+            269,
+            194
+          ]
+        },
+        {
+          "text": "Date Published: 2026-02-16",
+          "bbox": [
+            49,
+            231,
+            427,
+            253
+          ]
+        },
+        {
+          "text": "Authors: Alex Rao",
+          "bbox": [
+            48,
+            296,
+            292,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "research_paper-2-1.png",
+      "sha256": "3e05c93f61bd0350603a23ff7e5ebb5327719f05176892757ab9c8073d2f0faa",
+      "domain": "research_paper",
+      "split": "train",
+      "template": "research_paper-2",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "2"
+        },
+        {
+          "key": "title",
+          "label": "Article Title",
+          "value": "Study of Material 57108"
+        },
+        {
+          "key": "date",
+          "label": "Date Published",
+          "value": "2026-05-19"
+        },
+        {
+          "key": "author",
+          "label": "Authors",
+          "value": "Alex Rao"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Research findings methods references",
+          "bbox": [
+            49,
+            31,
+            676,
+            63
+          ]
+        },
+        {
+          "text": "Page Number: 2",
+          "bbox": [
+            49,
+            101,
+            269,
+            129
+          ]
+        },
+        {
+          "text": "Article Title: Study of Material 57108",
+          "bbox": [
+            48,
+            166,
+            533,
+            194
+          ]
+        },
+        {
+          "text": "Date Published: 2026-05-19",
+          "bbox": [
+            49,
+            231,
+            427,
+            253
+          ]
+        },
+        {
+          "text": "Authors: Alex Rao",
+          "bbox": [
+            48,
+            296,
+            292,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "research_paper-2-2.png",
+      "sha256": "6414cccef95a470cb08d29b27a969478e0b15515b0d2bdf4e760caa61a5a12bd",
+      "domain": "research_paper",
+      "split": "train",
+      "template": "research_paper-2",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "date",
+          "label": "Date Published",
+          "value": "2026-05-09"
+        },
+        {
+          "key": "author",
+          "label": "Authors",
+          "value": "Alex Rao"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "1"
+        },
+        {
+          "key": "title",
+          "label": "Article Title",
+          "value": "Study of Material 53727"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Research findings methods references",
+          "bbox": [
+            49,
+            31,
+            676,
+            63
+          ]
+        },
+        {
+          "text": "Date Published: 2026-05-09",
+          "bbox": [
+            49,
+            101,
+            427,
+            123
+          ]
+        },
+        {
+          "text": "Authors: Alex Rao",
+          "bbox": [
+            48,
+            166,
+            292,
+            188
+          ]
+        },
+        {
+          "text": "Page Number: 1",
+          "bbox": [
+            49,
+            231,
+            269,
+            259
+          ]
+        },
+        {
+          "text": "Article Title: Study of Material 53727",
+          "bbox": [
+            48,
+            296,
+            533,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "research_paper-3-0.png",
+      "sha256": "5f501f0e87b59aa882916f6d81ea0c3077ad0ace207731f211152766b274f76b",
+      "domain": "research_paper",
+      "split": "calibration",
+      "template": "research_paper-3",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "author",
+          "label": "Lead Author",
+          "value": "Sam Patel"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "3"
+        },
+        {
+          "key": "title",
+          "label": "Research Title",
+          "value": "Study of Material 95675"
+        },
+        {
+          "key": "date",
+          "label": "Release Date",
+          "value": "2026-10-22"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Academic research study",
+          "bbox": [
+            56,
+            31,
+            468,
+            63
+          ]
+        },
+        {
+          "text": "Lead Author: Sam Patel",
+          "bbox": [
+            56,
+            101,
+            376,
+            123
+          ]
+        },
+        {
+          "text": "Page Number: 3",
+          "bbox": [
+            56,
+            166,
+            276,
+            194
+          ]
+        },
+        {
+          "text": "Research Title: Study of Material 95675",
+          "bbox": [
+            56,
+            231,
+            586,
+            259
+          ]
+        },
+        {
+          "text": "Release Date: 2026-10-22",
+          "bbox": [
+            56,
+            296,
+            412,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "research_paper-3-1.png",
+      "sha256": "68507b30ec3e8b421730e15d152c36e452c182d6722d2a3d05902adbde137b4d",
+      "domain": "research_paper",
+      "split": "calibration",
+      "template": "research_paper-3",
+      "condition": "blur",
+      "fields": [
+        {
+          "key": "title",
+          "label": "Research Title",
+          "value": "Study of Material 59592"
+        },
+        {
+          "key": "author",
+          "label": "Lead Author",
+          "value": "Alex Rao"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "4"
+        },
+        {
+          "key": "date",
+          "label": "Release Date",
+          "value": "2026-10-04"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Academic research study",
+          "bbox": [
+            56,
+            31,
+            468,
+            63
+          ]
+        },
+        {
+          "text": "Research Title: Study of Material 59592",
+          "bbox": [
+            56,
+            101,
+            586,
+            129
+          ]
+        },
+        {
+          "text": "Lead Author: Alex Rao",
+          "bbox": [
+            56,
+            166,
+            360,
+            188
+          ]
+        },
+        {
+          "text": "Page Number: 4",
+          "bbox": [
+            56,
+            231,
+            276,
+            259
+          ]
+        },
+        {
+          "text": "Release Date: 2026-10-04",
+          "bbox": [
+            56,
+            296,
+            412,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "research_paper-4-0.png",
+      "sha256": "46c98ac388c8ef43675a67231ed8df1c6a05eef15fb6da6d73d844c404f9813d",
+      "domain": "research_paper",
+      "split": "test",
+      "template": "research_paper-4",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "author",
+          "label": "Corresponding Author",
+          "value": "Sam Patel"
+        },
+        {
+          "key": "date",
+          "label": "Publication Day",
+          "value": "2026-04-23"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "3"
+        },
+        {
+          "key": "title",
+          "label": "Manuscript Title",
+          "value": "Study of Material 64839"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Scientific study results",
+          "bbox": [
+            63,
+            31,
+            433,
+            63
+          ]
+        },
+        {
+          "text": "Corresponding Author: Sam Patel",
+          "bbox": [
+            63,
+            101,
+            515,
+            129
+          ]
+        },
+        {
+          "text": "Publication Day: 2026-04-23",
+          "bbox": [
+            63,
+            166,
+            446,
+            194
+          ]
+        },
+        {
+          "text": "Page Number: 3",
+          "bbox": [
+            63,
+            231,
+            283,
+            259
+          ]
+        },
+        {
+          "text": "Manuscript Title: Study of Material 64839",
+          "bbox": [
+            63,
+            296,
+            611,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "research_paper-4-1.png",
+      "sha256": "dd0d67aae63a5b0fb86f8900b59106ca85ec6f9f75350e110ac00ed678dfbc3c",
+      "domain": "research_paper",
+      "split": "test",
+      "template": "research_paper-4",
+      "condition": "blur",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "1"
+        },
+        {
+          "key": "title",
+          "label": "Manuscript Title",
+          "value": "Study of Material 51377"
+        },
+        {
+          "key": "author",
+          "label": "Corresponding Author",
+          "value": "Alex Rao"
+        },
+        {
+          "key": "date",
+          "label": "Publication Day",
+          "value": "2026-03-04"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Scientific study results",
+          "bbox": [
+            63,
+            31,
+            433,
+            63
+          ]
+        },
+        {
+          "text": "Page Number: 1",
+          "bbox": [
+            63,
+            101,
+            283,
+            129
+          ]
+        },
+        {
+          "text": "Manuscript Title: Study of Material 51377",
+          "bbox": [
+            63,
+            166,
+            611,
+            194
+          ]
+        },
+        {
+          "text": "Corresponding Author: Alex Rao",
+          "bbox": [
+            63,
+            231,
+            499,
+            259
+          ]
+        },
+        {
+          "text": "Publication Day: 2026-03-04",
+          "bbox": [
+            63,
+            296,
+            446,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "research_paper-5-0.png",
+      "sha256": "da264ea5ee47f979b7f28c0d00d2302b6363e09090043c68651f945182cfa47c",
+      "domain": "research_paper",
+      "split": "test",
+      "template": "research_paper-5",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "title",
+          "label": "Paper Name",
+          "value": "Study of Material 66817"
+        },
+        {
+          "key": "author",
+          "label": "Research Author",
+          "value": "Mira Chen"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "7"
+        },
+        {
+          "key": "date",
+          "label": "Article Date",
+          "value": "2026-11-21"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Research manuscript findings",
+          "bbox": [
+            70,
+            31,
+            557,
+            63
+          ]
+        },
+        {
+          "text": "Paper Name: Study of Material 66817",
+          "bbox": [
+            70,
+            101,
+            575,
+            129
+          ]
+        },
+        {
+          "text": "Research Author: Mira Chen",
+          "bbox": [
+            70,
+            166,
+            453,
+            188
+          ]
+        },
+        {
+          "text": "Page Number: 7",
+          "bbox": [
+            70,
+            231,
+            290,
+            259
+          ]
+        },
+        {
+          "text": "Article Date: 2026-11-21",
+          "bbox": [
+            69,
+            296,
+            398,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "research_paper-5-1.png",
+      "sha256": "caf60f09c50899de61bfbe614322de285f0a6177b0ff1b64502beda8a7b15282",
+      "domain": "research_paper",
+      "split": "test",
+      "template": "research_paper-5",
+      "condition": "blur",
+      "fields": [
+        {
+          "key": "date",
+          "label": "Article Date",
+          "value": "2026-06-15"
+        },
+        {
+          "key": "author",
+          "label": "Research Author",
+          "value": "Sam Patel"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "4"
+        },
+        {
+          "key": "title",
+          "label": "Paper Name",
+          "value": "Study of Material 71080"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Research manuscript findings",
+          "bbox": [
+            70,
+            31,
+            557,
+            63
+          ]
+        },
+        {
+          "text": "Article Date: 2026-06-15",
+          "bbox": [
+            69,
+            101,
+            398,
+            123
+          ]
+        },
+        {
+          "text": "Research Author: Sam Patel",
+          "bbox": [
+            70,
+            166,
+            452,
+            188
+          ]
+        },
+        {
+          "text": "Page Number: 4",
+          "bbox": [
+            70,
+            231,
+            290,
+            259
+          ]
+        },
+        {
+          "text": "Paper Name: Study of Material 71080",
+          "bbox": [
+            70,
+            296,
+            575,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "form-0-0.png",
+      "sha256": "afff39b8c1466b0bddb0903c9764d88cd269d3c32307f5259d1dd426f7d84ee4",
+      "domain": "form",
+      "split": "train",
+      "template": "form-0",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "email",
+          "label": "Email Address",
+          "value": "user72544@example.test"
+        },
+        {
+          "key": "name",
+          "label": "Applicant Name",
+          "value": "Asha Rao"
+        },
+        {
+          "key": "phone",
+          "label": "Phone Number",
+          "value": "555-412-5016"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "8"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Registration application form",
+          "bbox": [
+            35,
+            31,
+            505,
+            63
+          ]
+        },
+        {
+          "text": "Email Address: user72544@example.test",
+          "bbox": [
+            35,
+            101,
+            592,
+            129
+          ]
+        },
+        {
+          "text": "Applicant Name: Asha Rao",
+          "bbox": [
+            34,
+            166,
+            398,
+            194
+          ]
+        },
+        {
+          "text": "Phone Number: 555-412-5016",
+          "bbox": [
+            35,
+            231,
+            445,
+            253
+          ]
+        },
+        {
+          "text": "Page Number: 8",
+          "bbox": [
+            35,
+            296,
+            255,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "form-0-1.png",
+      "sha256": "b549b7c87c674acdcee978688afce0a928d3f85652c9bc4ec7bdfca3259b379e",
+      "domain": "form",
+      "split": "train",
+      "template": "form-0",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "email",
+          "label": "Email Address",
+          "value": "user30582@example.test"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "4"
+        },
+        {
+          "key": "phone",
+          "label": "Phone Number",
+          "value": "555-501-3447"
+        },
+        {
+          "key": "name",
+          "label": "Applicant Name",
+          "value": "Jamie Chen"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Registration application form",
+          "bbox": [
+            35,
+            31,
+            505,
+            63
+          ]
+        },
+        {
+          "text": "Email Address: user30582@example.test",
+          "bbox": [
+            35,
+            101,
+            592,
+            129
+          ]
+        },
+        {
+          "text": "Page Number: 4",
+          "bbox": [
+            35,
+            166,
+            255,
+            194
+          ]
+        },
+        {
+          "text": "Phone Number: 555-501-3447",
+          "bbox": [
+            35,
+            231,
+            445,
+            253
+          ]
+        },
+        {
+          "text": "Applicant Name: Jamie Chen",
+          "bbox": [
+            34,
+            296,
+            427,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "form-0-2.png",
+      "sha256": "7530e956118b29dafd3f18e7932979b37ff2f7e4ce0afef37f1142434dc2cb16",
+      "domain": "form",
+      "split": "train",
+      "template": "form-0",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "email",
+          "label": "Email Address",
+          "value": "user84237@example.test"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "4"
+        },
+        {
+          "key": "name",
+          "label": "Applicant Name",
+          "value": "Morgan Patel"
+        },
+        {
+          "key": "phone",
+          "label": "Phone Number",
+          "value": "555-113-3264"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Registration application form",
+          "bbox": [
+            35,
+            31,
+            505,
+            63
+          ]
+        },
+        {
+          "text": "Email Address: user84237@example.test",
+          "bbox": [
+            35,
+            101,
+            592,
+            129
+          ]
+        },
+        {
+          "text": "Page Number: 4",
+          "bbox": [
+            35,
+            166,
+            255,
+            194
+          ]
+        },
+        {
+          "text": "Applicant Name: Morgan Patel",
+          "bbox": [
+            34,
+            231,
+            445,
+            259
+          ]
+        },
+        {
+          "text": "Phone Number: 555-113-3264",
+          "bbox": [
+            35,
+            296,
+            445,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "form-1-0.png",
+      "sha256": "e636f56543d2466fb710b598ad63e11d2e21783925c1cbf532eb9593666a187c",
+      "domain": "form",
+      "split": "train",
+      "template": "form-1",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "phone",
+          "label": "Telephone",
+          "value": "555-751-6477"
+        },
+        {
+          "key": "email",
+          "label": "Contact Email",
+          "value": "user64812@example.test"
+        },
+        {
+          "key": "name",
+          "label": "Full Name",
+          "value": "Morgan Patel"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "2"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Contact information form",
+          "bbox": [
+            42,
+            31,
+            448,
+            56
+          ]
+        },
+        {
+          "text": "Telephone: 555-751-6477",
+          "bbox": [
+            42,
+            101,
+            392,
+            129
+          ]
+        },
+        {
+          "text": "Contact Email: user64812@example.test",
+          "bbox": [
+            42,
+            166,
+            592,
+            194
+          ]
+        },
+        {
+          "text": "Full Name: Morgan Patel",
+          "bbox": [
+            42,
+            231,
+            376,
+            259
+          ]
+        },
+        {
+          "text": "Page Number: 2",
+          "bbox": [
+            42,
+            296,
+            262,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "form-1-1.png",
+      "sha256": "e9dd233d914db6d20102828a5b536e50d0a8ebc3b0fbc341a82cb622d6aba609",
+      "domain": "form",
+      "split": "train",
+      "template": "form-1",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "2"
+        },
+        {
+          "key": "name",
+          "label": "Full Name",
+          "value": "Morgan Patel"
+        },
+        {
+          "key": "phone",
+          "label": "Telephone",
+          "value": "555-904-1430"
+        },
+        {
+          "key": "email",
+          "label": "Contact Email",
+          "value": "user81967@example.test"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Contact information form",
+          "bbox": [
+            42,
+            31,
+            448,
+            56
+          ]
+        },
+        {
+          "text": "Page Number: 2",
+          "bbox": [
+            42,
+            101,
+            262,
+            129
+          ]
+        },
+        {
+          "text": "Full Name: Morgan Patel",
+          "bbox": [
+            42,
+            166,
+            376,
+            194
+          ]
+        },
+        {
+          "text": "Telephone: 555-904-1430",
+          "bbox": [
+            42,
+            231,
+            392,
+            259
+          ]
+        },
+        {
+          "text": "Contact Email: user81967@example.test",
+          "bbox": [
+            42,
+            296,
+            592,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "form-1-2.png",
+      "sha256": "9023b0971a6667993e6e9ef4376315fc7f957b47b21e1800e775ab3e3c06c6d2",
+      "domain": "form",
+      "split": "train",
+      "template": "form-1",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "name",
+          "label": "Full Name",
+          "value": "Jamie Chen"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "5"
+        },
+        {
+          "key": "email",
+          "label": "Contact Email",
+          "value": "user51386@example.test"
+        },
+        {
+          "key": "phone",
+          "label": "Telephone",
+          "value": "555-659-3935"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Contact information form",
+          "bbox": [
+            42,
+            31,
+            448,
+            56
+          ]
+        },
+        {
+          "text": "Full Name: Jamie Chen",
+          "bbox": [
+            42,
+            101,
+            358,
+            123
+          ]
+        },
+        {
+          "text": "Page Number: 5",
+          "bbox": [
+            42,
+            166,
+            262,
+            194
+          ]
+        },
+        {
+          "text": "Contact Email: user51386@example.test",
+          "bbox": [
+            42,
+            231,
+            592,
+            259
+          ]
+        },
+        {
+          "text": "Telephone: 555-659-3935",
+          "bbox": [
+            42,
+            296,
+            392,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "form-2-0.png",
+      "sha256": "d5b2b16e3c7adc3663e8dee01a1fbd9ba032badf88ea1b57127c6d0e588ecf06",
+      "domain": "form",
+      "split": "train",
+      "template": "form-2",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "email",
+          "label": "Email",
+          "value": "user55195@example.test"
+        },
+        {
+          "key": "phone",
+          "label": "Mobile Number",
+          "value": "555-292-5607"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "2"
+        },
+        {
+          "key": "name",
+          "label": "Participant Name",
+          "value": "Jamie Chen"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Enrollment form details",
+          "bbox": [
+            49,
+            31,
+            426,
+            56
+          ]
+        },
+        {
+          "text": "Email: user55195@example.test",
+          "bbox": [
+            49,
+            101,
+            487,
+            129
+          ]
+        },
+        {
+          "text": "Mobile Number: 555-292-5607",
+          "bbox": [
+            49,
+            166,
+            461,
+            188
+          ]
+        },
+        {
+          "text": "Page Number: 2",
+          "bbox": [
+            49,
+            231,
+            269,
+            259
+          ]
+        },
+        {
+          "text": "Participant Name: Jamie Chen",
+          "bbox": [
+            49,
+            296,
+            459,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "form-2-1.png",
+      "sha256": "a575d2af54b3120e9a9df2c0360eee9e36ecc2b5e6d7c4b874f008994d1c1362",
+      "domain": "form",
+      "split": "train",
+      "template": "form-2",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "phone",
+          "label": "Mobile Number",
+          "value": "555-972-8444"
+        },
+        {
+          "key": "email",
+          "label": "Email",
+          "value": "user45383@example.test"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "4"
+        },
+        {
+          "key": "name",
+          "label": "Participant Name",
+          "value": "Jamie Chen"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Enrollment form details",
+          "bbox": [
+            49,
+            31,
+            426,
+            56
+          ]
+        },
+        {
+          "text": "Mobile Number: 555-972-8444",
+          "bbox": [
+            49,
+            101,
+            461,
+            123
+          ]
+        },
+        {
+          "text": "Email: user45383@example.test",
+          "bbox": [
+            49,
+            166,
+            487,
+            194
+          ]
+        },
+        {
+          "text": "Page Number: 4",
+          "bbox": [
+            49,
+            231,
+            269,
+            259
+          ]
+        },
+        {
+          "text": "Participant Name: Jamie Chen",
+          "bbox": [
+            49,
+            296,
+            459,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "form-2-2.png",
+      "sha256": "2ca3656007e99655a70d1c879cbfe6175a5c0b0e34ae20813001d169fd5db4f0",
+      "domain": "form",
+      "split": "train",
+      "template": "form-2",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "name",
+          "label": "Participant Name",
+          "value": "Asha Rao"
+        },
+        {
+          "key": "phone",
+          "label": "Mobile Number",
+          "value": "555-697-6777"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "5"
+        },
+        {
+          "key": "email",
+          "label": "Email",
+          "value": "user97217@example.test"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Enrollment form details",
+          "bbox": [
+            49,
+            31,
+            426,
+            56
+          ]
+        },
+        {
+          "text": "Participant Name: Asha Rao",
+          "bbox": [
+            49,
+            101,
+            430,
+            129
+          ]
+        },
+        {
+          "text": "Mobile Number: 555-697-6777",
+          "bbox": [
+            49,
+            166,
+            461,
+            188
+          ]
+        },
+        {
+          "text": "Page Number: 5",
+          "bbox": [
+            49,
+            231,
+            269,
+            259
+          ]
+        },
+        {
+          "text": "Email: user97217@example.test",
+          "bbox": [
+            49,
+            296,
+            487,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "form-3-0.png",
+      "sha256": "88be4c14566f4e7f052df8ae5be9fc022db698a298a5f126ed0e58b458c24b2c",
+      "domain": "form",
+      "split": "calibration",
+      "template": "form-3",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "email",
+          "label": "Email Contact",
+          "value": "user77674@example.test"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "4"
+        },
+        {
+          "key": "phone",
+          "label": "Contact Number",
+          "value": "555-618-9018"
+        },
+        {
+          "key": "name",
+          "label": "Name of Applicant",
+          "value": "Morgan Patel"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Application form",
+          "bbox": [
+            56,
+            31,
+            325,
+            63
+          ]
+        },
+        {
+          "text": "Email Contact: user77674@example.test",
+          "bbox": [
+            56,
+            101,
+            606,
+            129
+          ]
+        },
+        {
+          "text": "Page Number: 4",
+          "bbox": [
+            56,
+            166,
+            276,
+            194
+          ]
+        },
+        {
+          "text": "Contact Number: 555-618-9018",
+          "bbox": [
+            56,
+            231,
+            482,
+            253
+          ]
+        },
+        {
+          "text": "Name of Applicant: Morgan Patel",
+          "bbox": [
+            56,
+            296,
+            499,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "form-3-1.png",
+      "sha256": "275de4941cf6e1b43c3abd549900417bc44c8bedf32a09354fb31fcbadc8d817",
+      "domain": "form",
+      "split": "calibration",
+      "template": "form-3",
+      "condition": "blur",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "6"
+        },
+        {
+          "key": "phone",
+          "label": "Contact Number",
+          "value": "555-391-3704"
+        },
+        {
+          "key": "email",
+          "label": "Email Contact",
+          "value": "user16225@example.test"
+        },
+        {
+          "key": "name",
+          "label": "Name of Applicant",
+          "value": "Morgan Patel"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Application form",
+          "bbox": [
+            56,
+            31,
+            325,
+            63
+          ]
+        },
+        {
+          "text": "Page Number: 6",
+          "bbox": [
+            56,
+            101,
+            276,
+            129
+          ]
+        },
+        {
+          "text": "Contact Number: 555-391-3704",
+          "bbox": [
+            56,
+            166,
+            482,
+            188
+          ]
+        },
+        {
+          "text": "Email Contact: user16225@example.test",
+          "bbox": [
+            56,
+            231,
+            606,
+            259
+          ]
+        },
+        {
+          "text": "Name of Applicant: Morgan Patel",
+          "bbox": [
+            56,
+            296,
+            499,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "form-4-0.png",
+      "sha256": "7a82232325caf4cb39e22e8f092956a44ecb905f02716f5588c043b0feffc1a8",
+      "domain": "form",
+      "split": "test",
+      "template": "form-4",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "name",
+          "label": "Registrant Name",
+          "value": "Morgan Patel"
+        },
+        {
+          "key": "email",
+          "label": "Email ID",
+          "value": "user99034@example.test"
+        },
+        {
+          "key": "phone",
+          "label": "Phone Contact",
+          "value": "555-533-4223"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "3"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Personal registration form",
+          "bbox": [
+            63,
+            31,
+            486,
+            63
+          ]
+        },
+        {
+          "text": "Registrant Name: Morgan Patel",
+          "bbox": [
+            63,
+            101,
+            486,
+            129
+          ]
+        },
+        {
+          "text": "Email ID: user99034@example.test",
+          "bbox": [
+            63,
+            166,
+            539,
+            194
+          ]
+        },
+        {
+          "text": "Phone Contact: 555-533-4223",
+          "bbox": [
+            63,
+            231,
+            469,
+            253
+          ]
+        },
+        {
+          "text": "Page Number: 3",
+          "bbox": [
+            63,
+            296,
+            283,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "form-4-1.png",
+      "sha256": "2f6b9d95b5f1df15f33b15e5c0a81555d05039273b1ee3ce233fa9a362bfda22",
+      "domain": "form",
+      "split": "test",
+      "template": "form-4",
+      "condition": "blur",
+      "fields": [
+        {
+          "key": "phone",
+          "label": "Phone Contact",
+          "value": "555-515-3440"
+        },
+        {
+          "key": "name",
+          "label": "Registrant Name",
+          "value": "Asha Rao"
+        },
+        {
+          "key": "email",
+          "label": "Email ID",
+          "value": "user72711@example.test"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "7"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Personal registration form",
+          "bbox": [
+            63,
+            31,
+            486,
+            63
+          ]
+        },
+        {
+          "text": "Phone Contact: 555-515-3440",
+          "bbox": [
+            63,
+            101,
+            469,
+            123
+          ]
+        },
+        {
+          "text": "Registrant Name: Asha Rao",
+          "bbox": [
+            63,
+            166,
+            439,
+            194
+          ]
+        },
+        {
+          "text": "Email ID: user72711@example.test",
+          "bbox": [
+            63,
+            231,
+            539,
+            259
+          ]
+        },
+        {
+          "text": "Page Number: 7",
+          "bbox": [
+            63,
+            296,
+            283,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "form-5-0.png",
+      "sha256": "3ec8f7619ba0691e8654d0316cb35023d9cc319dbb41fc5e104d9ec6e08d908c",
+      "domain": "form",
+      "split": "test",
+      "template": "form-5",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "email",
+          "label": "Electronic Mail",
+          "value": "user68142@example.test"
+        },
+        {
+          "key": "phone",
+          "label": "Mobile Phone",
+          "value": "555-667-8512"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "4"
+        },
+        {
+          "key": "name",
+          "label": "Member Name",
+          "value": "Jamie Chen"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Membership application",
+          "bbox": [
+            70,
+            31,
+            458,
+            63
+          ]
+        },
+        {
+          "text": "Electronic Mail: user68142@example.test",
+          "bbox": [
+            70,
+            101,
+            629,
+            129
+          ]
+        },
+        {
+          "text": "Mobile Phone: 555-667-8512",
+          "bbox": [
+            70,
+            166,
+            462,
+            188
+          ]
+        },
+        {
+          "text": "Page Number: 4",
+          "bbox": [
+            70,
+            231,
+            290,
+            259
+          ]
+        },
+        {
+          "text": "Member Name: Jamie Chen",
+          "bbox": [
+            70,
+            296,
+            448,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "form-5-1.png",
+      "sha256": "8704861015422023e6193cb5ed89e99d19e0a3cf628eff12335c68f6db73589e",
+      "domain": "form",
+      "split": "test",
+      "template": "form-5",
+      "condition": "blur",
+      "fields": [
+        {
+          "key": "name",
+          "label": "Member Name",
+          "value": "Morgan Patel"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "3"
+        },
+        {
+          "key": "phone",
+          "label": "Mobile Phone",
+          "value": "555-319-6356"
+        },
+        {
+          "key": "email",
+          "label": "Electronic Mail",
+          "value": "user31823@example.test"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Membership application",
+          "bbox": [
+            70,
+            31,
+            458,
+            63
+          ]
+        },
+        {
+          "text": "Member Name: Morgan Patel",
+          "bbox": [
+            70,
+            101,
+            466,
+            129
+          ]
+        },
+        {
+          "text": "Page Number: 3",
+          "bbox": [
+            70,
+            166,
+            290,
+            194
+          ]
+        },
+        {
+          "text": "Mobile Phone: 555-319-6356",
+          "bbox": [
+            70,
+            231,
+            462,
+            253
+          ]
+        },
+        {
+          "text": "Electronic Mail: user31823@example.test",
+          "bbox": [
+            70,
+            296,
+            629,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "technical_manual-0-0.png",
+      "sha256": "1e945fd35ae03a091c7f4b09775366bc8005e1e70986720a2a429a3baf7fe96c",
+      "domain": "technical_manual",
+      "split": "train",
+      "template": "technical_manual-0",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "serial number",
+          "label": "Serial Number",
+          "value": "SN-55588"
+        },
+        {
+          "key": "revision",
+          "label": "Revision",
+          "value": "R18"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "8"
+        },
+        {
+          "key": "model number",
+          "label": "Model Number",
+          "value": "MD-63578"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Technical manual setup instructions",
+          "bbox": [
+            35,
+            31,
+            623,
+            63
+          ]
+        },
+        {
+          "text": "Serial Number: SN-55588",
+          "bbox": [
+            35,
+            101,
+            382,
+            123
+          ]
+        },
+        {
+          "text": "Revision: R18",
+          "bbox": [
+            35,
+            166,
+            224,
+            188
+          ]
+        },
+        {
+          "text": "Page Number: 8",
+          "bbox": [
+            35,
+            231,
+            255,
+            259
+          ]
+        },
+        {
+          "text": "Model Number: MD-63578",
+          "bbox": [
+            35,
+            296,
+            392,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "technical_manual-0-1.png",
+      "sha256": "ccd949dfeae292ec575f31705def2e9e4a70674efb27d17f8fd36b7739b169e3",
+      "domain": "technical_manual",
+      "split": "train",
+      "template": "technical_manual-0",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "serial number",
+          "label": "Serial Number",
+          "value": "SN-95389"
+        },
+        {
+          "key": "revision",
+          "label": "Revision",
+          "value": "R4"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "8"
+        },
+        {
+          "key": "model number",
+          "label": "Model Number",
+          "value": "MD-64980"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Technical manual setup instructions",
+          "bbox": [
+            35,
+            31,
+            623,
+            63
+          ]
+        },
+        {
+          "text": "Serial Number: SN-95389",
+          "bbox": [
+            35,
+            101,
+            382,
+            123
+          ]
+        },
+        {
+          "text": "Revision: R4",
+          "bbox": [
+            35,
+            166,
+            207,
+            188
+          ]
+        },
+        {
+          "text": "Page Number: 8",
+          "bbox": [
+            35,
+            231,
+            255,
+            259
+          ]
+        },
+        {
+          "text": "Model Number: MD-64980",
+          "bbox": [
+            35,
+            296,
+            392,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "technical_manual-0-2.png",
+      "sha256": "dffd9f0011b23da72e1b546c011e3521c693fa9da4c6761dc177a66e47a9c02f",
+      "domain": "technical_manual",
+      "split": "train",
+      "template": "technical_manual-0",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "model number",
+          "label": "Model Number",
+          "value": "MD-68994"
+        },
+        {
+          "key": "revision",
+          "label": "Revision",
+          "value": "R6"
+        },
+        {
+          "key": "serial number",
+          "label": "Serial Number",
+          "value": "SN-10323"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "7"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Technical manual setup instructions",
+          "bbox": [
+            35,
+            31,
+            623,
+            63
+          ]
+        },
+        {
+          "text": "Model Number: MD-68994",
+          "bbox": [
+            35,
+            101,
+            392,
+            123
+          ]
+        },
+        {
+          "text": "Revision: R6",
+          "bbox": [
+            35,
+            166,
+            207,
+            188
+          ]
+        },
+        {
+          "text": "Serial Number: SN-10323",
+          "bbox": [
+            35,
+            231,
+            382,
+            253
+          ]
+        },
+        {
+          "text": "Page Number: 7",
+          "bbox": [
+            35,
+            296,
+            255,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "technical_manual-1-0.png",
+      "sha256": "33c99e5f48345372ab7a0c8610d664742feb892bf570449db3293ace45ffce23",
+      "domain": "technical_manual",
+      "split": "train",
+      "template": "technical_manual-1",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "revision",
+          "label": "Version",
+          "value": "R4"
+        },
+        {
+          "key": "model number",
+          "label": "Device Model",
+          "value": "MD-68674"
+        },
+        {
+          "key": "serial number",
+          "label": "Serial ID",
+          "value": "SN-84150"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "8"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Equipment operation manual",
+          "bbox": [
+            42,
+            31,
+            510,
+            63
+          ]
+        },
+        {
+          "text": "Version: R4",
+          "bbox": [
+            42,
+            101,
+            200,
+            123
+          ]
+        },
+        {
+          "text": "Device Model: MD-68674",
+          "bbox": [
+            42,
+            166,
+            384,
+            188
+          ]
+        },
+        {
+          "text": "Serial ID: SN-84150",
+          "bbox": [
+            42,
+            231,
+            311,
+            253
+          ]
+        },
+        {
+          "text": "Page Number: 8",
+          "bbox": [
+            42,
+            296,
+            262,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "technical_manual-1-1.png",
+      "sha256": "f6dae3ab7c54f15cb56276fae30dfb7f238684e3f288298bfbdfc324309a7f6b",
+      "domain": "technical_manual",
+      "split": "train",
+      "template": "technical_manual-1",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "6"
+        },
+        {
+          "key": "revision",
+          "label": "Version",
+          "value": "R5"
+        },
+        {
+          "key": "model number",
+          "label": "Device Model",
+          "value": "MD-90654"
+        },
+        {
+          "key": "serial number",
+          "label": "Serial ID",
+          "value": "SN-41839"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Equipment operation manual",
+          "bbox": [
+            42,
+            31,
+            510,
+            63
+          ]
+        },
+        {
+          "text": "Page Number: 6",
+          "bbox": [
+            42,
+            101,
+            262,
+            129
+          ]
+        },
+        {
+          "text": "Version: R5",
+          "bbox": [
+            42,
+            166,
+            200,
+            188
+          ]
+        },
+        {
+          "text": "Device Model: MD-90654",
+          "bbox": [
+            42,
+            231,
+            384,
+            253
+          ]
+        },
+        {
+          "text": "Serial ID: SN-41839",
+          "bbox": [
+            42,
+            296,
+            311,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "technical_manual-1-2.png",
+      "sha256": "474b94647818ea70e6a18f807fbd7f52684388ef5bb58d0b80700d36bd94d58a",
+      "domain": "technical_manual",
+      "split": "train",
+      "template": "technical_manual-1",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "model number",
+          "label": "Device Model",
+          "value": "MD-37879"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "4"
+        },
+        {
+          "key": "revision",
+          "label": "Version",
+          "value": "R22"
+        },
+        {
+          "key": "serial number",
+          "label": "Serial ID",
+          "value": "SN-28139"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Equipment operation manual",
+          "bbox": [
+            42,
+            31,
+            510,
+            63
+          ]
+        },
+        {
+          "text": "Device Model: MD-37879",
+          "bbox": [
+            42,
+            101,
+            384,
+            123
+          ]
+        },
+        {
+          "text": "Page Number: 4",
+          "bbox": [
+            42,
+            166,
+            262,
+            194
+          ]
+        },
+        {
+          "text": "Version: R22",
+          "bbox": [
+            42,
+            231,
+            217,
+            253
+          ]
+        },
+        {
+          "text": "Serial ID: SN-28139",
+          "bbox": [
+            42,
+            296,
+            311,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "technical_manual-2-0.png",
+      "sha256": "0d3b1f1c2618ecbd2b05dcda86e162661f0a9647d0ece0f00f30694fd3e7d9b0",
+      "domain": "technical_manual",
+      "split": "train",
+      "template": "technical_manual-2",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "revision",
+          "label": "Document Revision",
+          "value": "R23"
+        },
+        {
+          "key": "serial number",
+          "label": "Serial Code",
+          "value": "SN-40570"
+        },
+        {
+          "key": "model number",
+          "label": "Product Model",
+          "value": "MD-13489"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "5"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Maintenance instructions manual",
+          "bbox": [
+            49,
+            31,
+            586,
+            56
+          ]
+        },
+        {
+          "text": "Document Revision: R23",
+          "bbox": [
+            49,
+            101,
+            384,
+            123
+          ]
+        },
+        {
+          "text": "Serial Code: SN-40570",
+          "bbox": [
+            49,
+            166,
+            361,
+            188
+          ]
+        },
+        {
+          "text": "Product Model: MD-13489",
+          "bbox": [
+            49,
+            231,
+            402,
+            253
+          ]
+        },
+        {
+          "text": "Page Number: 5",
+          "bbox": [
+            49,
+            296,
+            269,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "technical_manual-2-1.png",
+      "sha256": "0088656aba94e679a0b6cf63a053ee5e2bf23df7b7f58adf63d103b93c33a807",
+      "domain": "technical_manual",
+      "split": "train",
+      "template": "technical_manual-2",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "model number",
+          "label": "Product Model",
+          "value": "MD-76599"
+        },
+        {
+          "key": "revision",
+          "label": "Document Revision",
+          "value": "R6"
+        },
+        {
+          "key": "serial number",
+          "label": "Serial Code",
+          "value": "SN-25120"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "6"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Maintenance instructions manual",
+          "bbox": [
+            49,
+            31,
+            586,
+            56
+          ]
+        },
+        {
+          "text": "Product Model: MD-76599",
+          "bbox": [
+            49,
+            101,
+            402,
+            123
+          ]
+        },
+        {
+          "text": "Document Revision: R6",
+          "bbox": [
+            49,
+            166,
+            367,
+            188
+          ]
+        },
+        {
+          "text": "Serial Code: SN-25120",
+          "bbox": [
+            49,
+            231,
+            361,
+            253
+          ]
+        },
+        {
+          "text": "Page Number: 6",
+          "bbox": [
+            49,
+            296,
+            269,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "technical_manual-2-2.png",
+      "sha256": "722035aae8d1b1ce7f8ba7d455153532017b4e9445b3abdc69c781839bfca0ec",
+      "domain": "technical_manual",
+      "split": "train",
+      "template": "technical_manual-2",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "model number",
+          "label": "Product Model",
+          "value": "MD-40686"
+        },
+        {
+          "key": "serial number",
+          "label": "Serial Code",
+          "value": "SN-85230"
+        },
+        {
+          "key": "revision",
+          "label": "Document Revision",
+          "value": "R18"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "8"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Maintenance instructions manual",
+          "bbox": [
+            49,
+            31,
+            586,
+            56
+          ]
+        },
+        {
+          "text": "Product Model: MD-40686",
+          "bbox": [
+            49,
+            101,
+            402,
+            123
+          ]
+        },
+        {
+          "text": "Serial Code: SN-85230",
+          "bbox": [
+            49,
+            166,
+            361,
+            188
+          ]
+        },
+        {
+          "text": "Document Revision: R18",
+          "bbox": [
+            49,
+            231,
+            384,
+            253
+          ]
+        },
+        {
+          "text": "Page Number: 8",
+          "bbox": [
+            49,
+            296,
+            269,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "technical_manual-3-0.png",
+      "sha256": "9c47ab759b2451cfac13f487a82960a80f8385e85c58f6fccc966a61e029f2ae",
+      "domain": "technical_manual",
+      "split": "calibration",
+      "template": "technical_manual-3",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "8"
+        },
+        {
+          "key": "serial number",
+          "label": "Unit Serial",
+          "value": "SN-66312"
+        },
+        {
+          "key": "revision",
+          "label": "Revision Number",
+          "value": "R12"
+        },
+        {
+          "key": "model number",
+          "label": "Model ID",
+          "value": "MD-32131"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Installation instruction guide",
+          "bbox": [
+            56,
+            31,
+            518,
+            63
+          ]
+        },
+        {
+          "text": "Page Number: 8",
+          "bbox": [
+            56,
+            101,
+            276,
+            129
+          ]
+        },
+        {
+          "text": "Unit Serial: SN-66312",
+          "bbox": [
+            56,
+            166,
+            349,
+            188
+          ]
+        },
+        {
+          "text": "Revision Number: R12",
+          "bbox": [
+            56,
+            231,
+            361,
+            253
+          ]
+        },
+        {
+          "text": "Model ID: MD-32131",
+          "bbox": [
+            56,
+            296,
+            335,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "technical_manual-3-1.png",
+      "sha256": "50d741b313fb3ad856d1d6ef1f41ebfdb0132c3c67a9db887e149f364b61046d",
+      "domain": "technical_manual",
+      "split": "calibration",
+      "template": "technical_manual-3",
+      "condition": "blur",
+      "fields": [
+        {
+          "key": "revision",
+          "label": "Revision Number",
+          "value": "R9"
+        },
+        {
+          "key": "model number",
+          "label": "Model ID",
+          "value": "MD-73935"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "7"
+        },
+        {
+          "key": "serial number",
+          "label": "Unit Serial",
+          "value": "SN-18283"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Installation instruction guide",
+          "bbox": [
+            56,
+            31,
+            518,
+            63
+          ]
+        },
+        {
+          "text": "Revision Number: R9",
+          "bbox": [
+            56,
+            101,
+            344,
+            123
+          ]
+        },
+        {
+          "text": "Model ID: MD-73935",
+          "bbox": [
+            56,
+            166,
+            335,
+            188
+          ]
+        },
+        {
+          "text": "Page Number: 7",
+          "bbox": [
+            56,
+            231,
+            276,
+            259
+          ]
+        },
+        {
+          "text": "Unit Serial: SN-18283",
+          "bbox": [
+            56,
+            296,
+            349,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "technical_manual-4-0.png",
+      "sha256": "7b71842bc4465c9ef1772813be9d2419d1754e7ff61e21d45423caeb1ab9a048",
+      "domain": "technical_manual",
+      "split": "test",
+      "template": "technical_manual-4",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "serial number",
+          "label": "Device Serial",
+          "value": "SN-74789"
+        },
+        {
+          "key": "model number",
+          "label": "Equipment Model",
+          "value": "MD-36516"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "5"
+        },
+        {
+          "key": "revision",
+          "label": "Manual Version",
+          "value": "R27"
+        }
+      ],
+      "lines": [
+        {
+          "text": "User guide operating instructions",
+          "bbox": [
+            63,
+            31,
+            606,
+            63
+          ]
+        },
+        {
+          "text": "Device Serial: SN-74789",
+          "bbox": [
+            63,
+            101,
+            395,
+            123
+          ]
+        },
+        {
+          "text": "Equipment Model: MD-36516",
+          "bbox": [
+            63,
+            166,
+            457,
+            194
+          ]
+        },
+        {
+          "text": "Page Number: 5",
+          "bbox": [
+            63,
+            231,
+            283,
+            259
+          ]
+        },
+        {
+          "text": "Manual Version: R27",
+          "bbox": [
+            63,
+            296,
+            346,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "technical_manual-4-1.png",
+      "sha256": "5575ae0c33e0d36cf996630986260c0cfe9cca41b3cef6344a548ddf28e5ecaa",
+      "domain": "technical_manual",
+      "split": "test",
+      "template": "technical_manual-4",
+      "condition": "blur",
+      "fields": [
+        {
+          "key": "serial number",
+          "label": "Device Serial",
+          "value": "SN-58439"
+        },
+        {
+          "key": "model number",
+          "label": "Equipment Model",
+          "value": "MD-16199"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "2"
+        },
+        {
+          "key": "revision",
+          "label": "Manual Version",
+          "value": "R8"
+        }
+      ],
+      "lines": [
+        {
+          "text": "User guide operating instructions",
+          "bbox": [
+            63,
+            31,
+            606,
+            63
+          ]
+        },
+        {
+          "text": "Device Serial: SN-58439",
+          "bbox": [
+            63,
+            101,
+            395,
+            123
+          ]
+        },
+        {
+          "text": "Equipment Model: MD-16199",
+          "bbox": [
+            63,
+            166,
+            457,
+            194
+          ]
+        },
+        {
+          "text": "Page Number: 2",
+          "bbox": [
+            63,
+            231,
+            283,
+            259
+          ]
+        },
+        {
+          "text": "Manual Version: R8",
+          "bbox": [
+            63,
+            296,
+            329,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "technical_manual-5-0.png",
+      "sha256": "bc834d064bdc390a95f712b3f8c5fa2756313be20af042bd00eb461962c59361",
+      "domain": "technical_manual",
+      "split": "test",
+      "template": "technical_manual-5",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "model number",
+          "label": "Product Model Number",
+          "value": "MD-57315"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "4"
+        },
+        {
+          "key": "serial number",
+          "label": "Serial Reference",
+          "value": "SN-63748"
+        },
+        {
+          "key": "revision",
+          "label": "Revision Code",
+          "value": "R12"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Technical service guide",
+          "bbox": [
+            70,
+            31,
+            453,
+            63
+          ]
+        },
+        {
+          "text": "Product Model Number: MD-57315",
+          "bbox": [
+            70,
+            101,
+            539,
+            123
+          ]
+        },
+        {
+          "text": "Page Number: 4",
+          "bbox": [
+            70,
+            166,
+            290,
+            194
+          ]
+        },
+        {
+          "text": "Serial Reference: SN-63748",
+          "bbox": [
+            70,
+            231,
+            449,
+            253
+          ]
+        },
+        {
+          "text": "Revision Code: R12",
+          "bbox": [
+            70,
+            296,
+            340,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "technical_manual-5-1.png",
+      "sha256": "9149af08ccb5d9c3f26516657c3afb77f10a5a5d36e0fafd63e2faab0d55fceb",
+      "domain": "technical_manual",
+      "split": "test",
+      "template": "technical_manual-5",
+      "condition": "blur",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "6"
+        },
+        {
+          "key": "model number",
+          "label": "Product Model Number",
+          "value": "MD-96405"
+        },
+        {
+          "key": "revision",
+          "label": "Revision Code",
+          "value": "R2"
+        },
+        {
+          "key": "serial number",
+          "label": "Serial Reference",
+          "value": "SN-56711"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Technical service guide",
+          "bbox": [
+            70,
+            31,
+            453,
+            63
+          ]
+        },
+        {
+          "text": "Page Number: 6",
+          "bbox": [
+            70,
+            101,
+            290,
+            129
+          ]
+        },
+        {
+          "text": "Product Model Number: MD-96405",
+          "bbox": [
+            70,
+            166,
+            539,
+            188
+          ]
+        },
+        {
+          "text": "Revision Code: R2",
+          "bbox": [
+            70,
+            231,
+            323,
+            253
+          ]
+        },
+        {
+          "text": "Serial Reference: SN-56711",
+          "bbox": [
+            70,
+            296,
+            449,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "unknown-0-0.png",
+      "sha256": "bc9821e33c1afed43e0dc5343f8ab732de56e8578c790662301337fb134c060a",
+      "domain": "unknown",
+      "split": "train",
+      "template": "unknown-0",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "4"
+        },
+        {
+          "key": "other",
+          "label": "Notice",
+          "value": "Check notice board"
+        },
+        {
+          "key": "other",
+          "label": "Room",
+          "value": "17037"
+        },
+        {
+          "key": "other",
+          "label": "Floor",
+          "value": "22"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Office notice and announcements",
+          "bbox": [
+            35,
+            31,
+            580,
+            56
+          ]
+        },
+        {
+          "text": "Page Number: 4",
+          "bbox": [
+            35,
+            101,
+            255,
+            129
+          ]
+        },
+        {
+          "text": "Notice: Check notice board",
+          "bbox": [
+            35,
+            166,
+            398,
+            188
+          ]
+        },
+        {
+          "text": "Room: 17037",
+          "bbox": [
+            35,
+            231,
+            217,
+            253
+          ]
+        },
+        {
+          "text": "Floor: 22",
+          "bbox": [
+            35,
+            296,
+            154,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "unknown-0-1.png",
+      "sha256": "18972139b8998e33b983ccecc8a328734f88fb95625b469aae6b5478a92973e2",
+      "domain": "unknown",
+      "split": "train",
+      "template": "unknown-0",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Notice",
+          "value": "Check notice board"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "3"
+        },
+        {
+          "key": "other",
+          "label": "Room",
+          "value": "12696"
+        },
+        {
+          "key": "other",
+          "label": "Floor",
+          "value": "13"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Office notice and announcements",
+          "bbox": [
+            35,
+            31,
+            580,
+            56
+          ]
+        },
+        {
+          "text": "Notice: Check notice board",
+          "bbox": [
+            35,
+            101,
+            398,
+            123
+          ]
+        },
+        {
+          "text": "Page Number: 3",
+          "bbox": [
+            35,
+            166,
+            255,
+            194
+          ]
+        },
+        {
+          "text": "Room: 12696",
+          "bbox": [
+            35,
+            231,
+            217,
+            253
+          ]
+        },
+        {
+          "text": "Floor: 13",
+          "bbox": [
+            35,
+            296,
+            154,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "unknown-0-2.png",
+      "sha256": "34e011e62f6747bcdd2351bf9b08e12adb0ad7a4c771852ecb301038d9e6daa1",
+      "domain": "unknown",
+      "split": "train",
+      "template": "unknown-0",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Room",
+          "value": "18213"
+        },
+        {
+          "key": "other",
+          "label": "Floor",
+          "value": "32"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "2"
+        },
+        {
+          "key": "other",
+          "label": "Notice",
+          "value": "Check notice board"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Office notice and announcements",
+          "bbox": [
+            35,
+            31,
+            580,
+            56
+          ]
+        },
+        {
+          "text": "Room: 18213",
+          "bbox": [
+            35,
+            101,
+            217,
+            123
+          ]
+        },
+        {
+          "text": "Floor: 32",
+          "bbox": [
+            35,
+            166,
+            154,
+            188
+          ]
+        },
+        {
+          "text": "Page Number: 2",
+          "bbox": [
+            35,
+            231,
+            255,
+            259
+          ]
+        },
+        {
+          "text": "Notice: Check notice board",
+          "bbox": [
+            35,
+            296,
+            398,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "unknown-1-0.png",
+      "sha256": "7332329fff290b34f5b8280518f6e35dc19ba2516ea22a6b075a06d6d1bbb2c1",
+      "domain": "unknown",
+      "split": "train",
+      "template": "unknown-1",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Section",
+          "value": "21"
+        },
+        {
+          "key": "other",
+          "label": "Hall",
+          "value": "63131"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "1"
+        },
+        {
+          "key": "other",
+          "label": "Message",
+          "value": "Check notice board"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Community events bulletin",
+          "bbox": [
+            42,
+            31,
+            475,
+            63
+          ]
+        },
+        {
+          "text": "Section: 21",
+          "bbox": [
+            42,
+            101,
+            193,
+            123
+          ]
+        },
+        {
+          "text": "Hall: 63131",
+          "bbox": [
+            42,
+            166,
+            196,
+            188
+          ]
+        },
+        {
+          "text": "Page Number: 1",
+          "bbox": [
+            42,
+            231,
+            262,
+            259
+          ]
+        },
+        {
+          "text": "Message: Check notice board",
+          "bbox": [
+            42,
+            296,
+            442,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "unknown-1-1.png",
+      "sha256": "9e5a859c34f476c17d760727848cf71a6b8a573900065790b4a842df5346953e",
+      "domain": "unknown",
+      "split": "train",
+      "template": "unknown-1",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Hall",
+          "value": "51497"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "6"
+        },
+        {
+          "key": "other",
+          "label": "Message",
+          "value": "Check notice board"
+        },
+        {
+          "key": "other",
+          "label": "Section",
+          "value": "12"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Community events bulletin",
+          "bbox": [
+            42,
+            31,
+            475,
+            63
+          ]
+        },
+        {
+          "text": "Hall: 51497",
+          "bbox": [
+            42,
+            101,
+            196,
+            123
+          ]
+        },
+        {
+          "text": "Page Number: 6",
+          "bbox": [
+            42,
+            166,
+            262,
+            194
+          ]
+        },
+        {
+          "text": "Message: Check notice board",
+          "bbox": [
+            42,
+            231,
+            442,
+            259
+          ]
+        },
+        {
+          "text": "Section: 12",
+          "bbox": [
+            42,
+            296,
+            193,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "unknown-1-2.png",
+      "sha256": "510f453081db6a0db6ae72feac05a287d9575b53bd3c40012b0b983c8072edca",
+      "domain": "unknown",
+      "split": "train",
+      "template": "unknown-1",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Message",
+          "value": "Check notice board"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "4"
+        },
+        {
+          "key": "other",
+          "label": "Section",
+          "value": "5"
+        },
+        {
+          "key": "other",
+          "label": "Hall",
+          "value": "90281"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Community events bulletin",
+          "bbox": [
+            42,
+            31,
+            475,
+            63
+          ]
+        },
+        {
+          "text": "Message: Check notice board",
+          "bbox": [
+            42,
+            101,
+            442,
+            129
+          ]
+        },
+        {
+          "text": "Page Number: 4",
+          "bbox": [
+            42,
+            166,
+            262,
+            194
+          ]
+        },
+        {
+          "text": "Section: 5",
+          "bbox": [
+            42,
+            231,
+            176,
+            253
+          ]
+        },
+        {
+          "text": "Hall: 90281",
+          "bbox": [
+            42,
+            296,
+            196,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "unknown-2-0.png",
+      "sha256": "96b5fc55b785d7edd83fe10e7ce16b21466f2bf8b3f15ce6e1016e9965e4d0f9",
+      "domain": "unknown",
+      "split": "train",
+      "template": "unknown-2",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Note",
+          "value": "Check notice board"
+        },
+        {
+          "key": "other",
+          "label": "Desk",
+          "value": "36"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "2"
+        },
+        {
+          "key": "other",
+          "label": "Location",
+          "value": "83049"
+        }
+      ],
+      "lines": [
+        {
+          "text": "General information memo",
+          "bbox": [
+            49,
+            31,
+            479,
+            56
+          ]
+        },
+        {
+          "text": "Note: Check notice board",
+          "bbox": [
+            49,
+            101,
+            390,
+            123
+          ]
+        },
+        {
+          "text": "Desk: 36",
+          "bbox": [
+            49,
+            166,
+            168,
+            188
+          ]
+        },
+        {
+          "text": "Page Number: 2",
+          "bbox": [
+            49,
+            231,
+            269,
+            259
+          ]
+        },
+        {
+          "text": "Location: 83049",
+          "bbox": [
+            49,
+            296,
+            265,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "unknown-2-1.png",
+      "sha256": "082a5153bb6670c3001f526c5d1eee0fe24ebe827bbf7b8d42a05983b70d3700",
+      "domain": "unknown",
+      "split": "train",
+      "template": "unknown-2",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "6"
+        },
+        {
+          "key": "other",
+          "label": "Desk",
+          "value": "28"
+        },
+        {
+          "key": "other",
+          "label": "Note",
+          "value": "Check notice board"
+        },
+        {
+          "key": "other",
+          "label": "Location",
+          "value": "33467"
+        }
+      ],
+      "lines": [
+        {
+          "text": "General information memo",
+          "bbox": [
+            49,
+            31,
+            479,
+            56
+          ]
+        },
+        {
+          "text": "Page Number: 6",
+          "bbox": [
+            49,
+            101,
+            269,
+            129
+          ]
+        },
+        {
+          "text": "Desk: 28",
+          "bbox": [
+            49,
+            166,
+            168,
+            188
+          ]
+        },
+        {
+          "text": "Note: Check notice board",
+          "bbox": [
+            49,
+            231,
+            390,
+            253
+          ]
+        },
+        {
+          "text": "Location: 33467",
+          "bbox": [
+            49,
+            296,
+            265,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "unknown-2-2.png",
+      "sha256": "43e608909a81863c1c44606796048cf59c7c2e459b9933f05ac87db80fbdad24",
+      "domain": "unknown",
+      "split": "train",
+      "template": "unknown-2",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Note",
+          "value": "Check notice board"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "2"
+        },
+        {
+          "key": "other",
+          "label": "Desk",
+          "value": "29"
+        },
+        {
+          "key": "other",
+          "label": "Location",
+          "value": "75454"
+        }
+      ],
+      "lines": [
+        {
+          "text": "General information memo",
+          "bbox": [
+            49,
+            31,
+            479,
+            56
+          ]
+        },
+        {
+          "text": "Note: Check notice board",
+          "bbox": [
+            49,
+            101,
+            390,
+            123
+          ]
+        },
+        {
+          "text": "Page Number: 2",
+          "bbox": [
+            49,
+            166,
+            269,
+            194
+          ]
+        },
+        {
+          "text": "Desk: 29",
+          "bbox": [
+            49,
+            231,
+            168,
+            253
+          ]
+        },
+        {
+          "text": "Location: 75454",
+          "bbox": [
+            49,
+            296,
+            265,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "unknown-3-0.png",
+      "sha256": "bbf17d361241ee37532613aebe4e9e32b6802f065b45bee7c84ba5aa12f7e426",
+      "domain": "unknown",
+      "split": "calibration",
+      "template": "unknown-3",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Seat",
+          "value": "5"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "2"
+        },
+        {
+          "key": "other",
+          "label": "Area",
+          "value": "51861"
+        },
+        {
+          "key": "other",
+          "label": "Comment",
+          "value": "Check notice board"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Administrative update",
+          "bbox": [
+            56,
+            31,
+            412,
+            63
+          ]
+        },
+        {
+          "text": "Seat: 5",
+          "bbox": [
+            56,
+            101,
+            151,
+            123
+          ]
+        },
+        {
+          "text": "Page Number: 2",
+          "bbox": [
+            56,
+            166,
+            276,
+            194
+          ]
+        },
+        {
+          "text": "Area: 51861",
+          "bbox": [
+            55,
+            231,
+            221,
+            253
+          ]
+        },
+        {
+          "text": "Comment: Check notice board",
+          "bbox": [
+            56,
+            296,
+            464,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "unknown-3-1.png",
+      "sha256": "1a6ebba1aaf66f3dfe8a6470cac1aa997f5b499331c62746eecf0eda40d54c03",
+      "domain": "unknown",
+      "split": "calibration",
+      "template": "unknown-3",
+      "condition": "blur",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Comment",
+          "value": "Check notice board"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "3"
+        },
+        {
+          "key": "other",
+          "label": "Area",
+          "value": "99649"
+        },
+        {
+          "key": "other",
+          "label": "Seat",
+          "value": "45"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Administrative update",
+          "bbox": [
+            56,
+            31,
+            412,
+            63
+          ]
+        },
+        {
+          "text": "Comment: Check notice board",
+          "bbox": [
+            56,
+            101,
+            464,
+            123
+          ]
+        },
+        {
+          "text": "Page Number: 3",
+          "bbox": [
+            56,
+            166,
+            276,
+            194
+          ]
+        },
+        {
+          "text": "Area: 99649",
+          "bbox": [
+            55,
+            231,
+            221,
+            253
+          ]
+        },
+        {
+          "text": "Seat: 45",
+          "bbox": [
+            56,
+            296,
+            168,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "unknown-4-0.png",
+      "sha256": "31994cee2269b91f4294f16d8f0c37b41aec61ae141f377db5f6c2dd0e23f13f",
+      "domain": "unknown",
+      "split": "test",
+      "template": "unknown-4",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Building",
+          "value": "95851"
+        },
+        {
+          "key": "other",
+          "label": "Level",
+          "value": "16"
+        },
+        {
+          "key": "other",
+          "label": "Reminder",
+          "value": "Check notice board"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "1"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Visitor information notice",
+          "bbox": [
+            62,
+            31,
+            472,
+            56
+          ]
+        },
+        {
+          "text": "Building: 95851",
+          "bbox": [
+            63,
+            101,
+            273,
+            129
+          ]
+        },
+        {
+          "text": "Level: 16",
+          "bbox": [
+            63,
+            166,
+            186,
+            188
+          ]
+        },
+        {
+          "text": "Reminder: Check notice board",
+          "bbox": [
+            63,
+            231,
+            472,
+            253
+          ]
+        },
+        {
+          "text": "Page Number: 1",
+          "bbox": [
+            63,
+            296,
+            283,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "unknown-4-1.png",
+      "sha256": "c0f62efcfe26aea5b4db8a879a590454ec286e93c58304ad49449d0a51a81478",
+      "domain": "unknown",
+      "split": "test",
+      "template": "unknown-4",
+      "condition": "blur",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Reminder",
+          "value": "Check notice board"
+        },
+        {
+          "key": "other",
+          "label": "Level",
+          "value": "24"
+        },
+        {
+          "key": "other",
+          "label": "Building",
+          "value": "99919"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "6"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Visitor information notice",
+          "bbox": [
+            62,
+            31,
+            472,
+            56
+          ]
+        },
+        {
+          "text": "Reminder: Check notice board",
+          "bbox": [
+            63,
+            101,
+            472,
+            123
+          ]
+        },
+        {
+          "text": "Level: 24",
+          "bbox": [
+            63,
+            166,
+            186,
+            188
+          ]
+        },
+        {
+          "text": "Building: 99919",
+          "bbox": [
+            63,
+            231,
+            273,
+            259
+          ]
+        },
+        {
+          "text": "Page Number: 6",
+          "bbox": [
+            63,
+            296,
+            283,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "path": "unknown-5-0.png",
+      "sha256": "3fb88f3b2ba3cb67ffee531e1f069470662d1b883a4c90ea483d3bff54fb582f",
+      "domain": "unknown",
+      "split": "test",
+      "template": "unknown-5",
+      "condition": "clean",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Zone",
+          "value": "4"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "3"
+        },
+        {
+          "key": "other",
+          "label": "Meeting Room",
+          "value": "49275"
+        },
+        {
+          "key": "other",
+          "label": "Announcement",
+          "value": "Check notice board"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Weekly community bulletin",
+          "bbox": [
+            70,
+            31,
+            506,
+            63
+          ]
+        },
+        {
+          "text": "Zone: 4",
+          "bbox": [
+            70,
+            101,
+            172,
+            123
+          ]
+        },
+        {
+          "text": "Page Number: 3",
+          "bbox": [
+            70,
+            166,
+            290,
+            194
+          ]
+        },
+        {
+          "text": "Meeting Room: 49275",
+          "bbox": [
+            70,
+            231,
+            368,
+            259
+          ]
+        },
+        {
+          "text": "Announcement: Check notice board",
+          "bbox": [
+            69,
+            296,
+            551,
+            318
+          ]
+        }
+      ]
+    },
+    {
+      "path": "unknown-5-1.png",
+      "sha256": "a2b6ad0f608c5aa3dee758d296b1fa8e1bd78265435ba783029b4bf0cbeb97c4",
+      "domain": "unknown",
+      "split": "test",
+      "template": "unknown-5",
+      "condition": "blur",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Zone",
+          "value": "41"
+        },
+        {
+          "key": "other",
+          "label": "Announcement",
+          "value": "Check notice board"
+        },
+        {
+          "key": "other",
+          "label": "Page Number",
+          "value": "7"
+        },
+        {
+          "key": "other",
+          "label": "Meeting Room",
+          "value": "88763"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Weekly community bulletin",
+          "bbox": [
+            70,
+            31,
+            506,
+            63
+          ]
+        },
+        {
+          "text": "Zone: 41",
+          "bbox": [
+            70,
+            101,
+            189,
+            123
+          ]
+        },
+        {
+          "text": "Announcement: Check notice board",
+          "bbox": [
+            69,
+            166,
+            551,
+            188
+          ]
+        },
+        {
+          "text": "Page Number: 7",
+          "bbox": [
+            70,
+            231,
+            290,
+            259
+          ]
+        },
+        {
+          "text": "Meeting Room: 88763",
+          "bbox": [
+            70,
+            296,
+            368,
+            324
+          ]
+        }
+      ]
+    }
+  ]
+}

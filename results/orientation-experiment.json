@@ -1,0 +1,79 @@
+{
+  "summary": {
+    "raw": {
+      "mean_cer": 0.7,
+      "mean_latency": 0.4939287750003132
+    },
+    "orient": {
+      "mean_cer": 0.0,
+      "mean_latency": 1.846218950002367
+    },
+    "correct_orientation": 4
+  },
+  "rows": [
+    {
+      "rotation": 0,
+      "mode": "raw",
+      "correction": 0.0,
+      "cer": 0.0,
+      "latency": 0.5021063999993203,
+      "observed": "Invoice Number: IN-02345 Billing Date: 2026-12-27 Total Amount: 315.50"
+    },
+    {
+      "rotation": 0,
+      "mode": "orient",
+      "correction": 0,
+      "cer": 0.0,
+      "latency": 1.784473400002753,
+      "observed": "Invoice Number: IN-02345 Billing Date: 2026-12-27 Total Amount: 315.50"
+    },
+    {
+      "rotation": 90,
+      "mode": "raw",
+      "correction": 0.0,
+      "cer": 1.0,
+      "latency": 0.44125930000154767,
+      "observed": ""
+    },
+    {
+      "rotation": 90,
+      "mode": "orient",
+      "correction": 270,
+      "cer": 0.0,
+      "latency": 1.8731128000035824,
+      "observed": "Invoice Number: IN-02345 Billing Date: 2026-12-27 Total Amount: 315.50"
+    },
+    {
+      "rotation": 180,
+      "mode": "raw",
+      "correction": 0.0,
+      "cer": 0.8714285714285714,
+      "latency": 0.5008076000012807,
+      "observed": "09'9L\u20ac :wnowy le101 La-a L-9ZOZ 9t\u20acZ0-NI :\u00e6qwnN eo!0Al-11"
+    },
+    {
+      "rotation": 180,
+      "mode": "orient",
+      "correction": 180,
+      "cer": 0.0,
+      "latency": 1.8668139000001247,
+      "observed": "Invoice Number: IN-02345 Billing Date: 2026-12-27 Total Amount: 315.50"
+    },
+    {
+      "rotation": 270,
+      "mode": "raw",
+      "correction": 0.0,
+      "cer": 0.9285714285714286,
+      "latency": 0.5315417999991041,
+      "observed": "-H O z o"
+    },
+    {
+      "rotation": 270,
+      "mode": "orient",
+      "correction": 90,
+      "cer": 0.0,
+      "latency": 1.8604757000030077,
+      "observed": "Invoice Number: IN-02345 Billing Date: 2026-12-27 Total Amount: 315.50"
+    }
+  ]
+}

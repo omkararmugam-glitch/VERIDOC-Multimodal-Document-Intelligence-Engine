@@ -1,0 +1,970 @@
+{
+  "baseline": {
+    "precision": 0.9423076923076923,
+    "recall": 0.8166666666666667,
+    "f1": 0.875,
+    "tp": 49,
+    "fp": 3,
+    "fn": 11,
+    "review": 10,
+    "candidate_ece": 0.1019548225717421
+  },
+  "domain_gated": {
+    "precision": 0.98,
+    "recall": 0.8166666666666667,
+    "f1": 0.8909090909090909,
+    "tp": 49,
+    "fp": 1,
+    "fn": 11,
+    "review": 8
+  },
+  "calibration_candidates": 47,
+  "temperature": 1.3517713683340589,
+  "threshold": 0.5800000000000001,
+  "rows": [
+    {
+      "path": "invoice-4-0.png",
+      "domain": "invoice",
+      "fields": [
+        {
+          "key": "total",
+          "value": "949.70",
+          "page": 1,
+          "bbox": [
+            65,
+            101,
+            312,
+            123
+          ],
+          "evidence": "Final Total: 949.70",
+          "confidence": 0.9009363990135368
+        },
+        {
+          "key": "date",
+          "value": "2026-07-12",
+          "page": 1,
+          "bbox": [
+            64,
+            296,
+            442,
+            318
+          ],
+          "evidence": "Statement Date: 2026-07-12",
+          "confidence": 0.7827019085537501
+        }
+      ],
+      "review": [
+        {
+          "key": "invoice id",
+          "value": "IN-17630",
+          "page": 1,
+          "bbox": [
+            65,
+            166,
+            433,
+            194
+          ],
+          "evidence": "Billing Reference: IN-17630",
+          "confidence": 0.4299535095044824,
+          "reason": "uncertain_model_prediction"
+        }
+      ]
+    },
+    {
+      "path": "invoice-4-1.png",
+      "domain": "invoice",
+      "fields": [
+        {
+          "key": "date",
+          "value": "2026-11-26",
+          "page": 1,
+          "bbox": [
+            64,
+            100,
+            443,
+            124
+          ],
+          "evidence": "Statement Date: 2026-11-26",
+          "confidence": 0.7827019085537501
+        },
+        {
+          "key": "total",
+          "value": "4154.08",
+          "page": 1,
+          "bbox": [
+            64,
+            295,
+            329,
+            319
+          ],
+          "evidence": "Final Total: 4154.08",
+          "confidence": 0.9009363990135368
+        }
+      ],
+      "review": [
+        {
+          "key": "invoice id",
+          "value": "IN-46027",
+          "page": 1,
+          "bbox": [
+            64,
+            165,
+            433,
+            195
+          ],
+          "evidence": "Billing Reference: IN-46027",
+          "confidence": 0.4299535095044824,
+          "reason": "uncertain_model_prediction"
+        }
+      ]
+    },
+    {
+      "path": "invoice-5-0.png",
+      "domain": "invoice",
+      "fields": [
+        {
+          "key": "total",
+          "value": "5786.40",
+          "page": 1,
+          "bbox": [
+            70,
+            101,
+            417,
+            129
+          ],
+          "evidence": "Amount Payable: 5786.40",
+          "confidence": 0.7214607313967839
+        },
+        {
+          "key": "date",
+          "value": "2026-03-25",
+          "page": 1,
+          "bbox": [
+            71,
+            166,
+            413,
+            194
+          ],
+          "evidence": "Charge Date: 2026-03-25",
+          "confidence": 0.6753509914835355
+        }
+      ],
+      "review": [
+        {
+          "key": "invoice id",
+          "value": "IN-76948",
+          "page": 1,
+          "bbox": [
+            72,
+            296,
+            408,
+            324
+          ],
+          "evidence": "Billing Number: IN-76948",
+          "confidence": 0.534162918827626,
+          "reason": "uncertain_model_prediction"
+        }
+      ]
+    },
+    {
+      "path": "invoice-5-1.png",
+      "domain": "invoice",
+      "fields": [
+        {
+          "key": "date",
+          "value": "2026-01-10",
+          "page": 1,
+          "bbox": [
+            70,
+            230,
+            414,
+            260
+          ],
+          "evidence": "Charge Date: 2026-01-10",
+          "confidence": 0.6753509914835355
+        },
+        {
+          "key": "total",
+          "value": "1318.39",
+          "page": 1,
+          "bbox": [
+            69,
+            295,
+            418,
+            325
+          ],
+          "evidence": "Amount Payable: 1318.39",
+          "confidence": 0.7214607313967839
+        }
+      ],
+      "review": [
+        {
+          "key": "invoice id",
+          "value": "IN-38832",
+          "page": 1,
+          "bbox": [
+            71,
+            100,
+            408,
+            130
+          ],
+          "evidence": "Billing Number: IN-38832",
+          "confidence": 0.534162918827626,
+          "reason": "uncertain_model_prediction"
+        }
+      ]
+    },
+    {
+      "path": "financial_report-4-0.png",
+      "domain": "financial_report",
+      "fields": [
+        {
+          "key": "assets",
+          "value": "2930.90",
+          "page": 1,
+          "bbox": [
+            63,
+            231,
+            364,
+            253
+          ],
+          "evidence": "Assets Value: 2930.90",
+          "confidence": 0.9785992984239588
+        },
+        {
+          "key": "liabilities",
+          "value": "3764.40",
+          "page": 1,
+          "bbox": [
+            64,
+            296,
+            485,
+            324
+          ],
+          "evidence": "Outstanding Liabilities: 3764.40",
+          "confidence": 0.9539659856096614
+        }
+      ],
+      "review": [
+        {
+          "key": "profit",
+          "value": "8769.44",
+          "page": 1,
+          "bbox": [
+            65,
+            166,
+            363,
+            194
+          ],
+          "evidence": "Net Earnings: 8769.44",
+          "confidence": 0.46300289361982505,
+          "reason": "uncertain_model_prediction"
+        }
+      ]
+    },
+    {
+      "path": "financial_report-4-1.png",
+      "domain": "financial_report",
+      "fields": [
+        {
+          "key": "assets",
+          "value": "8778.25",
+          "page": 1,
+          "bbox": [
+            62,
+            100,
+            365,
+            124
+          ],
+          "evidence": "Assets Value: 8778.25",
+          "confidence": 0.9785992984239588
+        },
+        {
+          "key": "liabilities",
+          "value": "109.78",
+          "page": 1,
+          "bbox": [
+            63,
+            165,
+            469,
+            195
+          ],
+          "evidence": "Outstanding Liabilities: 109.78",
+          "confidence": 0.9539659856096614
+        }
+      ],
+      "review": [
+        {
+          "key": "profit",
+          "value": "2194.75",
+          "page": 1,
+          "bbox": [
+            64,
+            230,
+            364,
+            260
+          ],
+          "evidence": "Net Eamings: 2194.75",
+          "confidence": 0.46790559780330543,
+          "reason": "uncertain_model_prediction"
+        }
+      ]
+    },
+    {
+      "path": "financial_report-5-0.png",
+      "domain": "financial_report",
+      "fields": [
+        {
+          "key": "liabilities",
+          "value": "6760.29",
+          "page": 1,
+          "bbox": [
+            72,
+            101,
+            409,
+            129
+          ],
+          "evidence": "Liability Amount: 6760.29",
+          "confidence": 0.839462390522424
+        },
+        {
+          "key": "profit",
+          "value": "2999.54",
+          "page": 1,
+          "bbox": [
+            72,
+            166,
+            377,
+            188
+          ],
+          "evidence": "Profit Amount: 2999.54",
+          "confidence": 0.9185477456361348
+        },
+        {
+          "key": "assets",
+          "value": "4810.03",
+          "page": 1,
+          "bbox": [
+            70,
+            296,
+            360,
+            318
+          ],
+          "evidence": "Assets Total: 4810.03",
+          "confidence": 0.973537384338523
+        }
+      ],
+      "review": []
+    },
+    {
+      "path": "financial_report-5-1.png",
+      "domain": "financial_report",
+      "fields": [
+        {
+          "key": "profit",
+          "value": "302.01",
+          "page": 1,
+          "bbox": [
+            71,
+            100,
+            357,
+            124
+          ],
+          "evidence": "Profit Amount: 302.01",
+          "confidence": 0.9185477456361348
+        },
+        {
+          "key": "assets",
+          "value": "5292.12",
+          "page": 1,
+          "bbox": [
+            69,
+            230,
+            360,
+            254
+          ],
+          "evidence": "Assets Total: 5292.12",
+          "confidence": 0.973537384338523
+        },
+        {
+          "key": "liabilities",
+          "value": "1516.86",
+          "page": 1,
+          "bbox": [
+            71,
+            295,
+            409,
+            325
+          ],
+          "evidence": "Liability Amount: 1516.86",
+          "confidence": 0.839462390522424
+        }
+      ],
+      "review": []
+    },
+    {
+      "path": "research_paper-4-0.png",
+      "domain": "research_paper",
+      "fields": [
+        {
+          "key": "author",
+          "value": "Sam Patel",
+          "page": 1,
+          "bbox": [
+            64,
+            101,
+            513,
+            129
+          ],
+          "evidence": "Corresponding Author: Sam Patel",
+          "confidence": 0.9265731192825394
+        },
+        {
+          "key": "date",
+          "value": "2026-04-23",
+          "page": 1,
+          "bbox": [
+            65,
+            166,
+            445,
+            194
+          ],
+          "evidence": "Publication Day: 2026-04-23",
+          "confidence": 0.6290439722837342
+        },
+        {
+          "key": "title",
+          "value": "Study of Material 64839",
+          "page": 1,
+          "bbox": [
+            65,
+            296,
+            610,
+            324
+          ],
+          "evidence": "Manuscript Title: Study of Material 64839",
+          "confidence": 0.8335258995773029
+        }
+      ],
+      "review": []
+    },
+    {
+      "path": "research_paper-4-1.png",
+      "domain": "research_paper",
+      "fields": [
+        {
+          "key": "title",
+          "value": "Study of Material 51377",
+          "page": 1,
+          "bbox": [
+            64,
+            165,
+            610,
+            195
+          ],
+          "evidence": "Manuscript Title: Study of Material 51377",
+          "confidence": 0.8335258995773029
+        },
+        {
+          "key": "author",
+          "value": "Alex Rao",
+          "page": 1,
+          "bbox": [
+            63,
+            230,
+            499,
+            260
+          ],
+          "evidence": "Corresponding Author: Alex Rao",
+          "confidence": 0.9265731192825394
+        },
+        {
+          "key": "date",
+          "value": "2026-03-04",
+          "page": 1,
+          "bbox": [
+            64,
+            295,
+            445,
+            325
+          ],
+          "evidence": "Publication Day: 2026-03-04",
+          "confidence": 0.6290439722837342
+        }
+      ],
+      "review": []
+    },
+    {
+      "path": "research_paper-5-0.png",
+      "domain": "research_paper",
+      "fields": [
+        {
+          "key": "author",
+          "value": "Mira Chen",
+          "page": 1,
+          "bbox": [
+            72,
+            166,
+            451,
+            188
+          ],
+          "evidence": "Research Author: Mira Chen",
+          "confidence": 0.9216199973523406
+        },
+        {
+          "key": "date",
+          "value": "2026-11-21",
+          "page": 1,
+          "bbox": [
+            70,
+            296,
+            392,
+            318
+          ],
+          "evidence": "Article Date: 2026-11-21",
+          "confidence": 0.7444764388722245
+        }
+      ],
+      "review": []
+    },
+    {
+      "path": "research_paper-5-1.png",
+      "domain": "research_paper",
+      "fields": [
+        {
+          "key": "date",
+          "value": "2026-06-15",
+          "page": 1,
+          "bbox": [
+            69,
+            100,
+            398,
+            124
+          ],
+          "evidence": "Article Date: 2026-06-15",
+          "confidence": 0.7444764388722245
+        },
+        {
+          "key": "author",
+          "value": "Sam Patel",
+          "page": 1,
+          "bbox": [
+            71,
+            165,
+            451,
+            189
+          ],
+          "evidence": "Research Author: Sam Patel",
+          "confidence": 0.9216199973523406
+        }
+      ],
+      "review": []
+    },
+    {
+      "path": "form-4-0.png",
+      "domain": "form",
+      "fields": [
+        {
+          "key": "name",
+          "value": "Morgan Patel",
+          "page": 1,
+          "bbox": [
+            65,
+            101,
+            484,
+            129
+          ],
+          "evidence": "Registrant Name: Morgan Patel",
+          "confidence": 0.8616697653533589
+        },
+        {
+          "key": "email",
+          "value": "user99034@example.test",
+          "page": 1,
+          "bbox": [
+            65,
+            166,
+            538,
+            194
+          ],
+          "evidence": "Email ID: user99034@example.test",
+          "confidence": 0.9303558567848282
+        },
+        {
+          "key": "phone",
+          "value": "555-533-4223",
+          "page": 1,
+          "bbox": [
+            65,
+            231,
+            468,
+            253
+          ],
+          "evidence": "Phone Contact: 555-533-4223",
+          "confidence": 0.6840535027790183
+        }
+      ],
+      "review": []
+    },
+    {
+      "path": "form-4-1.png",
+      "domain": "form",
+      "fields": [
+        {
+          "key": "phone",
+          "value": "555-515-3440",
+          "page": 1,
+          "bbox": [
+            64,
+            100,
+            469,
+            124
+          ],
+          "evidence": "Phone Contact: 555-515-3440",
+          "confidence": 0.6840535027790183
+        },
+        {
+          "key": "name",
+          "value": "Asha Rao",
+          "page": 1,
+          "bbox": [
+            64,
+            165,
+            439,
+            195
+          ],
+          "evidence": "Registrant Name: Asha Rao",
+          "confidence": 0.8616697653533589
+        },
+        {
+          "key": "email",
+          "value": "user72711@example.test",
+          "page": 1,
+          "bbox": [
+            64,
+            230,
+            539,
+            260
+          ],
+          "evidence": "Email ID: user72711@example.test",
+          "confidence": 0.9303558567848282
+        }
+      ],
+      "review": []
+    },
+    {
+      "path": "form-5-0.png",
+      "domain": "form",
+      "fields": [
+        {
+          "key": "email",
+          "value": "user68142@example.test",
+          "page": 1,
+          "bbox": [
+            72,
+            101,
+            628,
+            129
+          ],
+          "evidence": "Electronic Mail: user68142@example.test",
+          "confidence": 0.5988302693127904
+        },
+        {
+          "key": "phone",
+          "value": "555-667-8512",
+          "page": 1,
+          "bbox": [
+            72,
+            166,
+            460,
+            188
+          ],
+          "evidence": "Mobile Phone: 555-667-8512",
+          "confidence": 0.9781813601825439
+        }
+      ],
+      "review": [
+        {
+          "key": "name",
+          "value": "Jamie Chen",
+          "page": 1,
+          "bbox": [
+            72,
+            296,
+            446,
+            318
+          ],
+          "evidence": "Member Name: Jamie Chen",
+          "confidence": 0.5054317691849963,
+          "reason": "uncertain_model_prediction"
+        }
+      ]
+    },
+    {
+      "path": "form-5-1.png",
+      "domain": "form",
+      "fields": [
+        {
+          "key": "phone",
+          "value": "555-319-6356",
+          "page": 1,
+          "bbox": [
+            71,
+            230,
+            462,
+            254
+          ],
+          "evidence": "Mobile Phone: 555-319-6356",
+          "confidence": 0.9781813601825439
+        },
+        {
+          "key": "email",
+          "value": "user31823@example.test",
+          "page": 1,
+          "bbox": [
+            71,
+            295,
+            629,
+            325
+          ],
+          "evidence": "Electronic Mail: user31823@example.test",
+          "confidence": 0.5988302693127904
+        }
+      ],
+      "review": [
+        {
+          "key": "name",
+          "value": "Morgan Patel",
+          "page": 1,
+          "bbox": [
+            71,
+            100,
+            465,
+            130
+          ],
+          "evidence": "Member Name: Morgan Patel",
+          "confidence": 0.5054317691849963,
+          "reason": "uncertain_model_prediction"
+        }
+      ]
+    },
+    {
+      "path": "technical_manual-4-0.png",
+      "domain": "technical_manual",
+      "fields": [
+        {
+          "key": "serial number",
+          "value": "SN-74789",
+          "page": 1,
+          "bbox": [
+            65,
+            101,
+            394,
+            123
+          ],
+          "evidence": "Device Serial: SN-74789",
+          "confidence": 0.8685048713028574
+        },
+        {
+          "key": "model number",
+          "value": "MD-36516",
+          "page": 1,
+          "bbox": [
+            65,
+            166,
+            456,
+            194
+          ],
+          "evidence": "Equipment Model: MD-36516",
+          "confidence": 0.8933015282123451
+        },
+        {
+          "key": "revision",
+          "value": "R27",
+          "page": 1,
+          "bbox": [
+            65,
+            296,
+            345,
+            318
+          ],
+          "evidence": "Manual Version: R27",
+          "confidence": 0.9098930156765489
+        }
+      ],
+      "review": []
+    },
+    {
+      "path": "technical_manual-4-1.png",
+      "domain": "technical_manual",
+      "fields": [
+        {
+          "key": "serial number",
+          "value": "SN-58439",
+          "page": 1,
+          "bbox": [
+            64,
+            100,
+            395,
+            124
+          ],
+          "evidence": "Device Serial: SN-58439",
+          "confidence": 0.8685048713028574
+        },
+        {
+          "key": "model number",
+          "value": "MD-16199",
+          "page": 1,
+          "bbox": [
+            64,
+            165,
+            457,
+            195
+          ],
+          "evidence": "Equipment Model: MD-16199",
+          "confidence": 0.8933015282123451
+        },
+        {
+          "key": "revision",
+          "value": "R8",
+          "page": 1,
+          "bbox": [
+            64,
+            295,
+            328,
+            319
+          ],
+          "evidence": "Manual Version: R8",
+          "confidence": 0.9098930156765489
+        }
+      ],
+      "review": []
+    },
+    {
+      "path": "technical_manual-5-0.png",
+      "domain": "technical_manual",
+      "fields": [
+        {
+          "key": "model number",
+          "value": "MD-57315",
+          "page": 1,
+          "bbox": [
+            72,
+            101,
+            538,
+            123
+          ],
+          "evidence": "Product Model Number: MD-57315",
+          "confidence": 0.9855983422218676
+        },
+        {
+          "key": "serial number",
+          "value": "SN-63748",
+          "page": 1,
+          "bbox": [
+            71,
+            231,
+            448,
+            253
+          ],
+          "evidence": "Serial Reference: SN-63748",
+          "confidence": 0.8877469600879614
+        },
+        {
+          "key": "revision",
+          "value": "R 12",
+          "page": 1,
+          "bbox": [
+            72,
+            296,
+            338,
+            318
+          ],
+          "evidence": "Revision Code: R 12",
+          "confidence": 0.8912366467179046
+        }
+      ],
+      "review": []
+    },
+    {
+      "path": "technical_manual-5-1.png",
+      "domain": "technical_manual",
+      "fields": [
+        {
+          "key": "model number",
+          "value": "MD-96405",
+          "page": 1,
+          "bbox": [
+            71,
+            165,
+            539,
+            189
+          ],
+          "evidence": "Product Model Number: MD-96405",
+          "confidence": 0.9855983422218676
+        },
+        {
+          "key": "revision",
+          "value": "R2",
+          "page": 1,
+          "bbox": [
+            71,
+            230,
+            322,
+            254
+          ],
+          "evidence": "Revision Code: R2",
+          "confidence": 0.9196406411951075
+        },
+        {
+          "key": "serial number",
+          "value": "SN-56711",
+          "page": 1,
+          "bbox": [
+            71,
+            295,
+            445,
+            319
+          ],
+          "evidence": "Serial Reference: SN-56711",
+          "confidence": 0.8877469600879614
+        }
+      ],
+      "review": []
+    },
+    {
+      "path": "unknown-4-0.png",
+      "domain": "unknown",
+      "fields": [],
+      "review": []
+    },
+    {
+      "path": "unknown-4-1.png",
+      "domain": "unknown",
+      "fields": [],
+      "review": []
+    },
+    {
+      "path": "unknown-5-0.png",
+      "domain": "unknown",
+      "fields": [],
+      "review": []
+    },
+    {
+      "path": "unknown-5-1.png",
+      "domain": "unknown",
+      "fields": [],
+      "review": []
+    }
+  ],
+  "paired_statistics": {
+    "bootstrap_resamples": 5000,
+    "f1_delta_95_ci": [
+      0.0,
+      0.03881483508183914
+    ],
+    "classification_wins": 16,
+    "classification_losses": 0,
+    "classification_exact_p": 3.0517578125e-05
+  }
+}

@@ -1,0 +1,353 @@
+{
+  "profile": "laptop",
+  "samples": 12,
+  "backend": "Windows OCR",
+  "summary": {
+    "E0": {
+      "cer": 0.057291666666666664,
+      "wer": 0.16666666666666669,
+      "latency_s": 0.537863425037358
+    },
+    "E1": {
+      "cer": 0.23958333333333334,
+      "wer": 0.3,
+      "latency_s": 0.5750397416801812
+    },
+    "E2": {
+      "cer": 0.09635416666666667,
+      "wer": 0.18333333333333335,
+      "latency_s": 0.5596396916662343
+    }
+  },
+  "paired_cer_delta_e2_minus_e0": 0.0390625,
+  "bootstrap_95_ci": [
+    -0.005208333333333333,
+    0.09635416666666667
+  ],
+  "rows": [
+    {
+      "sample": "000.png",
+      "condition": "clean",
+      "experiment": "E0",
+      "text": "Invoice ID: VDOOOO Total: 100.50",
+      "cer": 0.125,
+      "wer": 0.2,
+      "latency_s": 0.6061128999572247
+    },
+    {
+      "sample": "000.png",
+      "condition": "clean",
+      "experiment": "E1",
+      "text": "Invoice ID: VDOOOO Total: 100.50",
+      "cer": 0.125,
+      "wer": 0.2,
+      "latency_s": 0.6057478999719024
+    },
+    {
+      "sample": "000.png",
+      "condition": "clean",
+      "experiment": "E2",
+      "text": "Invoice ID: VDOOOO Total: 100.50",
+      "cer": 0.125,
+      "wer": 0.2,
+      "latency_s": 0.6157160999719054
+    },
+    {
+      "sample": "001.png",
+      "condition": "blur",
+      "experiment": "E0",
+      "text": "Invoice 'D: VDOOOI Total: 107.50",
+      "cer": 0.15625,
+      "wer": 0.4,
+      "latency_s": 0.5812939000315964
+    },
+    {
+      "sample": "001.png",
+      "condition": "blur",
+      "experiment": "E1",
+      "text": "wooot 107.\"",
+      "cer": 0.75,
+      "wer": 1.0,
+      "latency_s": 0.8264864000957459
+    },
+    {
+      "sample": "001.png",
+      "condition": "blur",
+      "experiment": "E2",
+      "text": "Invoice ID\u2022. VDOOOI 107.50",
+      "cer": 0.40625,
+      "wer": 0.6,
+      "latency_s": 0.7251338998321444
+    },
+    {
+      "sample": "002.png",
+      "condition": "noise",
+      "experiment": "E0",
+      "text": "Invoice ID: VD0002 Total: 114.50",
+      "cer": 0.0,
+      "wer": 0.0,
+      "latency_s": 0.5947642000392079
+    },
+    {
+      "sample": "002.png",
+      "condition": "noise",
+      "experiment": "E1",
+      "text": "Invoice ID: VD0002 Total: 114.50",
+      "cer": 0.0,
+      "wer": 0.0,
+      "latency_s": 0.6027863000053912
+    },
+    {
+      "sample": "002.png",
+      "condition": "noise",
+      "experiment": "E2",
+      "text": "Invoice ID: VD0002 Total: 114.50",
+      "cer": 0.0,
+      "wer": 0.0,
+      "latency_s": 0.6364299999549985
+    },
+    {
+      "sample": "003.png",
+      "condition": "low_contrast",
+      "experiment": "E0",
+      "text": "Invoice ID: VD0003 Total: 121.50",
+      "cer": 0.0,
+      "wer": 0.0,
+      "latency_s": 0.5951349998358637
+    },
+    {
+      "sample": "003.png",
+      "condition": "low_contrast",
+      "experiment": "E1",
+      "text": "Invoice ID: VD0003 Total: 121.50",
+      "cer": 0.0,
+      "wer": 0.0,
+      "latency_s": 0.6090748999267817
+    },
+    {
+      "sample": "003.png",
+      "condition": "low_contrast",
+      "experiment": "E2",
+      "text": "Invoice ID: VD0003 Total: 121.50",
+      "cer": 0.0,
+      "wer": 0.0,
+      "latency_s": 0.5311293001286685
+    },
+    {
+      "sample": "004.png",
+      "condition": "clean",
+      "experiment": "E0",
+      "text": "Invoice ID: VD0004 Total: 128.50",
+      "cer": 0.0,
+      "wer": 0.0,
+      "latency_s": 0.5623681999277323
+    },
+    {
+      "sample": "004.png",
+      "condition": "clean",
+      "experiment": "E1",
+      "text": "Invoice ID: VD0004 Total: 128.50",
+      "cer": 0.0,
+      "wer": 0.0,
+      "latency_s": 0.5818660999648273
+    },
+    {
+      "sample": "004.png",
+      "condition": "clean",
+      "experiment": "E2",
+      "text": "Invoice ID: VD0004 Total: 128.50",
+      "cer": 0.0,
+      "wer": 0.0,
+      "latency_s": 0.5708083000499755
+    },
+    {
+      "sample": "005.png",
+      "condition": "blur",
+      "experiment": "E0",
+      "text": "Invoice IO: VD0005 Total: 13550",
+      "cer": 0.0625,
+      "wer": 0.4,
+      "latency_s": 0.5435908001381904
+    },
+    {
+      "sample": "005.png",
+      "condition": "blur",
+      "experiment": "E1",
+      "text": "1%.so",
+      "cer": 0.9375,
+      "wer": 1.0,
+      "latency_s": 0.5087264000903815
+    },
+    {
+      "sample": "005.png",
+      "condition": "blur",
+      "experiment": "E2",
+      "text": "IO: VD0005 Total: 135.50",
+      "cer": 0.28125,
+      "wer": 0.4,
+      "latency_s": 0.48001160006970167
+    },
+    {
+      "sample": "006.png",
+      "condition": "noise",
+      "experiment": "E0",
+      "text": "Invoice ID: VD0006 Total: 142.50",
+      "cer": 0.0,
+      "wer": 0.0,
+      "latency_s": 0.48034670017659664
+    },
+    {
+      "sample": "006.png",
+      "condition": "noise",
+      "experiment": "E1",
+      "text": "Invoice ID: VD0006 Total: 142.50",
+      "cer": 0.0,
+      "wer": 0.0,
+      "latency_s": 0.5041285001207143
+    },
+    {
+      "sample": "006.png",
+      "condition": "noise",
+      "experiment": "E2",
+      "text": "Invoice ID\u2022. VD0006 Total: 142.50",
+      "cer": 0.0625,
+      "wer": 0.2,
+      "latency_s": 0.5170322000049055
+    },
+    {
+      "sample": "007.png",
+      "condition": "low_contrast",
+      "experiment": "E0",
+      "text": "Invoice ID: VD0007 Total: 149.50",
+      "cer": 0.0,
+      "wer": 0.0,
+      "latency_s": 0.4758977999445051
+    },
+    {
+      "sample": "007.png",
+      "condition": "low_contrast",
+      "experiment": "E1",
+      "text": "Invoice ID: VD0007 Total: 149.50",
+      "cer": 0.0,
+      "wer": 0.0,
+      "latency_s": 0.5594482999294996
+    },
+    {
+      "sample": "007.png",
+      "condition": "low_contrast",
+      "experiment": "E2",
+      "text": "Invoice ID: VD0007 Total: 149.50",
+      "cer": 0.0,
+      "wer": 0.0,
+      "latency_s": 0.5394653000403196
+    },
+    {
+      "sample": "008.png",
+      "condition": "clean",
+      "experiment": "E0",
+      "text": "Invoice ID: VD0008 Total: 156.50",
+      "cer": 0.0,
+      "wer": 0.0,
+      "latency_s": 0.5121545000001788
+    },
+    {
+      "sample": "008.png",
+      "condition": "clean",
+      "experiment": "E1",
+      "text": "Invoice ID: VD0008 Total: 156.50",
+      "cer": 0.0,
+      "wer": 0.0,
+      "latency_s": 0.4799470000434667
+    },
+    {
+      "sample": "008.png",
+      "condition": "clean",
+      "experiment": "E2",
+      "text": "Invoice ID: VD0008 Total: 156.50",
+      "cer": 0.0,
+      "wer": 0.0,
+      "latency_s": 0.47680349997244775
+    },
+    {
+      "sample": "009.png",
+      "condition": "blur",
+      "experiment": "E0",
+      "text": "Invoice 10: VD0009 Total: 16350",
+      "cer": 0.09375,
+      "wer": 0.4,
+      "latency_s": 0.4808772001415491
+    },
+    {
+      "sample": "009.png",
+      "condition": "blur",
+      "experiment": "E1",
+      "text": "163.50",
+      "cer": 0.8125,
+      "wer": 0.8,
+      "latency_s": 0.48014270002022386
+    },
+    {
+      "sample": "009.png",
+      "condition": "blur",
+      "experiment": "E2",
+      "text": "Invoice IO: VD0009 Total: 163.50",
+      "cer": 0.03125,
+      "wer": 0.2,
+      "latency_s": 0.4831870999187231
+    },
+    {
+      "sample": "010.png",
+      "condition": "noise",
+      "experiment": "E0",
+      "text": "Invoice ID: VDOOIO Total: 170.50",
+      "cer": 0.125,
+      "wer": 0.2,
+      "latency_s": 0.5495607000775635
+    },
+    {
+      "sample": "010.png",
+      "condition": "noise",
+      "experiment": "E1",
+      "text": "Invoice ID: VDOOIO Total: 170.50",
+      "cer": 0.125,
+      "wer": 0.2,
+      "latency_s": 0.6481353000272065
+    },
+    {
+      "sample": "010.png",
+      "condition": "noise",
+      "experiment": "E2",
+      "text": "Invoice ID: VDOOIO Total: 170.50",
+      "cer": 0.125,
+      "wer": 0.2,
+      "latency_s": 0.6592447999864817
+    },
+    {
+      "sample": "011.png",
+      "condition": "low_contrast",
+      "experiment": "E0",
+      "text": "Invoice ID: VDOOI 1 Total: 177.50",
+      "cer": 0.125,
+      "wer": 0.4,
+      "latency_s": 0.47225920017808676
+    },
+    {
+      "sample": "011.png",
+      "condition": "low_contrast",
+      "experiment": "E1",
+      "text": "Invoice ID: VDOOI 1 Total: 177.50",
+      "cer": 0.125,
+      "wer": 0.4,
+      "latency_s": 0.4939870999660343
+    },
+    {
+      "sample": "011.png",
+      "condition": "low_contrast",
+      "experiment": "E2",
+      "text": "Invoice ID: VDOOI 1 Total: 177.50",
+      "cer": 0.125,
+      "wer": 0.4,
+      "latency_s": 0.4807142000645399
+    }
+  ]
+}

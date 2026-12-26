@@ -1,0 +1,123 @@
+{
+  "name": "VERIDOC-Bench",
+  "version": "2.1-local",
+  "components": [
+    {
+      "manifest": "advanced-audit-v1/manifest.json",
+      "sha256": "da7b953f748b44fe906f1f6b709798ad9f5635353b880f4d8b9a39db2a41b691",
+      "records": 6,
+      "provenance": "Original synthetic table and multilingual fixtures",
+      "license": null,
+      "revision": null
+    },
+    {
+      "manifest": "chartqa-external/manifest.json",
+      "sha256": "9f4a1670a4ddcb56f967e29399287d14b08e1505fcfeb9d1031adcd42e4edee8",
+      "records": 3,
+      "provenance": "HuggingFaceM4/ChartQA",
+      "license": "gpl-3.0",
+      "revision": "b605b6e08b57faf4359aeb2fe6a3ca595f99b6c5"
+    },
+    {
+      "manifest": "cord-v2-external/manifest.json",
+      "sha256": "53c7b7534b19f6d71015d1a3bd918138867fa81e23030b7939423475a1a5eb43",
+      "records": 4,
+      "provenance": "naver-clova-ix/cord-v2",
+      "license": "cc-by-4.0",
+      "revision": "7f0115a4b758a71d6473b8d085751692da2fef98"
+    },
+    {
+      "manifest": "field-model-v1/manifest.json",
+      "sha256": "4aebcfa5af566c324bd3556eb39bf4d457a6dca0f915639c9bd10373fa134acd",
+      "records": 52,
+      "provenance": "Original synthetic invoice templates",
+      "license": null,
+      "revision": null
+    },
+    {
+      "manifest": "geometry-v1/manifest.json",
+      "sha256": "e3f659ec68d23e54582bd596e7116db12756b0001cc74e35f74f405c1df8759d",
+      "records": 11,
+      "provenance": "Original synthetic geometry documents",
+      "license": null,
+      "revision": null
+    },
+    {
+      "manifest": "handwritten-lines-v1/manifest.json",
+      "sha256": "ff444850f2cce5f3f2130ca13470af9eb61029dfa6883a02ad461ed0d2f7e3c0",
+      "records": 7,
+      "provenance": "Composite lines of held-out bundled UCI handwritten digit images",
+      "license": null,
+      "revision": null
+    },
+    {
+      "manifest": "multidomain-v1/manifest.json",
+      "sha256": "089cbff30542561002a770e54dde7281c25552dff03176d2182f09724e78a2dd",
+      "records": 90,
+      "provenance": "Original synthetic multi-domain templates",
+      "license": null,
+      "revision": null
+    },
+    {
+      "manifest": "multipage-v1/manifest.json",
+      "sha256": "b9c1ce04c9f1983f258b959330c1ecd6edbddf8ff5ef664535f0b9800be3844c",
+      "records": 3,
+      "provenance": "Original multi-page expense PDFs",
+      "license": null,
+      "revision": null
+    },
+    {
+      "manifest": "orientation-v1/manifest.json",
+      "sha256": "e4eaa2667930e2f4074467714920605a55a31075dba457cc54cd0c6569a504ef",
+      "records": 4,
+      "provenance": "Original synthetic rotated invoice",
+      "license": null,
+      "revision": null
+    },
+    {
+      "manifest": "perception-v1/manifest.json",
+      "sha256": "d28324442f995991aa80ac2e3888ee84b3edf3d7f5396908d22a68c669423a10",
+      "records": 19,
+      "provenance": "Original synthetic perception fixtures",
+      "license": null,
+      "revision": null
+    },
+    {
+      "manifest": "table-transformer-v1/manifest.json",
+      "sha256": "19d94e52345a4d498892e47fbb1f6b4ef8005999e9e8cbc9abbede9a545abe62",
+      "records": 6,
+      "provenance": "Original ruled and borderless table images",
+      "license": null,
+      "revision": null
+    },
+    {
+      "manifest": "veridoc-bench-v1/laptop/manifest.json",
+      "sha256": "fd85d65b74a14d53be8aad85cc9330c444c2085b613478751dcabb046a6d7fa5",
+      "records": 12,
+      "provenance": "VERIDOC synthetic generated images",
+      "license": "original synthetic benchmark; no external document data",
+      "revision": null
+    },
+    {
+      "manifest": "veridoc-bench-v1/smoke/manifest.json",
+      "sha256": "3884cff99562d1e0d462e4fb1c064c53f94dae0bb1801c3e88e1ae7fcee54cee",
+      "records": 4,
+      "provenance": "VERIDOC synthetic generated images",
+      "license": "original synthetic benchmark; no external document data",
+      "revision": null
+    }
+  ],
+  "coverage": {
+    "clean_noisy": "veridoc-bench-v1",
+    "scanned_layout": "geometry-v1",
+    "multipage": "multipage-v1",
+    "handwriting": "handwritten-lines-v1",
+    "multilingual": "advanced-audit-v1",
+    "document_types": "multidomain-v1",
+    "orientation": "orientation-v1",
+    "tables": "table-transformer-v1",
+    "external_receipts": "cord-v2-external",
+    "external_charts": "chartqa-external"
+  },
+  "split_note": "Component-specific train/calibration/test assignments in manifests and evaluation JSON. Synthetic templates are separate from external corpora."
+}

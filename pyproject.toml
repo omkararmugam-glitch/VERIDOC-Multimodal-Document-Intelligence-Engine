@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "veridoc"
+version = "0.1.0"
+requires-python = ">=3.11"
+readme = "README.md"
+description = "Local evidence-grounded document intelligence research baseline"
+dependencies = ["pymupdf", "Pillow>=13.0.0", "numpy", "scipy", "psutil"]
+[project.scripts]
+veridoc = "veridoc.worker:entrypoint"
+
+[project.optional-dependencies]
+model = ["scikit-learn"]
+tracking = ["mlflow-skinny>=3,<4", "sqlalchemy", "alembic", "sqlparse", "fastapi>=0.168.5", "starlette>=1.3.1", "python-multipart>=0.0.31"]
+ocr = ["rapidocr-onnxruntime==1.4.4"]
+test = ["pytest>=9.0.3"]
+vision = ["torch>=2.13", "torchvision>=0.28", "transformers>=5.25,<6", "sentencepiece", "safetensors", "pyarrow>=23.0.1", "filelock>=4.3.0"]
+audit = ["pip-audit", "bandit", "filelock>=4.3.0"]
+research = ["requests", "matplotlib", "markdown-it-py"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.setuptools.packages.find]
+include = ["veridoc*"]
+
+[tool.setuptools.package-data]
+veridoc = ["profiles.json", "windows_ocr.ps1"]

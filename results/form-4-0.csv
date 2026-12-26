@@ -1,0 +1,4 @@
+key,value,page,bbox,evidence,confidence
+name,Morgan Patel,1,"[65, 101, 484, 129]",Registrant Name: Morgan Patel,0.8616697653533589
+email,user99034@example.test,1,"[65, 166, 538, 194]",Email ID: user99034@example.test,0.9303558567848282
+phone,555-533-4223,1,"[65, 231, 468, 253]",Phone Contact: 555-533-4223,0.6840535027790183

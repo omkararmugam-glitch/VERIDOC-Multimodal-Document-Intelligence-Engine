@@ -1,0 +1,186 @@
+{
+  "bytes_received": 1491156733,
+  "files": [
+    {
+      "repository": "HuggingFaceTB/SmolVLM-256M-Instruct",
+      "file": "README.md",
+      "bytes": 16400
+    },
+    {
+      "repository": "HuggingFaceTB/SmolVLM-256M-Instruct",
+      "file": "added_tokens.json",
+      "bytes": 4739
+    },
+    {
+      "repository": "HuggingFaceTB/SmolVLM-256M-Instruct",
+      "file": "chat_template.json",
+      "bytes": 516
+    },
+    {
+      "repository": "HuggingFaceTB/SmolVLM-256M-Instruct",
+      "file": "config.json",
+      "bytes": 7353
+    },
+    {
+      "repository": "HuggingFaceTB/SmolVLM-256M-Instruct",
+      "file": "generation_config.json",
+      "bytes": 136
+    },
+    {
+      "repository": "HuggingFaceTB/SmolVLM-256M-Instruct",
+      "file": "merges.txt",
+      "bytes": 466391
+    },
+    {
+      "repository": "HuggingFaceTB/SmolVLM-256M-Instruct",
+      "file": "model.safetensors",
+      "bytes": 513028808
+    },
+    {
+      "repository": "HuggingFaceTB/SmolVLM-256M-Instruct",
+      "file": "preprocessor_config.json",
+      "bytes": 486
+    },
+    {
+      "repository": "HuggingFaceTB/SmolVLM-256M-Instruct",
+      "file": "processor_config.json",
+      "bytes": 68
+    },
+    {
+      "repository": "HuggingFaceTB/SmolVLM-256M-Instruct",
+      "file": "special_tokens_map.json",
+      "bytes": 1069
+    },
+    {
+      "repository": "HuggingFaceTB/SmolVLM-256M-Instruct",
+      "file": "tokenizer.json",
+      "bytes": 3548256
+    },
+    {
+      "repository": "HuggingFaceTB/SmolVLM-256M-Instruct",
+      "file": "tokenizer_config.json",
+      "bytes": 28336
+    },
+    {
+      "repository": "HuggingFaceTB/SmolVLM-256M-Instruct",
+      "file": "vocab.json",
+      "bytes": 800662
+    },
+    {
+      "repository": "microsoft/trocr-small-handwritten",
+      "file": "README.md",
+      "bytes": 2832
+    },
+    {
+      "repository": "microsoft/trocr-small-handwritten",
+      "file": "config.json",
+      "bytes": 4211
+    },
+    {
+      "repository": "microsoft/trocr-small-handwritten",
+      "file": "generation_config.json",
+      "bytes": 190
+    },
+    {
+      "repository": "microsoft/trocr-small-handwritten",
+      "file": "preprocessor_config.json",
+      "bytes": 272
+    },
+    {
+      "repository": "microsoft/trocr-small-handwritten",
+      "file": "pytorch_model.bin",
+      "bytes": 245933041
+    },
+    {
+      "repository": "microsoft/trocr-small-handwritten",
+      "file": "sentencepiece.bpe.model",
+      "bytes": 1356293
+    },
+    {
+      "repository": "microsoft/trocr-small-handwritten",
+      "file": "special_tokens_map.json",
+      "bytes": 238
+    },
+    {
+      "repository": "microsoft/trocr-small-handwritten",
+      "file": "tokenizer_config.json",
+      "bytes": 327
+    },
+    {
+      "repository": "naver-clova-ix/cord-v2",
+      "file": "README.md",
+      "bytes": 27
+    },
+    {
+      "repository": "naver-clova-ix/cord-v2",
+      "file": "dataset_infos.json",
+      "bytes": 1048
+    },
+    {
+      "repository": "naver-clova-ix/cord-v2",
+      "file": "data/validation-00000-of-00001-cc3c5779fe22e8ca.parquet",
+      "bytes": 242080800
+    },
+    {
+      "repository": "naver-clova-ix/cord-v2",
+      "file": "data/test-00000-of-00001-9c204eb3f4e11791.parquet",
+      "bytes": 234202795
+    },
+    {
+      "repository": "HuggingFaceM4/ChartQA",
+      "file": "README.md",
+      "bytes": 852
+    },
+    {
+      "repository": "HuggingFaceM4/ChartQA",
+      "file": "data/test-00000-of-00001-e2cd0b7a0f9eb20d.parquet",
+      "bytes": 68898419
+    },
+    {
+      "repository": "microsoft/table-transformer-structure-recognition-v1.1-all",
+      "file": "README.md",
+      "bytes": 1056
+    },
+    {
+      "repository": "microsoft/table-transformer-structure-recognition-v1.1-all",
+      "file": "config.json",
+      "bytes": 76761
+    },
+    {
+      "repository": "microsoft/table-transformer-structure-recognition-v1.1-all",
+      "file": "model.safetensors",
+      "bytes": 115437156
+    },
+    {
+      "repository": "microsoft/table-transformer-structure-recognition-v1.1-all",
+      "file": "preprocessor_config.json",
+      "bytes": 374
+    },
+    {
+      "repository": "HuggingFaceM4/ChartQA",
+      "file": "data/val-00000-of-00001-0f11003c77497969.parquet",
+      "bytes": 50225558
+    },
+    {
+      "repository": "CATMuS/modern",
+      "file": "README.md",
+      "bytes": 14081
+    },
+    {
+      "repository": "CATMuS/modern",
+      "file": "data/train/L<eng>.C<19>.T<handwritten>.Californie__OAC__SC0033B__Letter_249_.H<80c28>.Part<0>.parquet",
+      "bytes": 3802603
+    },
+    {
+      "repository": "CATMuS/modern",
+      "file": "data/test/L<eng>.C<19>.T<handwritten>.Californie__OAC__SC0033B__Letter_245_.H<27acb>.Part<0>.parquet",
+      "bytes": 4248941
+    },
+    {
+      "repository": "CATMuS/modern",
+      "file": "data/test/L<eng>.C<20>.T<handwritten>.nobs_cremma_wikipedia_b06_en.H<24d5c>.Part<0>.parquet",
+      "bytes": 6965638
+    }
+  ],
+  "reserved_bytes": 0
+}

@@ -1,0 +1,23 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "cpu_threads": 32,
+  "ram_gib": 15.212688446044922,
+  "available_ram_gib": 4.790386199951172,
+  "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU, 8151 MiB, 621.24",
+  "dependencies": {
+    "torch": true,
+    "transformers": true,
+    "cv2": true,
+    "pymupdf": true,
+    "PIL": true,
+    "pytesseract": false,
+    "mlflow": true
+  },
+  "torch": {
+    "version": "2.13.0+cpu",
+    "cuda": null,
+    "cuda_available": false
+  },
+  "tesseract": null
+}

@@ -1,0 +1,97 @@
+{
+  "source": "datasets/field-model-v1/test-0-0.png",
+  "pages": [
+    {
+      "page": 1,
+      "width": 900,
+      "height": 320,
+      "quality": {
+        "contrast": 39.16477584838867,
+        "blur_score": 2039.7977294921875,
+        "noise_score": 0.0
+      },
+      "method": "windows_ocr",
+      "lines": [
+        {
+          "text": "Order: 83",
+          "bbox": [
+            31,
+            31,
+            166,
+            54
+          ]
+        },
+        {
+          "text": "Invoice Issued Date: 2026-03-12",
+          "bbox": [
+            33,
+            98,
+            495,
+            121
+          ]
+        },
+        {
+          "text": "Final Total: 1984.44",
+          "bbox": [
+            32,
+            165,
+            315,
+            188
+          ]
+        },
+        {
+          "text": "Invoice Code: VD-38043",
+          "bbox": [
+            33,
+            232,
+            380,
+            255
+          ]
+        }
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "key": "date",
+      "value": "2026-03-12",
+      "page": 1,
+      "bbox": [
+        33,
+        98,
+        495,
+        121
+      ],
+      "evidence": "Invoice Issued Date: 2026-03-12",
+      "confidence": 0.9999946051727562
+    },
+    {
+      "key": "total",
+      "value": "1984.44",
+      "page": 1,
+      "bbox": [
+        32,
+        165,
+        315,
+        188
+      ],
+      "evidence": "Final Total: 1984.44",
+      "confidence": 0.9999849378444535
+    },
+    {
+      "key": "invoice id",
+      "value": "VD-38043",
+      "page": 1,
+      "bbox": [
+        33,
+        232,
+        380,
+        255
+      ],
+      "evidence": "Invoice Code: VD-38043",
+      "confidence": 0.9995874764763674
+    }
+  ],
+  "review": [],
+  "classification": "invoice"
+}

@@ -1,0 +1,117 @@
+{
+  "source": "datasets/multidomain-v1/form-4-0.png",
+  "pages": [
+    {
+      "page": 1,
+      "width": 1000,
+      "height": 420,
+      "quality": {
+        "contrast": 43.52900695800781,
+        "blur_score": 2266.557373046875,
+        "noise_score": 0.0,
+        "skew_correction_degrees": 0.0,
+        "foreground_fraction": 0.03825
+      },
+      "method": "windows_ocr",
+      "deskew_degrees": 0.0,
+      "columns": 1,
+      "complexity": "simple",
+      "lines": [
+        {
+          "text": "Personal registration form",
+          "bbox": [
+            65,
+            31,
+            484,
+            63
+          ]
+        },
+        {
+          "text": "Registrant Name: Morgan Patel",
+          "bbox": [
+            65,
+            101,
+            484,
+            129
+          ]
+        },
+        {
+          "text": "Email ID: user99034@example.test",
+          "bbox": [
+            65,
+            166,
+            538,
+            194
+          ]
+        },
+        {
+          "text": "Phone Contact: 555-533-4223",
+          "bbox": [
+            65,
+            231,
+            468,
+            253
+          ]
+        },
+        {
+          "text": "Page Number: 3",
+          "bbox": [
+            65,
+            296,
+            282,
+            324
+          ]
+        }
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "key": "name",
+      "value": "Morgan Patel",
+      "page": 1,
+      "bbox": [
+        65,
+        101,
+        484,
+        129
+      ],
+      "evidence": "Registrant Name: Morgan Patel",
+      "confidence": 0.8616697653533589
+    },
+    {
+      "key": "email",
+      "value": "user99034@example.test",
+      "page": 1,
+      "bbox": [
+        65,
+        166,
+        538,
+        194
+      ],
+      "evidence": "Email ID: user99034@example.test",
+      "confidence": 0.9303558567848282
+    },
+    {
+      "key": "phone",
+      "value": "555-533-4223",
+      "page": 1,
+      "bbox": [
+        65,
+        231,
+        468,
+        253
+      ],
+      "evidence": "Phone Contact: 555-533-4223",
+      "confidence": 0.6840535027790183
+    }
+  ],
+  "review": [],
+  "classification": "form",
+  "classification_prediction": {
+    "label": "form",
+    "candidate": "form",
+    "confidence": 0.9999997521052586,
+    "abstained": false
+  }
+}

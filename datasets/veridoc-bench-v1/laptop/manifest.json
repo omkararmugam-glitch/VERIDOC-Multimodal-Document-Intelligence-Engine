@@ -1,0 +1,104 @@
+{
+  "version": "1",
+  "provenance": "VERIDOC synthetic generated images",
+  "license": "original synthetic benchmark; no external document data",
+  "seed": 2026,
+  "records": [
+    {
+      "path": "000.png",
+      "sha256": "a563edf898cd30f1a7a79fc5021ceca0bf9a47281a1cbe25445641b52a1e3680",
+      "truth": "Invoice ID: VD0000\nTotal: 100.50",
+      "condition": "clean",
+      "split": "test",
+      "template": "invoice-v1"
+    },
+    {
+      "path": "001.png",
+      "sha256": "83198cfb0db7559f4c4e6a65e02cdeffa81392c2a2d98c380a5d691b052468ab",
+      "truth": "Invoice ID: VD0001\nTotal: 107.50",
+      "condition": "blur",
+      "split": "test",
+      "template": "invoice-v1"
+    },
+    {
+      "path": "002.png",
+      "sha256": "de2d5c020440efb730448cf2b9e9b4f134bb602582d853dfa96c31b97e92c125",
+      "truth": "Invoice ID: VD0002\nTotal: 114.50",
+      "condition": "noise",
+      "split": "test",
+      "template": "invoice-v1"
+    },
+    {
+      "path": "003.png",
+      "sha256": "cbf10860ba7162e5dbbb7507405175438a18c243d9b6a272ca775190bc11994f",
+      "truth": "Invoice ID: VD0003\nTotal: 121.50",
+      "condition": "low_contrast",
+      "split": "test",
+      "template": "invoice-v1"
+    },
+    {
+      "path": "004.png",
+      "sha256": "6ede60877456ae54b8e539792ca7cad9cf33ee138f362cd17ae7c023b0c4b264",
+      "truth": "Invoice ID: VD0004\nTotal: 128.50",
+      "condition": "clean",
+      "split": "test",
+      "template": "invoice-v1"
+    },
+    {
+      "path": "005.png",
+      "sha256": "ad0c6b88cddab6de648fecd12ca72589d6e3599bee61e0fed960ed772a94c83b",
+      "truth": "Invoice ID: VD0005\nTotal: 135.50",
+      "condition": "blur",
+      "split": "test",
+      "template": "invoice-v1"
+    },
+    {
+      "path": "006.png",
+      "sha256": "88267adf15be1c8b857b9b81c2abebf1d5b7d162c447858a83c8ecded5cf2e3f",
+      "truth": "Invoice ID: VD0006\nTotal: 142.50",
+      "condition": "noise",
+      "split": "test",
+      "template": "invoice-v1"
+    },
+    {
+      "path": "007.png",
+      "sha256": "5907f44352e44b88d26c17bc47b680d16b284a989c04d0e1d8cf21ed29ad9582",
+      "truth": "Invoice ID: VD0007\nTotal: 149.50",
+      "condition": "low_contrast",
+      "split": "test",
+      "template": "invoice-v1"
+    },
+    {
+      "path": "008.png",
+      "sha256": "a39b295825af209c5db5dbffc40dae92f1d9e27f28cf7560da9fe3488bdeb442",
+      "truth": "Invoice ID: VD0008\nTotal: 156.50",
+      "condition": "clean",
+      "split": "test",
+      "template": "invoice-v1"
+    },
+    {
+      "path": "009.png",
+      "sha256": "8ed4e03b9ae78e421f32ce9179a4629163dd68796d970be2038143f28fd6a79e",
+      "truth": "Invoice ID: VD0009\nTotal: 163.50",
+      "condition": "blur",
+      "split": "test",
+      "template": "invoice-v1"
+    },
+    {
+      "path": "010.png",
+      "sha256": "bd01326a1bd5795b497e73bd0a49b2526faf0d263bc215a6f3aaf0eb7a08e207",
+      "truth": "Invoice ID: VD0010\nTotal: 170.50",
+      "condition": "noise",
+      "split": "test",
+      "template": "invoice-v1"
+    },
+    {
+      "path": "011.png",
+      "sha256": "b88f765addf9c9f81384a1ae69d4cbb3f370757cf8692fa0dbbfae3cdd49697a",
+      "truth": "Invoice ID: VD0011\nTotal: 177.50",
+      "condition": "low_contrast",
+      "split": "test",
+      "template": "invoice-v1"
+    }
+  ]
+}

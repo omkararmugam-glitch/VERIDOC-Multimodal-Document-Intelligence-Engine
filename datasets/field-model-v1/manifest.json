@@ -1,0 +1,1462 @@
+{
+  "seed": 20261226,
+  "provenance": "Original synthetic invoice templates",
+  "records": [
+    {
+      "path": "train-0-0.png",
+      "split": "train",
+      "template": "train-0",
+      "sha256": "c0553b74a8cd04ba779ceb97665717cc79774bff6b3b642331e623fcbd6f0409",
+      "fields": [
+        {
+          "key": "invoice id",
+          "label": "Invoice ID",
+          "value": "VD-30981"
+        },
+        {
+          "key": "total",
+          "label": "Total",
+          "value": "1773.99"
+        },
+        {
+          "key": "date",
+          "label": "Invoice Date",
+          "value": "2026-11-23"
+        },
+        {
+          "key": "other",
+          "label": "Page",
+          "value": "15"
+        }
+      ]
+    },
+    {
+      "path": "train-0-1.png",
+      "split": "train",
+      "template": "train-0",
+      "sha256": "5b58a64a8780e6547f6991b507b9fb29d5dfb414ddc3d03e07e014f7c6120567",
+      "fields": [
+        {
+          "key": "invoice id",
+          "label": "Invoice ID",
+          "value": "VD-20178"
+        },
+        {
+          "key": "total",
+          "label": "Total",
+          "value": "804.77"
+        },
+        {
+          "key": "date",
+          "label": "Invoice Date",
+          "value": "2026-04-04"
+        },
+        {
+          "key": "other",
+          "label": "Page",
+          "value": "6"
+        }
+      ]
+    },
+    {
+      "path": "train-0-2.png",
+      "split": "train",
+      "template": "train-0",
+      "sha256": "9190f104199a1dc8fa98e26d9a177785e36e0dced3c2a85bd118f68fe9817665",
+      "fields": [
+        {
+          "key": "total",
+          "label": "Total",
+          "value": "1194.13"
+        },
+        {
+          "key": "other",
+          "label": "Page",
+          "value": "10"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice ID",
+          "value": "VD-11224"
+        },
+        {
+          "key": "date",
+          "label": "Invoice Date",
+          "value": "2026-07-21"
+        }
+      ]
+    },
+    {
+      "path": "train-0-3.png",
+      "split": "train",
+      "template": "train-0",
+      "sha256": "b3f1bfcf3fe533e1897088e6370fac8fb6ee45d45b0ea32d61e9bc9758d473e5",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Page",
+          "value": "68"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice ID",
+          "value": "VD-81815"
+        },
+        {
+          "key": "total",
+          "label": "Total",
+          "value": "1110.68"
+        },
+        {
+          "key": "date",
+          "label": "Invoice Date",
+          "value": "2026-03-18"
+        }
+      ]
+    },
+    {
+      "path": "train-0-4.png",
+      "split": "train",
+      "template": "train-0",
+      "sha256": "ddcb6afbd345a1603a07a678402a021d5180744a29243452df2119ff85a1d59c",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Page",
+          "value": "37"
+        },
+        {
+          "key": "total",
+          "label": "Total",
+          "value": "1666.86"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice ID",
+          "value": "VD-39110"
+        },
+        {
+          "key": "date",
+          "label": "Invoice Date",
+          "value": "2026-03-03"
+        }
+      ]
+    },
+    {
+      "path": "train-0-5.png",
+      "split": "train",
+      "template": "train-0",
+      "sha256": "1277d3b9c9eb8e632e65f2d2729112a5d5d6957d34982c685fd8eb1a23c8237f",
+      "fields": [
+        {
+          "key": "date",
+          "label": "Invoice Date",
+          "value": "2026-09-25"
+        },
+        {
+          "key": "other",
+          "label": "Page",
+          "value": "19"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice ID",
+          "value": "VD-10431"
+        },
+        {
+          "key": "total",
+          "label": "Total",
+          "value": "1507.28"
+        }
+      ]
+    },
+    {
+      "path": "train-0-6.png",
+      "split": "train",
+      "template": "train-0",
+      "sha256": "0c4cacc58d04192e568b6d543d8236c9e92358d05c561c729dc8e249b3170d2c",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Page",
+          "value": "95"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice ID",
+          "value": "VD-67320"
+        },
+        {
+          "key": "total",
+          "label": "Total",
+          "value": "1320.75"
+        },
+        {
+          "key": "date",
+          "label": "Invoice Date",
+          "value": "2026-11-09"
+        }
+      ]
+    },
+    {
+      "path": "train-0-7.png",
+      "split": "train",
+      "template": "train-0",
+      "sha256": "081d97aed8cb00fc2771ffb057040253d650e74adfdc7fc70475f1d6d9022f02",
+      "fields": [
+        {
+          "key": "invoice id",
+          "label": "Invoice ID",
+          "value": "VD-76076"
+        },
+        {
+          "key": "date",
+          "label": "Invoice Date",
+          "value": "2026-12-16"
+        },
+        {
+          "key": "total",
+          "label": "Total",
+          "value": "101.18"
+        },
+        {
+          "key": "other",
+          "label": "Page",
+          "value": "92"
+        }
+      ]
+    },
+    {
+      "path": "train-1-0.png",
+      "split": "train",
+      "template": "train-1",
+      "sha256": "8910d7889302c680f05d50f60f22002a6ccb78c0c6d287dff49e2fb168d4f4e3",
+      "fields": [
+        {
+          "key": "date",
+          "label": "Issue Date",
+          "value": "2026-08-10"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Number",
+          "value": "VD-43136"
+        },
+        {
+          "key": "other",
+          "label": "Reference",
+          "value": "30"
+        },
+        {
+          "key": "total",
+          "label": "Grand Total",
+          "value": "1172.16"
+        }
+      ]
+    },
+    {
+      "path": "train-1-1.png",
+      "split": "train",
+      "template": "train-1",
+      "sha256": "6d3ed4b156489d386290e3ea9b8b739635754393238306956c3da2d4e46b8eb5",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Reference",
+          "value": "96"
+        },
+        {
+          "key": "date",
+          "label": "Issue Date",
+          "value": "2026-02-25"
+        },
+        {
+          "key": "total",
+          "label": "Grand Total",
+          "value": "681.45"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Number",
+          "value": "VD-50658"
+        }
+      ]
+    },
+    {
+      "path": "train-1-2.png",
+      "split": "train",
+      "template": "train-1",
+      "sha256": "96409ddecd1c6f6b6117ea9788f8e6410fb2c6159f7b0ea02af39fd119b79a66",
+      "fields": [
+        {
+          "key": "date",
+          "label": "Issue Date",
+          "value": "2026-04-13"
+        },
+        {
+          "key": "total",
+          "label": "Grand Total",
+          "value": "1543.78"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Number",
+          "value": "VD-11445"
+        },
+        {
+          "key": "other",
+          "label": "Reference",
+          "value": "18"
+        }
+      ]
+    },
+    {
+      "path": "train-1-3.png",
+      "split": "train",
+      "template": "train-1",
+      "sha256": "819e4b5ea2ceca38301b4e14c46e04e49f3dc400c655af563281316f3e7de8a6",
+      "fields": [
+        {
+          "key": "total",
+          "label": "Grand Total",
+          "value": "894.77"
+        },
+        {
+          "key": "date",
+          "label": "Issue Date",
+          "value": "2026-03-15"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Number",
+          "value": "VD-49550"
+        },
+        {
+          "key": "other",
+          "label": "Reference",
+          "value": "70"
+        }
+      ]
+    },
+    {
+      "path": "train-1-4.png",
+      "split": "train",
+      "template": "train-1",
+      "sha256": "fdcb42c55a15a37b48765f250aaa0452df075ae62bf5be28ca4af70d97ec9b35",
+      "fields": [
+        {
+          "key": "total",
+          "label": "Grand Total",
+          "value": "73.30"
+        },
+        {
+          "key": "other",
+          "label": "Reference",
+          "value": "35"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Number",
+          "value": "VD-24937"
+        },
+        {
+          "key": "date",
+          "label": "Issue Date",
+          "value": "2026-02-24"
+        }
+      ]
+    },
+    {
+      "path": "train-1-5.png",
+      "split": "train",
+      "template": "train-1",
+      "sha256": "2b90e19218039fe3bf992fcd1c44eb56abd035ab9779d27bd4f8e3ed9e036e70",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Reference",
+          "value": "80"
+        },
+        {
+          "key": "total",
+          "label": "Grand Total",
+          "value": "883.23"
+        },
+        {
+          "key": "date",
+          "label": "Issue Date",
+          "value": "2026-03-14"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Number",
+          "value": "VD-77948"
+        }
+      ]
+    },
+    {
+      "path": "train-1-6.png",
+      "split": "train",
+      "template": "train-1",
+      "sha256": "c36cd733ffae215892fcbe7b23213f6aa2a2a5e6622c9a2b130854caeb5eb134",
+      "fields": [
+        {
+          "key": "invoice id",
+          "label": "Invoice Number",
+          "value": "VD-71008"
+        },
+        {
+          "key": "date",
+          "label": "Issue Date",
+          "value": "2026-11-17"
+        },
+        {
+          "key": "other",
+          "label": "Reference",
+          "value": "69"
+        },
+        {
+          "key": "total",
+          "label": "Grand Total",
+          "value": "1291.07"
+        }
+      ]
+    },
+    {
+      "path": "train-1-7.png",
+      "split": "train",
+      "template": "train-1",
+      "sha256": "15910d7e146affcd094f6d023c7c0b0438a4b741da2f931fb184505f8651e5ac",
+      "fields": [
+        {
+          "key": "total",
+          "label": "Grand Total",
+          "value": "742.49"
+        },
+        {
+          "key": "other",
+          "label": "Reference",
+          "value": "73"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Number",
+          "value": "VD-45483"
+        },
+        {
+          "key": "date",
+          "label": "Issue Date",
+          "value": "2026-02-11"
+        }
+      ]
+    },
+    {
+      "path": "train-2-0.png",
+      "split": "train",
+      "template": "train-2",
+      "sha256": "62613e6954dbd57fbe582092674daf7277463a7179649b45c0a8aad9c3fe4453",
+      "fields": [
+        {
+          "key": "invoice id",
+          "label": "Invoice No",
+          "value": "VD-98050"
+        },
+        {
+          "key": "date",
+          "label": "Billing Date",
+          "value": "2026-02-04"
+        },
+        {
+          "key": "total",
+          "label": "Amount Due",
+          "value": "1186.43"
+        },
+        {
+          "key": "other",
+          "label": "Batch",
+          "value": "94"
+        }
+      ]
+    },
+    {
+      "path": "train-2-1.png",
+      "split": "train",
+      "template": "train-2",
+      "sha256": "c26553b937b533ebc11b8fa70e402a2144a5beb33beccc6699840a0aab660161",
+      "fields": [
+        {
+          "key": "date",
+          "label": "Billing Date",
+          "value": "2026-12-09"
+        },
+        {
+          "key": "total",
+          "label": "Amount Due",
+          "value": "377.80"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice No",
+          "value": "VD-46843"
+        },
+        {
+          "key": "other",
+          "label": "Batch",
+          "value": "64"
+        }
+      ]
+    },
+    {
+      "path": "train-2-2.png",
+      "split": "train",
+      "template": "train-2",
+      "sha256": "b1d58d0c7d3b0545bdfeef802fd1d2873b867e2afab4d36e1619db6c061140a1",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Batch",
+          "value": "80"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice No",
+          "value": "VD-92229"
+        },
+        {
+          "key": "date",
+          "label": "Billing Date",
+          "value": "2026-12-12"
+        },
+        {
+          "key": "total",
+          "label": "Amount Due",
+          "value": "1409.32"
+        }
+      ]
+    },
+    {
+      "path": "train-2-3.png",
+      "split": "train",
+      "template": "train-2",
+      "sha256": "0d6329ad199555bdb7e2bcb9da8e05ab16538b5f3e2a0a60345408d9cb46bdaa",
+      "fields": [
+        {
+          "key": "total",
+          "label": "Amount Due",
+          "value": "30.35"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice No",
+          "value": "VD-34295"
+        },
+        {
+          "key": "other",
+          "label": "Batch",
+          "value": "5"
+        },
+        {
+          "key": "date",
+          "label": "Billing Date",
+          "value": "2026-02-04"
+        }
+      ]
+    },
+    {
+      "path": "train-2-4.png",
+      "split": "train",
+      "template": "train-2",
+      "sha256": "3923c4d82f5605520446b9e03005e1a5e840bf399dfa27488a614ccc96699499",
+      "fields": [
+        {
+          "key": "total",
+          "label": "Amount Due",
+          "value": "1330.13"
+        },
+        {
+          "key": "date",
+          "label": "Billing Date",
+          "value": "2026-06-04"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice No",
+          "value": "VD-53049"
+        },
+        {
+          "key": "other",
+          "label": "Batch",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "path": "train-2-5.png",
+      "split": "train",
+      "template": "train-2",
+      "sha256": "69e7fc190d8571e996ca14931aadf157fb9368aa84b76047b47e72b09686bd61",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Batch",
+          "value": "86"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice No",
+          "value": "VD-50092"
+        },
+        {
+          "key": "total",
+          "label": "Amount Due",
+          "value": "1091.39"
+        },
+        {
+          "key": "date",
+          "label": "Billing Date",
+          "value": "2026-03-24"
+        }
+      ]
+    },
+    {
+      "path": "train-2-6.png",
+      "split": "train",
+      "template": "train-2",
+      "sha256": "4ca237ba386a707497b38ade022cfff2c41fb238e8841db04ec6b1b2dc1c4bc2",
+      "fields": [
+        {
+          "key": "invoice id",
+          "label": "Invoice No",
+          "value": "VD-71351"
+        },
+        {
+          "key": "total",
+          "label": "Amount Due",
+          "value": "911.32"
+        },
+        {
+          "key": "other",
+          "label": "Batch",
+          "value": "26"
+        },
+        {
+          "key": "date",
+          "label": "Billing Date",
+          "value": "2026-01-14"
+        }
+      ]
+    },
+    {
+      "path": "train-2-7.png",
+      "split": "train",
+      "template": "train-2",
+      "sha256": "8bd7e0e96e28ff517a0e4e3e498343cf3320b1d7ea0193da741c59aafa4caebf",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Batch",
+          "value": "61"
+        },
+        {
+          "key": "total",
+          "label": "Amount Due",
+          "value": "104.75"
+        },
+        {
+          "key": "date",
+          "label": "Billing Date",
+          "value": "2026-04-15"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice No",
+          "value": "VD-65744"
+        }
+      ]
+    },
+    {
+      "path": "train-3-0.png",
+      "split": "train",
+      "template": "train-3",
+      "sha256": "6793ed506251ab8e8b004fbd1b581aa1526457a632e66c0aa2e4a7e98add8857",
+      "fields": [
+        {
+          "key": "date",
+          "label": "Date Issued",
+          "value": "2026-10-07"
+        },
+        {
+          "key": "total",
+          "label": "Total Amount",
+          "value": "264.07"
+        },
+        {
+          "key": "other",
+          "label": "Department",
+          "value": "72"
+        },
+        {
+          "key": "invoice id",
+          "label": "Bill ID",
+          "value": "VD-32599"
+        }
+      ]
+    },
+    {
+      "path": "train-3-1.png",
+      "split": "train",
+      "template": "train-3",
+      "sha256": "a9ccf8b11920073469dffd5e9ae7810a358b05d596273f274ea296abaf2a2388",
+      "fields": [
+        {
+          "key": "invoice id",
+          "label": "Bill ID",
+          "value": "VD-25826"
+        },
+        {
+          "key": "total",
+          "label": "Total Amount",
+          "value": "1802.04"
+        },
+        {
+          "key": "other",
+          "label": "Department",
+          "value": "6"
+        },
+        {
+          "key": "date",
+          "label": "Date Issued",
+          "value": "2026-05-25"
+        }
+      ]
+    },
+    {
+      "path": "train-3-2.png",
+      "split": "train",
+      "template": "train-3",
+      "sha256": "df4e9f3c9bec377c5662b122cf4b32b302e162e07a2bcaf6fe6debb3c12f0558",
+      "fields": [
+        {
+          "key": "total",
+          "label": "Total Amount",
+          "value": "1274.43"
+        },
+        {
+          "key": "invoice id",
+          "label": "Bill ID",
+          "value": "VD-47215"
+        },
+        {
+          "key": "other",
+          "label": "Department",
+          "value": "18"
+        },
+        {
+          "key": "date",
+          "label": "Date Issued",
+          "value": "2026-07-23"
+        }
+      ]
+    },
+    {
+      "path": "train-3-3.png",
+      "split": "train",
+      "template": "train-3",
+      "sha256": "0e5d1fd8738cde1d1f6e4b2b03676b7cf0933210a62f0b21405ca0aa57ed85d0",
+      "fields": [
+        {
+          "key": "date",
+          "label": "Date Issued",
+          "value": "2026-11-23"
+        },
+        {
+          "key": "total",
+          "label": "Total Amount",
+          "value": "767.43"
+        },
+        {
+          "key": "other",
+          "label": "Department",
+          "value": "46"
+        },
+        {
+          "key": "invoice id",
+          "label": "Bill ID",
+          "value": "VD-81292"
+        }
+      ]
+    },
+    {
+      "path": "train-3-4.png",
+      "split": "train",
+      "template": "train-3",
+      "sha256": "6e057d0513d3d7af89679e1e03eb33863fd4570ee5818e167290b7f651187f2b",
+      "fields": [
+        {
+          "key": "total",
+          "label": "Total Amount",
+          "value": "1742.55"
+        },
+        {
+          "key": "invoice id",
+          "label": "Bill ID",
+          "value": "VD-22893"
+        },
+        {
+          "key": "other",
+          "label": "Department",
+          "value": "10"
+        },
+        {
+          "key": "date",
+          "label": "Date Issued",
+          "value": "2026-02-19"
+        }
+      ]
+    },
+    {
+      "path": "train-3-5.png",
+      "split": "train",
+      "template": "train-3",
+      "sha256": "81011c1ae9d7aba6695c9f4861a02d8eb80d0cc023b172c0be2aa3b53e257f2f",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Department",
+          "value": "82"
+        },
+        {
+          "key": "invoice id",
+          "label": "Bill ID",
+          "value": "VD-67150"
+        },
+        {
+          "key": "date",
+          "label": "Date Issued",
+          "value": "2026-06-22"
+        },
+        {
+          "key": "total",
+          "label": "Total Amount",
+          "value": "1394.99"
+        }
+      ]
+    },
+    {
+      "path": "train-3-6.png",
+      "split": "train",
+      "template": "train-3",
+      "sha256": "bf0f6731e11df60bb6298f9ce0eb0024c4043cf12932ee1dbae019a0c1941c4a",
+      "fields": [
+        {
+          "key": "invoice id",
+          "label": "Bill ID",
+          "value": "VD-40902"
+        },
+        {
+          "key": "date",
+          "label": "Date Issued",
+          "value": "2026-10-09"
+        },
+        {
+          "key": "total",
+          "label": "Total Amount",
+          "value": "997.86"
+        },
+        {
+          "key": "other",
+          "label": "Department",
+          "value": "41"
+        }
+      ]
+    },
+    {
+      "path": "train-3-7.png",
+      "split": "train",
+      "template": "train-3",
+      "sha256": "3e480ddef5ed6192af999c7982811fa19cae26b4ba17a7bd8bd56f782ece2696",
+      "fields": [
+        {
+          "key": "total",
+          "label": "Total Amount",
+          "value": "1052.70"
+        },
+        {
+          "key": "invoice id",
+          "label": "Bill ID",
+          "value": "VD-17687"
+        },
+        {
+          "key": "other",
+          "label": "Department",
+          "value": "14"
+        },
+        {
+          "key": "date",
+          "label": "Date Issued",
+          "value": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "path": "calibration-0-0.png",
+      "split": "calibration",
+      "template": "calibration-0",
+      "sha256": "7fe8190a4419cee16a4ea500ecd96f8325fcc53a40603ef7e593f835bff205b9",
+      "fields": [
+        {
+          "key": "total",
+          "label": "Balance Due",
+          "value": "879.90"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Ref",
+          "value": "VD-89430"
+        },
+        {
+          "key": "other",
+          "label": "Copy",
+          "value": "43"
+        },
+        {
+          "key": "date",
+          "label": "Date of Issue",
+          "value": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "path": "calibration-0-1.png",
+      "split": "calibration",
+      "template": "calibration-0",
+      "sha256": "8babc7e75e5ed072d4a3f9cfd55bebc3a6ba1c7d5132b3c7763e74b1bdc45916",
+      "fields": [
+        {
+          "key": "date",
+          "label": "Date of Issue",
+          "value": "2026-03-06"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Ref",
+          "value": "VD-13482"
+        },
+        {
+          "key": "total",
+          "label": "Balance Due",
+          "value": "1235.52"
+        },
+        {
+          "key": "other",
+          "label": "Copy",
+          "value": "32"
+        }
+      ]
+    },
+    {
+      "path": "calibration-0-2.png",
+      "split": "calibration",
+      "template": "calibration-0",
+      "sha256": "b414d7d666502e24cb18bf733dba3a565a29d6b349d0e6fadb29c6edd486d80a",
+      "fields": [
+        {
+          "key": "total",
+          "label": "Balance Due",
+          "value": "598.75"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Ref",
+          "value": "VD-58391"
+        },
+        {
+          "key": "date",
+          "label": "Date of Issue",
+          "value": "2026-03-09"
+        },
+        {
+          "key": "other",
+          "label": "Copy",
+          "value": "42"
+        }
+      ]
+    },
+    {
+      "path": "calibration-0-3.png",
+      "split": "calibration",
+      "template": "calibration-0",
+      "sha256": "7c4f05c929a7daf98927501e73a490e439583c12ec6f46c08d604c33a07fac35",
+      "fields": [
+        {
+          "key": "total",
+          "label": "Balance Due",
+          "value": "1696.80"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Ref",
+          "value": "VD-60060"
+        },
+        {
+          "key": "other",
+          "label": "Copy",
+          "value": "91"
+        },
+        {
+          "key": "date",
+          "label": "Date of Issue",
+          "value": "2026-09-12"
+        }
+      ]
+    },
+    {
+      "path": "calibration-1-0.png",
+      "split": "calibration",
+      "template": "calibration-1",
+      "sha256": "696f8b4bb86dbb6028bc7be17ce569800168155a05e0720e3973daf0fc364b07",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Account",
+          "value": "43"
+        },
+        {
+          "key": "date",
+          "label": "Billing Day",
+          "value": "2026-01-25"
+        },
+        {
+          "key": "total",
+          "label": "Total Due",
+          "value": "164.84"
+        },
+        {
+          "key": "invoice id",
+          "label": "Bill Number",
+          "value": "VD-54202"
+        }
+      ]
+    },
+    {
+      "path": "calibration-1-1.png",
+      "split": "calibration",
+      "template": "calibration-1",
+      "sha256": "0d175df4041f0000af2df99aeff0f88cea92ae681364a2a66107c1cd484e337e",
+      "fields": [
+        {
+          "key": "date",
+          "label": "Billing Day",
+          "value": "2026-12-04"
+        },
+        {
+          "key": "other",
+          "label": "Account",
+          "value": "95"
+        },
+        {
+          "key": "total",
+          "label": "Total Due",
+          "value": "946.81"
+        },
+        {
+          "key": "invoice id",
+          "label": "Bill Number",
+          "value": "VD-68488"
+        }
+      ]
+    },
+    {
+      "path": "calibration-1-2.png",
+      "split": "calibration",
+      "template": "calibration-1",
+      "sha256": "51ff993761f71ad87efe318990328aa585df587eb420579963de1209aad6428a",
+      "fields": [
+        {
+          "key": "invoice id",
+          "label": "Bill Number",
+          "value": "VD-22293"
+        },
+        {
+          "key": "other",
+          "label": "Account",
+          "value": "13"
+        },
+        {
+          "key": "date",
+          "label": "Billing Day",
+          "value": "2026-05-26"
+        },
+        {
+          "key": "total",
+          "label": "Total Due",
+          "value": "1427.94"
+        }
+      ]
+    },
+    {
+      "path": "calibration-1-3.png",
+      "split": "calibration",
+      "template": "calibration-1",
+      "sha256": "439e140a91d99fcaede173d433c3a14c1e136ea1d4ffcf90042868450665a266",
+      "fields": [
+        {
+          "key": "date",
+          "label": "Billing Day",
+          "value": "2026-08-14"
+        },
+        {
+          "key": "other",
+          "label": "Account",
+          "value": "13"
+        },
+        {
+          "key": "total",
+          "label": "Total Due",
+          "value": "993.41"
+        },
+        {
+          "key": "invoice id",
+          "label": "Bill Number",
+          "value": "VD-37029"
+        }
+      ]
+    },
+    {
+      "path": "test-0-0.png",
+      "split": "test",
+      "template": "test-0",
+      "sha256": "9813faa8794f8042c58e5812e741c3361a3546c38c1895d336e0109267a6f109",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Order",
+          "value": "83"
+        },
+        {
+          "key": "date",
+          "label": "Invoice Issued Date",
+          "value": "2026-03-12"
+        },
+        {
+          "key": "total",
+          "label": "Final Total",
+          "value": "1984.44"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Code",
+          "value": "VD-38043"
+        }
+      ]
+    },
+    {
+      "path": "test-0-1.png",
+      "split": "test",
+      "template": "test-0",
+      "sha256": "96f05ad7216e3b0782adac57e616e012d73cc2e703ebba4d01cd0d4073008a2a",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Order",
+          "value": "42"
+        },
+        {
+          "key": "total",
+          "label": "Final Total",
+          "value": "337.41"
+        },
+        {
+          "key": "date",
+          "label": "Invoice Issued Date",
+          "value": "2026-06-06"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Code",
+          "value": "VD-91217"
+        }
+      ]
+    },
+    {
+      "path": "test-0-2.png",
+      "split": "test",
+      "template": "test-0",
+      "sha256": "5fedafbdf7bc8ac0194078bd6366042a48eb319722a0bcc2d9d35b2dadaedbb5",
+      "fields": [
+        {
+          "key": "date",
+          "label": "Invoice Issued Date",
+          "value": "2026-02-19"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Code",
+          "value": "VD-16827"
+        },
+        {
+          "key": "total",
+          "label": "Final Total",
+          "value": "444.90"
+        },
+        {
+          "key": "other",
+          "label": "Order",
+          "value": "49"
+        }
+      ]
+    },
+    {
+      "path": "test-0-3.png",
+      "split": "test",
+      "template": "test-0",
+      "sha256": "c835981ff05dbf8ce5bebf63e44d7117c146d87eaec4c5f344d8c2adbdce9fab",
+      "fields": [
+        {
+          "key": "date",
+          "label": "Invoice Issued Date",
+          "value": "2026-12-21"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Code",
+          "value": "VD-77614"
+        },
+        {
+          "key": "other",
+          "label": "Order",
+          "value": "31"
+        },
+        {
+          "key": "total",
+          "label": "Final Total",
+          "value": "101.14"
+        }
+      ]
+    },
+    {
+      "path": "test-1-0.png",
+      "split": "test",
+      "template": "test-1",
+      "sha256": "a6325ef2d59d232248bc0e1ce1171f34420acd8e0990d374815213285e684fac",
+      "fields": [
+        {
+          "key": "date",
+          "label": "Document Date",
+          "value": "2026-03-18"
+        },
+        {
+          "key": "invoice id",
+          "label": "Billing ID",
+          "value": "VD-43517"
+        },
+        {
+          "key": "total",
+          "label": "Amount Payable",
+          "value": "275.10"
+        },
+        {
+          "key": "other",
+          "label": "Sheet",
+          "value": "73"
+        }
+      ]
+    },
+    {
+      "path": "test-1-1.png",
+      "split": "test",
+      "template": "test-1",
+      "sha256": "ab18d4d77b4a693e199ba29c79024a90042e31971a917c33c26cea1fcead50a5",
+      "fields": [
+        {
+          "key": "invoice id",
+          "label": "Billing ID",
+          "value": "VD-45420"
+        },
+        {
+          "key": "total",
+          "label": "Amount Payable",
+          "value": "1112.28"
+        },
+        {
+          "key": "date",
+          "label": "Document Date",
+          "value": "2026-03-13"
+        },
+        {
+          "key": "other",
+          "label": "Sheet",
+          "value": "44"
+        }
+      ]
+    },
+    {
+      "path": "test-1-2.png",
+      "split": "test",
+      "template": "test-1",
+      "sha256": "fa23cb75ab6e589cba895d7b9f582821f343c9adbabc48f79b9f06578a97cc57",
+      "fields": [
+        {
+          "key": "invoice id",
+          "label": "Billing ID",
+          "value": "VD-61942"
+        },
+        {
+          "key": "total",
+          "label": "Amount Payable",
+          "value": "1779.64"
+        },
+        {
+          "key": "date",
+          "label": "Document Date",
+          "value": "2026-04-04"
+        },
+        {
+          "key": "other",
+          "label": "Sheet",
+          "value": "31"
+        }
+      ]
+    },
+    {
+      "path": "test-1-3.png",
+      "split": "test",
+      "template": "test-1",
+      "sha256": "3e2eb86b2fa52872b334376486829ae1e65b9266af84a33da11ef8ba47f5e939",
+      "fields": [
+        {
+          "key": "total",
+          "label": "Amount Payable",
+          "value": "1789.60"
+        },
+        {
+          "key": "other",
+          "label": "Sheet",
+          "value": "41"
+        },
+        {
+          "key": "date",
+          "label": "Document Date",
+          "value": "2026-11-04"
+        },
+        {
+          "key": "invoice id",
+          "label": "Billing ID",
+          "value": "VD-76649"
+        }
+      ]
+    },
+    {
+      "path": "test-2-0.png",
+      "split": "test",
+      "template": "test-2",
+      "sha256": "d9526f7130e67d4b88e0e031106f2769fcee14afd040cdac1e8be1ee49fb98ce",
+      "fields": [
+        {
+          "key": "total",
+          "label": "Total Payable",
+          "value": "1060.41"
+        },
+        {
+          "key": "other",
+          "label": "Customer",
+          "value": "51"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Reference",
+          "value": "VD-70515"
+        },
+        {
+          "key": "date",
+          "label": "Issue Day",
+          "value": "2026-04-15"
+        }
+      ]
+    },
+    {
+      "path": "test-2-1.png",
+      "split": "test",
+      "template": "test-2",
+      "sha256": "06fdd6430a64f0ab207c60063182b8d0a555fef8e5d55d5f238870d7f7171008",
+      "fields": [
+        {
+          "key": "total",
+          "label": "Total Payable",
+          "value": "396.61"
+        },
+        {
+          "key": "date",
+          "label": "Issue Day",
+          "value": "2026-05-09"
+        },
+        {
+          "key": "other",
+          "label": "Customer",
+          "value": "57"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Reference",
+          "value": "VD-17140"
+        }
+      ]
+    },
+    {
+      "path": "test-2-2.png",
+      "split": "test",
+      "template": "test-2",
+      "sha256": "a716c2fd6a1c89ebf739ffe1976fb99e48d2c606dc23dfdea2998ab623176e9c",
+      "fields": [
+        {
+          "key": "date",
+          "label": "Issue Day",
+          "value": "2026-05-01"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Reference",
+          "value": "VD-64503"
+        },
+        {
+          "key": "other",
+          "label": "Customer",
+          "value": "9"
+        },
+        {
+          "key": "total",
+          "label": "Total Payable",
+          "value": "1952.27"
+        }
+      ]
+    },
+    {
+      "path": "test-2-3.png",
+      "split": "test",
+      "template": "test-2",
+      "sha256": "60416c12bc716aebecfc487bb3359dddce7443520060a93ae20d131c663cf0ec",
+      "fields": [
+        {
+          "key": "other",
+          "label": "Customer",
+          "value": "43"
+        },
+        {
+          "key": "date",
+          "label": "Issue Day",
+          "value": "2026-05-20"
+        },
+        {
+          "key": "total",
+          "label": "Total Payable",
+          "value": "533.13"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Reference",
+          "value": "VD-67636"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+* text=auto
+*.py text eol=lf
+*.ps1 text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.toml text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+configs/** -text
+veridoc/profiles.json -text
+datasets/** -text
+models/** -text
+results/** -text
+*.pdf binary
+*.png binary

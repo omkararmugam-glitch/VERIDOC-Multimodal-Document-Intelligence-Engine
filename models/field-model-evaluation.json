@@ -1,0 +1,1309 @@
+{
+  "model": {
+    "precision": 1.0,
+    "recall": 0.8888888888888888,
+    "f1": 0.9411764705882353,
+    "tp": 32,
+    "fp": 0,
+    "fn": 4
+  },
+  "alias_baseline": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 36
+  },
+  "train_candidates": 128,
+  "calibration_candidates": 32,
+  "test_documents": 12,
+  "test_candidates": 48,
+  "test_ece": 0.05453588145006311,
+  "temperature": 0.3888775866643464,
+  "threshold": 0.66,
+  "training_seconds": 0.37836999999854015,
+  "evaluation_seconds": 7.9817099000028975,
+  "predictions": [
+    {
+      "path": "test-0-0.png",
+      "fields": [
+        {
+          "key": "date",
+          "value": "2026-03-12",
+          "page": 1,
+          "bbox": [
+            33,
+            98,
+            495,
+            121
+          ],
+          "evidence": "Invoice Issued Date: 2026-03-12",
+          "confidence": 0.9999946051727562
+        },
+        {
+          "key": "total",
+          "value": "1984.44",
+          "page": 1,
+          "bbox": [
+            32,
+            165,
+            315,
+            188
+          ],
+          "evidence": "Final Total: 1984.44",
+          "confidence": 0.9999849378444535
+        },
+        {
+          "key": "invoice id",
+          "value": "VD-38043",
+          "page": 1,
+          "bbox": [
+            33,
+            232,
+            380,
+            255
+          ],
+          "evidence": "Invoice Code: VD-38043",
+          "confidence": 0.9995874764763674
+        }
+      ],
+      "review": [],
+      "ocr": [
+        {
+          "text": "Order: 83",
+          "bbox": [
+            31,
+            31,
+            166,
+            54
+          ]
+        },
+        {
+          "text": "Invoice Issued Date: 2026-03-12",
+          "bbox": [
+            33,
+            98,
+            495,
+            121
+          ]
+        },
+        {
+          "text": "Final Total: 1984.44",
+          "bbox": [
+            32,
+            165,
+            315,
+            188
+          ]
+        },
+        {
+          "text": "Invoice Code: VD-38043",
+          "bbox": [
+            33,
+            232,
+            380,
+            255
+          ]
+        }
+      ],
+      "truth": [
+        {
+          "key": "other",
+          "label": "Order",
+          "value": "83"
+        },
+        {
+          "key": "date",
+          "label": "Invoice Issued Date",
+          "value": "2026-03-12"
+        },
+        {
+          "key": "total",
+          "label": "Final Total",
+          "value": "1984.44"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Code",
+          "value": "VD-38043"
+        }
+      ],
+      "baseline": []
+    },
+    {
+      "path": "test-0-1.png",
+      "fields": [
+        {
+          "key": "total",
+          "value": "337.41",
+          "page": 1,
+          "bbox": [
+            32,
+            98,
+            292,
+            121
+          ],
+          "evidence": "Final Total: 337.41",
+          "confidence": 0.9999849378444535
+        },
+        {
+          "key": "date",
+          "value": "2026-06-06",
+          "page": 1,
+          "bbox": [
+            33,
+            165,
+            496,
+            188
+          ],
+          "evidence": "Invoice Issued Date: 2026-06-06",
+          "confidence": 0.9999946051727562
+        },
+        {
+          "key": "invoice id",
+          "value": "VD-91217",
+          "page": 1,
+          "bbox": [
+            33,
+            232,
+            380,
+            255
+          ],
+          "evidence": "Invoice Code: VD-91217",
+          "confidence": 0.9995874764763674
+        }
+      ],
+      "review": [],
+      "ocr": [
+        {
+          "text": "Order: 42",
+          "bbox": [
+            31,
+            31,
+            165,
+            54
+          ]
+        },
+        {
+          "text": "Final Total: 337.41",
+          "bbox": [
+            32,
+            98,
+            292,
+            121
+          ]
+        },
+        {
+          "text": "Invoice Issued Date: 2026-06-06",
+          "bbox": [
+            33,
+            165,
+            496,
+            188
+          ]
+        },
+        {
+          "text": "Invoice Code: VD-91217",
+          "bbox": [
+            33,
+            232,
+            380,
+            255
+          ]
+        }
+      ],
+      "truth": [
+        {
+          "key": "other",
+          "label": "Order",
+          "value": "42"
+        },
+        {
+          "key": "total",
+          "label": "Final Total",
+          "value": "337.41"
+        },
+        {
+          "key": "date",
+          "label": "Invoice Issued Date",
+          "value": "2026-06-06"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Code",
+          "value": "VD-91217"
+        }
+      ],
+      "baseline": []
+    },
+    {
+      "path": "test-0-2.png",
+      "fields": [
+        {
+          "key": "date",
+          "value": "2026-02-19",
+          "page": 1,
+          "bbox": [
+            33,
+            31,
+            496,
+            54
+          ],
+          "evidence": "Invoice Issued Date: 2026-02-19",
+          "confidence": 0.9999946051727562
+        },
+        {
+          "key": "invoice id",
+          "value": "VD-16827",
+          "page": 1,
+          "bbox": [
+            33,
+            98,
+            380,
+            121
+          ],
+          "evidence": "Invoice Code: VD-16827",
+          "confidence": 0.9995874764763674
+        },
+        {
+          "key": "total",
+          "value": "444.90",
+          "page": 1,
+          "bbox": [
+            32,
+            165,
+            297,
+            188
+          ],
+          "evidence": "Final Total: 444.90",
+          "confidence": 0.9999849378444535
+        }
+      ],
+      "review": [],
+      "ocr": [
+        {
+          "text": "Invoice Issued Date: 2026-02-19",
+          "bbox": [
+            33,
+            31,
+            496,
+            54
+          ]
+        },
+        {
+          "text": "Invoice Code: VD-16827",
+          "bbox": [
+            33,
+            98,
+            380,
+            121
+          ]
+        },
+        {
+          "text": "Final Total: 444.90",
+          "bbox": [
+            32,
+            165,
+            297,
+            188
+          ]
+        },
+        {
+          "text": "Order: 49",
+          "bbox": [
+            31,
+            232,
+            166,
+            255
+          ]
+        }
+      ],
+      "truth": [
+        {
+          "key": "date",
+          "label": "Invoice Issued Date",
+          "value": "2026-02-19"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Code",
+          "value": "VD-16827"
+        },
+        {
+          "key": "total",
+          "label": "Final Total",
+          "value": "444.90"
+        },
+        {
+          "key": "other",
+          "label": "Order",
+          "value": "49"
+        }
+      ],
+      "baseline": []
+    },
+    {
+      "path": "test-0-3.png",
+      "fields": [
+        {
+          "key": "date",
+          "value": "2026-12-21",
+          "page": 1,
+          "bbox": [
+            33,
+            31,
+            491,
+            54
+          ],
+          "evidence": "Invoice Issued Date: 2026-12-21",
+          "confidence": 0.9999946051727562
+        },
+        {
+          "key": "invoice id",
+          "value": "VD-77614",
+          "page": 1,
+          "bbox": [
+            33,
+            98,
+            380,
+            121
+          ],
+          "evidence": "Invoice Code: VD-77614",
+          "confidence": 0.9995874764763674
+        },
+        {
+          "key": "total",
+          "value": "101.14",
+          "page": 1,
+          "bbox": [
+            32,
+            232,
+            297,
+            255
+          ],
+          "evidence": "Final Total: 101.14",
+          "confidence": 0.9999849378444535
+        }
+      ],
+      "review": [],
+      "ocr": [
+        {
+          "text": "Invoice Issued Date: 2026-12-21",
+          "bbox": [
+            33,
+            31,
+            491,
+            54
+          ]
+        },
+        {
+          "text": "Invoice Code: VD-77614",
+          "bbox": [
+            33,
+            98,
+            380,
+            121
+          ]
+        },
+        {
+          "text": "Order: 31",
+          "bbox": [
+            31,
+            165,
+            161,
+            188
+          ]
+        },
+        {
+          "text": "Final Total: 101.14",
+          "bbox": [
+            32,
+            232,
+            297,
+            255
+          ]
+        }
+      ],
+      "truth": [
+        {
+          "key": "date",
+          "label": "Invoice Issued Date",
+          "value": "2026-12-21"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Code",
+          "value": "VD-77614"
+        },
+        {
+          "key": "other",
+          "label": "Order",
+          "value": "31"
+        },
+        {
+          "key": "total",
+          "label": "Final Total",
+          "value": "101.14"
+        }
+      ],
+      "baseline": []
+    },
+    {
+      "path": "test-1-0.png",
+      "fields": [
+        {
+          "key": "date",
+          "value": "2026-03-18",
+          "page": 1,
+          "bbox": [
+            44,
+            31,
+            449,
+            54
+          ],
+          "evidence": "Document Date: 2026-03-18",
+          "confidence": 0.9854528258236404
+        },
+        {
+          "key": "invoice id",
+          "value": "VD-43517",
+          "page": 1,
+          "bbox": [
+            44,
+            98,
+            330,
+            127
+          ],
+          "evidence": "Billing D: VD-43517",
+          "confidence": 0.8027596721636969
+        },
+        {
+          "key": "total",
+          "value": "275.10",
+          "page": 1,
+          "bbox": [
+            42,
+            165,
+            394,
+            194
+          ],
+          "evidence": "Amount Payable: 275.10",
+          "confidence": 0.9761195242715324
+        }
+      ],
+      "review": [],
+      "ocr": [
+        {
+          "text": "Document Date: 2026-03-18",
+          "bbox": [
+            44,
+            31,
+            449,
+            54
+          ]
+        },
+        {
+          "text": "Billing D: VD-43517",
+          "bbox": [
+            44,
+            98,
+            330,
+            127
+          ]
+        },
+        {
+          "text": "Amount Payable: 275.10",
+          "bbox": [
+            42,
+            165,
+            394,
+            194
+          ]
+        },
+        {
+          "text": "Sheet: 73",
+          "bbox": [
+            43,
+            232,
+            179,
+            255
+          ]
+        }
+      ],
+      "truth": [
+        {
+          "key": "date",
+          "label": "Document Date",
+          "value": "2026-03-18"
+        },
+        {
+          "key": "invoice id",
+          "label": "Billing ID",
+          "value": "VD-43517"
+        },
+        {
+          "key": "total",
+          "label": "Amount Payable",
+          "value": "275.10"
+        },
+        {
+          "key": "other",
+          "label": "Sheet",
+          "value": "73"
+        }
+      ],
+      "baseline": []
+    },
+    {
+      "path": "test-1-1.png",
+      "fields": [
+        {
+          "key": "invoice id",
+          "value": "VD-45420",
+          "page": 1,
+          "bbox": [
+            44,
+            31,
+            330,
+            60
+          ],
+          "evidence": "Billing D: VD-45420",
+          "confidence": 0.8027596721636969
+        },
+        {
+          "key": "total",
+          "value": "1112.28",
+          "page": 1,
+          "bbox": [
+            42,
+            98,
+            412,
+            127
+          ],
+          "evidence": "Amount Payable: 1112.28",
+          "confidence": 0.9761195242715324
+        },
+        {
+          "key": "date",
+          "value": "2026-03-13",
+          "page": 1,
+          "bbox": [
+            44,
+            165,
+            449,
+            188
+          ],
+          "evidence": "Document Date: 2026-03-13",
+          "confidence": 0.9854528258236404
+        }
+      ],
+      "review": [],
+      "ocr": [
+        {
+          "text": "Billing D: VD-45420",
+          "bbox": [
+            44,
+            31,
+            330,
+            60
+          ]
+        },
+        {
+          "text": "Amount Payable: 1112.28",
+          "bbox": [
+            42,
+            98,
+            412,
+            127
+          ]
+        },
+        {
+          "text": "Document Date: 2026-03-13",
+          "bbox": [
+            44,
+            165,
+            449,
+            188
+          ]
+        },
+        {
+          "text": "Sheet: 44",
+          "bbox": [
+            43,
+            232,
+            179,
+            255
+          ]
+        }
+      ],
+      "truth": [
+        {
+          "key": "invoice id",
+          "label": "Billing ID",
+          "value": "VD-45420"
+        },
+        {
+          "key": "total",
+          "label": "Amount Payable",
+          "value": "1112.28"
+        },
+        {
+          "key": "date",
+          "label": "Document Date",
+          "value": "2026-03-13"
+        },
+        {
+          "key": "other",
+          "label": "Sheet",
+          "value": "44"
+        }
+      ],
+      "baseline": []
+    },
+    {
+      "path": "test-1-2.png",
+      "fields": [
+        {
+          "key": "invoice id",
+          "value": "VD-61942",
+          "page": 1,
+          "bbox": [
+            44,
+            31,
+            329,
+            60
+          ],
+          "evidence": "Billing D: VD-61942",
+          "confidence": 0.8027596721636969
+        },
+        {
+          "key": "total",
+          "value": "1779.64",
+          "page": 1,
+          "bbox": [
+            42,
+            98,
+            412,
+            127
+          ],
+          "evidence": "Amount Payable: 1779.64",
+          "confidence": 0.9761195242715324
+        },
+        {
+          "key": "date",
+          "value": "2026-04-04",
+          "page": 1,
+          "bbox": [
+            44,
+            165,
+            449,
+            188
+          ],
+          "evidence": "Document Date: 2026-04-04",
+          "confidence": 0.9854528258236404
+        }
+      ],
+      "review": [],
+      "ocr": [
+        {
+          "text": "Billing D: VD-61942",
+          "bbox": [
+            44,
+            31,
+            329,
+            60
+          ]
+        },
+        {
+          "text": "Amount Payable: 1779.64",
+          "bbox": [
+            42,
+            98,
+            412,
+            127
+          ]
+        },
+        {
+          "text": "Document Date: 2026-04-04",
+          "bbox": [
+            44,
+            165,
+            449,
+            188
+          ]
+        },
+        {
+          "text": "Sheet: 31",
+          "bbox": [
+            43,
+            232,
+            174,
+            255
+          ]
+        }
+      ],
+      "truth": [
+        {
+          "key": "invoice id",
+          "label": "Billing ID",
+          "value": "VD-61942"
+        },
+        {
+          "key": "total",
+          "label": "Amount Payable",
+          "value": "1779.64"
+        },
+        {
+          "key": "date",
+          "label": "Document Date",
+          "value": "2026-04-04"
+        },
+        {
+          "key": "other",
+          "label": "Sheet",
+          "value": "31"
+        }
+      ],
+      "baseline": []
+    },
+    {
+      "path": "test-1-3.png",
+      "fields": [
+        {
+          "key": "total",
+          "value": "1789.60",
+          "page": 1,
+          "bbox": [
+            42,
+            31,
+            412,
+            60
+          ],
+          "evidence": "Amount Payable: 1789.60",
+          "confidence": 0.9761195242715324
+        },
+        {
+          "key": "date",
+          "value": "2026-11-04",
+          "page": 1,
+          "bbox": [
+            44,
+            165,
+            449,
+            188
+          ],
+          "evidence": "Document Date: 2026-11-04",
+          "confidence": 0.9854528258236404
+        },
+        {
+          "key": "invoice id",
+          "value": "VD-76649",
+          "page": 1,
+          "bbox": [
+            44,
+            232,
+            330,
+            261
+          ],
+          "evidence": "Billing D: VD-76649",
+          "confidence": 0.8027596721636969
+        }
+      ],
+      "review": [],
+      "ocr": [
+        {
+          "text": "Amount Payable: 1789.60",
+          "bbox": [
+            42,
+            31,
+            412,
+            60
+          ]
+        },
+        {
+          "text": "Sheet: 41",
+          "bbox": [
+            43,
+            98,
+            174,
+            121
+          ]
+        },
+        {
+          "text": "Document Date: 2026-11-04",
+          "bbox": [
+            44,
+            165,
+            449,
+            188
+          ]
+        },
+        {
+          "text": "Billing D: VD-76649",
+          "bbox": [
+            44,
+            232,
+            330,
+            261
+          ]
+        }
+      ],
+      "truth": [
+        {
+          "key": "total",
+          "label": "Amount Payable",
+          "value": "1789.60"
+        },
+        {
+          "key": "other",
+          "label": "Sheet",
+          "value": "41"
+        },
+        {
+          "key": "date",
+          "label": "Document Date",
+          "value": "2026-11-04"
+        },
+        {
+          "key": "invoice id",
+          "label": "Billing ID",
+          "value": "VD-76649"
+        }
+      ],
+      "baseline": []
+    },
+    {
+      "path": "test-2-0.png",
+      "fields": [
+        {
+          "key": "total",
+          "value": "1060.41",
+          "page": 1,
+          "bbox": [
+            54,
+            31,
+            380,
+            60
+          ],
+          "evidence": "Total Payable: 1060.41",
+          "confidence": 0.9998730811603955
+        },
+        {
+          "key": "date",
+          "value": "2026-04-15",
+          "page": 1,
+          "bbox": [
+            57,
+            232,
+            380,
+            261
+          ],
+          "evidence": "Issue Day: 2026-04-15",
+          "confidence": 0.990722832363465
+        }
+      ],
+      "review": [
+        {
+          "key": "invoice id",
+          "value": "VD-70515",
+          "page": 1,
+          "bbox": [
+            57,
+            165,
+            476,
+            188
+          ],
+          "evidence": "Invoice Reference: VD-70515",
+          "confidence": 0.6219216275372587,
+          "reason": "uncertain_model_prediction"
+        }
+      ],
+      "ocr": [
+        {
+          "text": "Total Payable: 1060.41",
+          "bbox": [
+            54,
+            31,
+            380,
+            60
+          ]
+        },
+        {
+          "text": "Customer: 51",
+          "bbox": [
+            55,
+            98,
+            242,
+            121
+          ]
+        },
+        {
+          "text": "Invoice Reference: VD-70515",
+          "bbox": [
+            57,
+            165,
+            476,
+            188
+          ]
+        },
+        {
+          "text": "Issue Day: 2026-04-15",
+          "bbox": [
+            57,
+            232,
+            380,
+            261
+          ]
+        }
+      ],
+      "truth": [
+        {
+          "key": "total",
+          "label": "Total Payable",
+          "value": "1060.41"
+        },
+        {
+          "key": "other",
+          "label": "Customer",
+          "value": "51"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Reference",
+          "value": "VD-70515"
+        },
+        {
+          "key": "date",
+          "label": "Issue Day",
+          "value": "2026-04-15"
+        }
+      ],
+      "baseline": []
+    },
+    {
+      "path": "test-2-1.png",
+      "fields": [
+        {
+          "key": "total",
+          "value": "396.61",
+          "page": 1,
+          "bbox": [
+            54,
+            31,
+            362,
+            60
+          ],
+          "evidence": "Total Payable: 396.61",
+          "confidence": 0.9998730811603955
+        },
+        {
+          "key": "date",
+          "value": "2026-05-09",
+          "page": 1,
+          "bbox": [
+            57,
+            98,
+            380,
+            127
+          ],
+          "evidence": "Issue Day: 2026-05-09",
+          "confidence": 0.990722832363465
+        }
+      ],
+      "review": [
+        {
+          "key": "invoice id",
+          "value": "VD-17140",
+          "page": 1,
+          "bbox": [
+            57,
+            232,
+            476,
+            255
+          ],
+          "evidence": "Invoice Reference: VD-17140",
+          "confidence": 0.6219216275372587,
+          "reason": "uncertain_model_prediction"
+        }
+      ],
+      "ocr": [
+        {
+          "text": "Total Payable: 396.61",
+          "bbox": [
+            54,
+            31,
+            362,
+            60
+          ]
+        },
+        {
+          "text": "Issue Day: 2026-05-09",
+          "bbox": [
+            57,
+            98,
+            380,
+            127
+          ]
+        },
+        {
+          "text": "Customer: 57",
+          "bbox": [
+            55,
+            165,
+            247,
+            188
+          ]
+        },
+        {
+          "text": "Invoice Reference: VD-17140",
+          "bbox": [
+            57,
+            232,
+            476,
+            255
+          ]
+        }
+      ],
+      "truth": [
+        {
+          "key": "total",
+          "label": "Total Payable",
+          "value": "396.61"
+        },
+        {
+          "key": "date",
+          "label": "Issue Day",
+          "value": "2026-05-09"
+        },
+        {
+          "key": "other",
+          "label": "Customer",
+          "value": "57"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Reference",
+          "value": "VD-17140"
+        }
+      ],
+      "baseline": []
+    },
+    {
+      "path": "test-2-2.png",
+      "fields": [
+        {
+          "key": "date",
+          "value": "2026-05-01",
+          "page": 1,
+          "bbox": [
+            57,
+            31,
+            375,
+            60
+          ],
+          "evidence": "Issue Day: 2026-05-01",
+          "confidence": 0.990722832363465
+        },
+        {
+          "key": "total",
+          "value": "1952.27",
+          "page": 1,
+          "bbox": [
+            54,
+            232,
+            385,
+            261
+          ],
+          "evidence": "Total Payable: 1952.27",
+          "confidence": 0.9998730811603955
+        }
+      ],
+      "review": [
+        {
+          "key": "invoice id",
+          "value": "VD-64503",
+          "page": 1,
+          "bbox": [
+            57,
+            98,
+            476,
+            121
+          ],
+          "evidence": "Invoice Reference: VD-64503",
+          "confidence": 0.6219216275372587,
+          "reason": "uncertain_model_prediction"
+        }
+      ],
+      "ocr": [
+        {
+          "text": "Issue Day: 2026-05-01",
+          "bbox": [
+            57,
+            31,
+            375,
+            60
+          ]
+        },
+        {
+          "text": "Invoice Reference: VD-64503",
+          "bbox": [
+            57,
+            98,
+            476,
+            121
+          ]
+        },
+        {
+          "text": "Customer: 9",
+          "bbox": [
+            55,
+            165,
+            229,
+            188
+          ]
+        },
+        {
+          "text": "Total Payable: 1952.27",
+          "bbox": [
+            54,
+            232,
+            385,
+            261
+          ]
+        }
+      ],
+      "truth": [
+        {
+          "key": "date",
+          "label": "Issue Day",
+          "value": "2026-05-01"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Reference",
+          "value": "VD-64503"
+        },
+        {
+          "key": "other",
+          "label": "Customer",
+          "value": "9"
+        },
+        {
+          "key": "total",
+          "label": "Total Payable",
+          "value": "1952.27"
+        }
+      ],
+      "baseline": []
+    },
+    {
+      "path": "test-2-3.png",
+      "fields": [
+        {
+          "key": "date",
+          "value": "2026-05-20",
+          "page": 1,
+          "bbox": [
+            57,
+            98,
+            380,
+            127
+          ],
+          "evidence": "Issue Day: 2026-05-20",
+          "confidence": 0.990722832363465
+        },
+        {
+          "key": "total",
+          "value": "533.13",
+          "page": 1,
+          "bbox": [
+            54,
+            165,
+            367,
+            194
+          ],
+          "evidence": "Total Payable: 533.13",
+          "confidence": 0.9998730811603955
+        }
+      ],
+      "review": [
+        {
+          "key": "invoice id",
+          "value": "VD-67636",
+          "page": 1,
+          "bbox": [
+            57,
+            232,
+            476,
+            255
+          ],
+          "evidence": "Invoice Reference: VD-67636",
+          "confidence": 0.6219216275372587,
+          "reason": "uncertain_model_prediction"
+        }
+      ],
+      "ocr": [
+        {
+          "text": "Customer: 43",
+          "bbox": [
+            55,
+            31,
+            247,
+            54
+          ]
+        },
+        {
+          "text": "Issue Day: 2026-05-20",
+          "bbox": [
+            57,
+            98,
+            380,
+            127
+          ]
+        },
+        {
+          "text": "Total Payable: 533.13",
+          "bbox": [
+            54,
+            165,
+            367,
+            194
+          ]
+        },
+        {
+          "text": "Invoice Reference: VD-67636",
+          "bbox": [
+            57,
+            232,
+            476,
+            255
+          ]
+        }
+      ],
+      "truth": [
+        {
+          "key": "other",
+          "label": "Customer",
+          "value": "43"
+        },
+        {
+          "key": "date",
+          "label": "Issue Day",
+          "value": "2026-05-20"
+        },
+        {
+          "key": "total",
+          "label": "Total Payable",
+          "value": "533.13"
+        },
+        {
+          "key": "invoice id",
+          "label": "Invoice Reference",
+          "value": "VD-67636"
+        }
+      ],
+      "baseline": []
+    }
+  ]
+}

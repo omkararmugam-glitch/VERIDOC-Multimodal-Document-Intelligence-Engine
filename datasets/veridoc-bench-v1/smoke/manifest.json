@@ -1,0 +1,40 @@
+{
+  "version": "1",
+  "provenance": "VERIDOC synthetic generated images",
+  "license": "original synthetic benchmark; no external document data",
+  "seed": 2026,
+  "records": [
+    {
+      "path": "000.png",
+      "sha256": "a563edf898cd30f1a7a79fc5021ceca0bf9a47281a1cbe25445641b52a1e3680",
+      "truth": "Invoice ID: VD0000\nTotal: 100.50",
+      "condition": "clean",
+      "split": "test",
+      "template": "invoice-v1"
+    },
+    {
+      "path": "001.png",
+      "sha256": "83198cfb0db7559f4c4e6a65e02cdeffa81392c2a2d98c380a5d691b052468ab",
+      "truth": "Invoice ID: VD0001\nTotal: 107.50",
+      "condition": "blur",
+      "split": "test",
+      "template": "invoice-v1"
+    },
+    {
+      "path": "002.png",
+      "sha256": "de2d5c020440efb730448cf2b9e9b4f134bb602582d853dfa96c31b97e92c125",
+      "truth": "Invoice ID: VD0002\nTotal: 114.50",
+      "condition": "noise",
+      "split": "test",
+      "template": "invoice-v1"
+    },
+    {
+      "path": "003.png",
+      "sha256": "cbf10860ba7162e5dbbb7507405175438a18c243d9b6a272ca775190bc11994f",
+      "truth": "Invoice ID: VD0003\nTotal: 121.50",
+      "condition": "low_contrast",
+      "split": "test",
+      "template": "invoice-v1"
+    }
+  ]
+}

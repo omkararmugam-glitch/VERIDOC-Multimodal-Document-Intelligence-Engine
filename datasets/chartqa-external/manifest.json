@@ -1,0 +1,22 @@
+{
+  "repository": "HuggingFaceM4/ChartQA",
+  "revision": "b605b6e08b57faf4359aeb2fe6a3ca595f99b6c5",
+  "license": "gpl-3.0",
+  "records": [
+    {
+      "path": "README.md",
+      "sha256": "b472dec95769eeda282ccb070b2820b80035f2be5181547d10ed300772adc666",
+      "bytes": 852
+    },
+    {
+      "path": "data/test-00000-of-00001-e2cd0b7a0f9eb20d.parquet",
+      "sha256": "efcf31333368c485eb569ec7bd4cc3694bd0e8e1a06c503124b51d27c924491d",
+      "bytes": 68898419
+    },
+    {
+      "path": "data/val-00000-of-00001-0f11003c77497969.parquet",
+      "sha256": "de58d649aaac8343e6a3fa5ab362a0458d5b5374f4112a95fea5d1d9253dd86e",
+      "bytes": 50225558
+    }
+  ]
+}

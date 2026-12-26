@@ -1,0 +1,27 @@
+{
+  "repository": "microsoft/table-transformer-structure-recognition-v1.1-all",
+  "revision": "7587a7ef111d9dcbf8ac695f1376ab7014340a0c",
+  "license": "mit",
+  "records": [
+    {
+      "path": "README.md",
+      "sha256": "01eed360e0f54ad297ab347cfef208d68d8ac2c108b808147bb7af9f8d9132c8",
+      "bytes": 1056
+    },
+    {
+      "path": "config.json",
+      "sha256": "17a8a6edfb9e394263fa6ba9b82176ebccdfcc5d6cd29121ec91572c7d6be22c",
+      "bytes": 76761
+    },
+    {
+      "path": "model.safetensors",
+      "sha256": "9df416575a3a36ebd0129342d4f597f14d6e5170268f3d52d28584ab4466a501",
+      "bytes": 115437156
+    },
+    {
+      "path": "preprocessor_config.json",
+      "sha256": "eead409bb80e36ae85b8377642c54550f0504f65688ba3a4967950cafe461df2",
+      "bytes": 374
+    }
+  ]
+}

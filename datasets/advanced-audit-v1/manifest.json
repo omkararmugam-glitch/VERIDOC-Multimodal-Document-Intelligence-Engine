@@ -1,0 +1,85 @@
+{
+  "provenance": "Original synthetic table and multilingual fixtures",
+  "records": [
+    {
+      "path": "grid-2.png",
+      "sha256": "b6d6ed88598d9e344ac94769ce2f884faf5659c6f3fe4aa1dd2bf568fc864091",
+      "truth": [
+        [
+          "11",
+          "12"
+        ],
+        [
+          "21",
+          "22"
+        ]
+      ]
+    },
+    {
+      "path": "grid-3.png",
+      "sha256": "d79786b81392ccbb9865b2ffa5006a8e02d6b33cff77eb0b71740faea42ece42",
+      "truth": [
+        [
+          "11",
+          "12",
+          "13"
+        ],
+        [
+          "21",
+          "22",
+          "23"
+        ],
+        [
+          "31",
+          "32",
+          "33"
+        ]
+      ]
+    },
+    {
+      "path": "grid-4.png",
+      "sha256": "fe810a4d573e9b1a795a918b9f1b9ae170e2ced0f9aaa3c6fa098acd12b22fce",
+      "truth": [
+        [
+          "11",
+          "12",
+          "13",
+          "14"
+        ],
+        [
+          "21",
+          "22",
+          "23",
+          "24"
+        ],
+        [
+          "31",
+          "32",
+          "33",
+          "34"
+        ],
+        [
+          "41",
+          "42",
+          "43",
+          "44"
+        ]
+      ]
+    },
+    {
+      "path": "indonesian.png",
+      "sha256": "5d75a8b676f68a8bc5c8ddf66ef9d8996a219d57068ed92ac3e4e1bb02825eaa",
+      "truth": "Jumlah pembayaran: 15000"
+    },
+    {
+      "path": "spanish.png",
+      "sha256": "f03ecc79a608297202b8bd3c6059004a779d659ae2f756906ccf731ea13aa572",
+      "truth": "TOTAL factura: 25,50"
+    },
+    {
+      "path": "french.png",
+      "sha256": "0d5bb5d8ad980d74789b344811f9c5dbfe4f074e61427e5728a4cc0ab66d0675",
+      "truth": "Montant total: 32,40"
+    }
+  ]
+}

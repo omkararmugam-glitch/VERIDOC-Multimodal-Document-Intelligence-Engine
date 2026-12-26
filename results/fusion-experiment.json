@@ -1,0 +1,1266 @@
+{
+  "summary": {
+    "single": {
+      "precision": 1.0,
+      "recall": 0.8888888888888888,
+      "f1": 0.9411764705882353,
+      "tp": 32,
+      "fp": 0,
+      "fn": 4,
+      "mean_seconds": 0.596864241667087,
+      "review": 4
+    },
+    "agreement": {
+      "precision": 1.0,
+      "recall": 0.8888888888888888,
+      "f1": 0.9411764705882353,
+      "tp": 32,
+      "fp": 0,
+      "fn": 4,
+      "mean_seconds": 1.192256374999488,
+      "review": 4
+    }
+  },
+  "rows": [
+    {
+      "sample": "test-0-0.png",
+      "fused": false,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "review": 0,
+      "seconds": 0.6402159999997821,
+      "predictions": [
+        {
+          "key": "date",
+          "value": "2026-03-12",
+          "page": 1,
+          "bbox": [
+            33,
+            98,
+            495,
+            121
+          ],
+          "evidence": "Invoice Issued Date: 2026-03-12",
+          "confidence": 0.9999946051727562
+        },
+        {
+          "key": "total",
+          "value": "1984.44",
+          "page": 1,
+          "bbox": [
+            32,
+            165,
+            315,
+            188
+          ],
+          "evidence": "Final Total: 1984.44",
+          "confidence": 0.9999849378444535
+        },
+        {
+          "key": "invoice id",
+          "value": "VD-38043",
+          "page": 1,
+          "bbox": [
+            33,
+            232,
+            380,
+            255
+          ],
+          "evidence": "Invoice Code: VD-38043",
+          "confidence": 0.9995874764763674
+        }
+      ],
+      "review_items": []
+    },
+    {
+      "sample": "test-0-0.png",
+      "fused": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "review": 0,
+      "seconds": 1.1409844999980123,
+      "predictions": [
+        {
+          "key": "date",
+          "value": "2026-03-12",
+          "page": 1,
+          "bbox": [
+            33,
+            98,
+            495,
+            121
+          ],
+          "evidence": "Invoice Issued Date: 2026-03-12",
+          "confidence": 0.9999946051727562
+        },
+        {
+          "key": "total",
+          "value": "1984.44",
+          "page": 1,
+          "bbox": [
+            32,
+            165,
+            315,
+            188
+          ],
+          "evidence": "Final Total: 1984.44",
+          "confidence": 0.9999849378444535
+        },
+        {
+          "key": "invoice id",
+          "value": "VD-38043",
+          "page": 1,
+          "bbox": [
+            33,
+            232,
+            380,
+            255
+          ],
+          "evidence": "Invoice Code: VD-38043",
+          "confidence": 0.9995874764763674
+        }
+      ],
+      "review_items": []
+    },
+    {
+      "sample": "test-0-1.png",
+      "fused": false,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "review": 0,
+      "seconds": 0.5449597000006179,
+      "predictions": [
+        {
+          "key": "total",
+          "value": "337.41",
+          "page": 1,
+          "bbox": [
+            32,
+            98,
+            292,
+            121
+          ],
+          "evidence": "Final Total: 337.41",
+          "confidence": 0.9999849378444535
+        },
+        {
+          "key": "date",
+          "value": "2026-06-06",
+          "page": 1,
+          "bbox": [
+            33,
+            165,
+            496,
+            188
+          ],
+          "evidence": "Invoice Issued Date: 2026-06-06",
+          "confidence": 0.9999946051727562
+        },
+        {
+          "key": "invoice id",
+          "value": "VD-91217",
+          "page": 1,
+          "bbox": [
+            33,
+            232,
+            380,
+            255
+          ],
+          "evidence": "Invoice Code: VD-91217",
+          "confidence": 0.9995874764763674
+        }
+      ],
+      "review_items": []
+    },
+    {
+      "sample": "test-0-1.png",
+      "fused": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "review": 0,
+      "seconds": 1.0185590000000957,
+      "predictions": [
+        {
+          "key": "total",
+          "value": "337.41",
+          "page": 1,
+          "bbox": [
+            32,
+            98,
+            292,
+            121
+          ],
+          "evidence": "Final Total: 337.41",
+          "confidence": 0.9999849378444535
+        },
+        {
+          "key": "date",
+          "value": "2026-06-06",
+          "page": 1,
+          "bbox": [
+            33,
+            165,
+            496,
+            188
+          ],
+          "evidence": "Invoice Issued Date: 2026-06-06",
+          "confidence": 0.9999946051727562
+        },
+        {
+          "key": "invoice id",
+          "value": "VD-91217",
+          "page": 1,
+          "bbox": [
+            33,
+            232,
+            380,
+            255
+          ],
+          "evidence": "Invoice Code: VD-91217",
+          "confidence": 0.9995874764763674
+        }
+      ],
+      "review_items": []
+    },
+    {
+      "sample": "test-0-2.png",
+      "fused": false,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "review": 0,
+      "seconds": 0.5051134999994247,
+      "predictions": [
+        {
+          "key": "date",
+          "value": "2026-02-19",
+          "page": 1,
+          "bbox": [
+            33,
+            31,
+            496,
+            54
+          ],
+          "evidence": "Invoice Issued Date: 2026-02-19",
+          "confidence": 0.9999946051727562
+        },
+        {
+          "key": "invoice id",
+          "value": "VD-16827",
+          "page": 1,
+          "bbox": [
+            33,
+            98,
+            380,
+            121
+          ],
+          "evidence": "Invoice Code: VD-16827",
+          "confidence": 0.9995874764763674
+        },
+        {
+          "key": "total",
+          "value": "444.90",
+          "page": 1,
+          "bbox": [
+            32,
+            165,
+            297,
+            188
+          ],
+          "evidence": "Final Total: 444.90",
+          "confidence": 0.9999849378444535
+        }
+      ],
+      "review_items": []
+    },
+    {
+      "sample": "test-0-2.png",
+      "fused": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "review": 0,
+      "seconds": 1.2609001999990141,
+      "predictions": [
+        {
+          "key": "date",
+          "value": "2026-02-19",
+          "page": 1,
+          "bbox": [
+            33,
+            31,
+            496,
+            54
+          ],
+          "evidence": "Invoice Issued Date: 2026-02-19",
+          "confidence": 0.9999946051727562
+        },
+        {
+          "key": "invoice id",
+          "value": "VD-16827",
+          "page": 1,
+          "bbox": [
+            33,
+            98,
+            380,
+            121
+          ],
+          "evidence": "Invoice Code: VD-16827",
+          "confidence": 0.9995874764763674
+        },
+        {
+          "key": "total",
+          "value": "444.90",
+          "page": 1,
+          "bbox": [
+            32,
+            165,
+            297,
+            188
+          ],
+          "evidence": "Final Total: 444.90",
+          "confidence": 0.9999849378444535
+        }
+      ],
+      "review_items": []
+    },
+    {
+      "sample": "test-0-3.png",
+      "fused": false,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "review": 0,
+      "seconds": 0.5759202999979607,
+      "predictions": [
+        {
+          "key": "date",
+          "value": "2026-12-21",
+          "page": 1,
+          "bbox": [
+            33,
+            31,
+            491,
+            54
+          ],
+          "evidence": "Invoice Issued Date: 2026-12-21",
+          "confidence": 0.9999946051727562
+        },
+        {
+          "key": "invoice id",
+          "value": "VD-77614",
+          "page": 1,
+          "bbox": [
+            33,
+            98,
+            380,
+            121
+          ],
+          "evidence": "Invoice Code: VD-77614",
+          "confidence": 0.9995874764763674
+        },
+        {
+          "key": "total",
+          "value": "101.14",
+          "page": 1,
+          "bbox": [
+            32,
+            232,
+            297,
+            255
+          ],
+          "evidence": "Final Total: 101.14",
+          "confidence": 0.9999849378444535
+        }
+      ],
+      "review_items": []
+    },
+    {
+      "sample": "test-0-3.png",
+      "fused": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "review": 0,
+      "seconds": 1.0189227999981085,
+      "predictions": [
+        {
+          "key": "date",
+          "value": "2026-12-21",
+          "page": 1,
+          "bbox": [
+            33,
+            31,
+            491,
+            54
+          ],
+          "evidence": "Invoice Issued Date: 2026-12-21",
+          "confidence": 0.9999946051727562
+        },
+        {
+          "key": "invoice id",
+          "value": "VD-77614",
+          "page": 1,
+          "bbox": [
+            33,
+            98,
+            380,
+            121
+          ],
+          "evidence": "Invoice Code: VD-77614",
+          "confidence": 0.9995874764763674
+        },
+        {
+          "key": "total",
+          "value": "101.14",
+          "page": 1,
+          "bbox": [
+            32,
+            232,
+            297,
+            255
+          ],
+          "evidence": "Final Total: 101.14",
+          "confidence": 0.9999849378444535
+        }
+      ],
+      "review_items": []
+    },
+    {
+      "sample": "test-1-0.png",
+      "fused": false,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "review": 0,
+      "seconds": 0.5175417000027664,
+      "predictions": [
+        {
+          "key": "date",
+          "value": "2026-03-18",
+          "page": 1,
+          "bbox": [
+            44,
+            31,
+            449,
+            54
+          ],
+          "evidence": "Document Date: 2026-03-18",
+          "confidence": 0.9854528258236404
+        },
+        {
+          "key": "invoice id",
+          "value": "VD-43517",
+          "page": 1,
+          "bbox": [
+            44,
+            98,
+            330,
+            127
+          ],
+          "evidence": "Billing D: VD-43517",
+          "confidence": 0.8027596721636969
+        },
+        {
+          "key": "total",
+          "value": "275.10",
+          "page": 1,
+          "bbox": [
+            42,
+            165,
+            394,
+            194
+          ],
+          "evidence": "Amount Payable: 275.10",
+          "confidence": 0.9761195242715324
+        }
+      ],
+      "review_items": []
+    },
+    {
+      "sample": "test-1-0.png",
+      "fused": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "review": 0,
+      "seconds": 1.1289582999997947,
+      "predictions": [
+        {
+          "key": "date",
+          "value": "2026-03-18",
+          "page": 1,
+          "bbox": [
+            44,
+            31,
+            449,
+            54
+          ],
+          "evidence": "Document Date: 2026-03-18",
+          "confidence": 0.9854528258236404
+        },
+        {
+          "key": "invoice id",
+          "value": "VD-43517",
+          "page": 1,
+          "bbox": [
+            44,
+            98,
+            330,
+            127
+          ],
+          "evidence": "Billing D: VD-43517",
+          "confidence": 0.8027596721636969
+        },
+        {
+          "key": "total",
+          "value": "275.10",
+          "page": 1,
+          "bbox": [
+            42,
+            165,
+            394,
+            194
+          ],
+          "evidence": "Amount Payable: 275.10",
+          "confidence": 0.9761195242715324
+        }
+      ],
+      "review_items": []
+    },
+    {
+      "sample": "test-1-1.png",
+      "fused": false,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "review": 0,
+      "seconds": 0.5769722999975784,
+      "predictions": [
+        {
+          "key": "invoice id",
+          "value": "VD-45420",
+          "page": 1,
+          "bbox": [
+            44,
+            31,
+            330,
+            60
+          ],
+          "evidence": "Billing D: VD-45420",
+          "confidence": 0.8027596721636969
+        },
+        {
+          "key": "total",
+          "value": "1112.28",
+          "page": 1,
+          "bbox": [
+            42,
+            98,
+            412,
+            127
+          ],
+          "evidence": "Amount Payable: 1112.28",
+          "confidence": 0.9761195242715324
+        },
+        {
+          "key": "date",
+          "value": "2026-03-13",
+          "page": 1,
+          "bbox": [
+            44,
+            165,
+            449,
+            188
+          ],
+          "evidence": "Document Date: 2026-03-13",
+          "confidence": 0.9854528258236404
+        }
+      ],
+      "review_items": []
+    },
+    {
+      "sample": "test-1-1.png",
+      "fused": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "review": 0,
+      "seconds": 1.1448073999999906,
+      "predictions": [
+        {
+          "key": "invoice id",
+          "value": "VD-45420",
+          "page": 1,
+          "bbox": [
+            44,
+            31,
+            330,
+            60
+          ],
+          "evidence": "Billing D: VD-45420",
+          "confidence": 0.8027596721636969
+        },
+        {
+          "key": "total",
+          "value": "1112.28",
+          "page": 1,
+          "bbox": [
+            42,
+            98,
+            412,
+            127
+          ],
+          "evidence": "Amount Payable: 1112.28",
+          "confidence": 0.9761195242715324
+        },
+        {
+          "key": "date",
+          "value": "2026-03-13",
+          "page": 1,
+          "bbox": [
+            44,
+            165,
+            449,
+            188
+          ],
+          "evidence": "Document Date: 2026-03-13",
+          "confidence": 0.9854528258236404
+        }
+      ],
+      "review_items": []
+    },
+    {
+      "sample": "test-1-2.png",
+      "fused": false,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "review": 0,
+      "seconds": 0.5755654000022332,
+      "predictions": [
+        {
+          "key": "invoice id",
+          "value": "VD-61942",
+          "page": 1,
+          "bbox": [
+            44,
+            31,
+            329,
+            60
+          ],
+          "evidence": "Billing D: VD-61942",
+          "confidence": 0.8027596721636969
+        },
+        {
+          "key": "total",
+          "value": "1779.64",
+          "page": 1,
+          "bbox": [
+            42,
+            98,
+            412,
+            127
+          ],
+          "evidence": "Amount Payable: 1779.64",
+          "confidence": 0.9761195242715324
+        },
+        {
+          "key": "date",
+          "value": "2026-04-04",
+          "page": 1,
+          "bbox": [
+            44,
+            165,
+            449,
+            188
+          ],
+          "evidence": "Document Date: 2026-04-04",
+          "confidence": 0.9854528258236404
+        }
+      ],
+      "review_items": []
+    },
+    {
+      "sample": "test-1-2.png",
+      "fused": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "review": 0,
+      "seconds": 1.3303928999994241,
+      "predictions": [
+        {
+          "key": "invoice id",
+          "value": "VD-61942",
+          "page": 1,
+          "bbox": [
+            44,
+            31,
+            329,
+            60
+          ],
+          "evidence": "Billing D: VD-61942",
+          "confidence": 0.8027596721636969
+        },
+        {
+          "key": "total",
+          "value": "1779.64",
+          "page": 1,
+          "bbox": [
+            42,
+            98,
+            412,
+            127
+          ],
+          "evidence": "Amount Payable: 1779.64",
+          "confidence": 0.9761195242715324
+        },
+        {
+          "key": "date",
+          "value": "2026-04-04",
+          "page": 1,
+          "bbox": [
+            44,
+            165,
+            449,
+            188
+          ],
+          "evidence": "Document Date: 2026-04-04",
+          "confidence": 0.9854528258236404
+        }
+      ],
+      "review_items": []
+    },
+    {
+      "sample": "test-1-3.png",
+      "fused": false,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "review": 0,
+      "seconds": 0.6910774000025413,
+      "predictions": [
+        {
+          "key": "total",
+          "value": "1789.60",
+          "page": 1,
+          "bbox": [
+            42,
+            31,
+            412,
+            60
+          ],
+          "evidence": "Amount Payable: 1789.60",
+          "confidence": 0.9761195242715324
+        },
+        {
+          "key": "date",
+          "value": "2026-11-04",
+          "page": 1,
+          "bbox": [
+            44,
+            165,
+            449,
+            188
+          ],
+          "evidence": "Document Date: 2026-11-04",
+          "confidence": 0.9854528258236404
+        },
+        {
+          "key": "invoice id",
+          "value": "VD-76649",
+          "page": 1,
+          "bbox": [
+            44,
+            232,
+            330,
+            261
+          ],
+          "evidence": "Billing D: VD-76649",
+          "confidence": 0.8027596721636969
+        }
+      ],
+      "review_items": []
+    },
+    {
+      "sample": "test-1-3.png",
+      "fused": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "review": 0,
+      "seconds": 1.3591882000000624,
+      "predictions": [
+        {
+          "key": "total",
+          "value": "1789.60",
+          "page": 1,
+          "bbox": [
+            42,
+            31,
+            412,
+            60
+          ],
+          "evidence": "Amount Payable: 1789.60",
+          "confidence": 0.9761195242715324
+        },
+        {
+          "key": "date",
+          "value": "2026-11-04",
+          "page": 1,
+          "bbox": [
+            44,
+            165,
+            449,
+            188
+          ],
+          "evidence": "Document Date: 2026-11-04",
+          "confidence": 0.9854528258236404
+        },
+        {
+          "key": "invoice id",
+          "value": "VD-76649",
+          "page": 1,
+          "bbox": [
+            44,
+            232,
+            330,
+            261
+          ],
+          "evidence": "Billing D: VD-76649",
+          "confidence": 0.8027596721636969
+        }
+      ],
+      "review_items": []
+    },
+    {
+      "sample": "test-2-0.png",
+      "fused": false,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "review": 1,
+      "seconds": 0.691108200000599,
+      "predictions": [
+        {
+          "key": "total",
+          "value": "1060.41",
+          "page": 1,
+          "bbox": [
+            54,
+            31,
+            380,
+            60
+          ],
+          "evidence": "Total Payable: 1060.41",
+          "confidence": 0.9998730811603955
+        },
+        {
+          "key": "date",
+          "value": "2026-04-15",
+          "page": 1,
+          "bbox": [
+            57,
+            232,
+            380,
+            261
+          ],
+          "evidence": "Issue Day: 2026-04-15",
+          "confidence": 0.990722832363465
+        }
+      ],
+      "review_items": [
+        {
+          "key": "invoice id",
+          "value": "VD-70515",
+          "page": 1,
+          "bbox": [
+            57,
+            165,
+            476,
+            188
+          ],
+          "evidence": "Invoice Reference: VD-70515",
+          "confidence": 0.6219216275372587,
+          "reason": "uncertain_model_prediction"
+        }
+      ]
+    },
+    {
+      "sample": "test-2-0.png",
+      "fused": true,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "review": 1,
+      "seconds": 1.4119676999980584,
+      "predictions": [
+        {
+          "key": "total",
+          "value": "1060.41",
+          "page": 1,
+          "bbox": [
+            54,
+            31,
+            380,
+            60
+          ],
+          "evidence": "Total Payable: 1060.41",
+          "confidence": 0.9998730811603955
+        },
+        {
+          "key": "date",
+          "value": "2026-04-15",
+          "page": 1,
+          "bbox": [
+            57,
+            232,
+            380,
+            261
+          ],
+          "evidence": "Issue Day: 2026-04-15",
+          "confidence": 0.990722832363465
+        }
+      ],
+      "review_items": [
+        {
+          "key": "invoice id",
+          "value": "VD-70515",
+          "page": 1,
+          "bbox": [
+            57,
+            165,
+            476,
+            188
+          ],
+          "evidence": "Invoice Reference: VD-70515",
+          "confidence": 0.6219216275372587,
+          "reason": "uncertain_model_prediction"
+        }
+      ]
+    },
+    {
+      "sample": "test-2-1.png",
+      "fused": false,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "review": 1,
+      "seconds": 0.7386366999999154,
+      "predictions": [
+        {
+          "key": "total",
+          "value": "396.61",
+          "page": 1,
+          "bbox": [
+            54,
+            31,
+            362,
+            60
+          ],
+          "evidence": "Total Payable: 396.61",
+          "confidence": 0.9998730811603955
+        },
+        {
+          "key": "date",
+          "value": "2026-05-09",
+          "page": 1,
+          "bbox": [
+            57,
+            98,
+            380,
+            127
+          ],
+          "evidence": "Issue Day: 2026-05-09",
+          "confidence": 0.990722832363465
+        }
+      ],
+      "review_items": [
+        {
+          "key": "invoice id",
+          "value": "VD-17140",
+          "page": 1,
+          "bbox": [
+            57,
+            232,
+            476,
+            255
+          ],
+          "evidence": "Invoice Reference: VD-17140",
+          "confidence": 0.6219216275372587,
+          "reason": "uncertain_model_prediction"
+        }
+      ]
+    },
+    {
+      "sample": "test-2-1.png",
+      "fused": true,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "review": 1,
+      "seconds": 1.3184996000018145,
+      "predictions": [
+        {
+          "key": "total",
+          "value": "396.61",
+          "page": 1,
+          "bbox": [
+            54,
+            31,
+            362,
+            60
+          ],
+          "evidence": "Total Payable: 396.61",
+          "confidence": 0.9998730811603955
+        },
+        {
+          "key": "date",
+          "value": "2026-05-09",
+          "page": 1,
+          "bbox": [
+            57,
+            98,
+            380,
+            127
+          ],
+          "evidence": "Issue Day: 2026-05-09",
+          "confidence": 0.990722832363465
+        }
+      ],
+      "review_items": [
+        {
+          "key": "invoice id",
+          "value": "VD-17140",
+          "page": 1,
+          "bbox": [
+            57,
+            232,
+            476,
+            255
+          ],
+          "evidence": "Invoice Reference: VD-17140",
+          "confidence": 0.6219216275372587,
+          "reason": "uncertain_model_prediction"
+        }
+      ]
+    },
+    {
+      "sample": "test-2-2.png",
+      "fused": false,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "review": 1,
+      "seconds": 0.5310260000005655,
+      "predictions": [
+        {
+          "key": "date",
+          "value": "2026-05-01",
+          "page": 1,
+          "bbox": [
+            57,
+            31,
+            375,
+            60
+          ],
+          "evidence": "Issue Day: 2026-05-01",
+          "confidence": 0.990722832363465
+        },
+        {
+          "key": "total",
+          "value": "1952.27",
+          "page": 1,
+          "bbox": [
+            54,
+            232,
+            385,
+            261
+          ],
+          "evidence": "Total Payable: 1952.27",
+          "confidence": 0.9998730811603955
+        }
+      ],
+      "review_items": [
+        {
+          "key": "invoice id",
+          "value": "VD-64503",
+          "page": 1,
+          "bbox": [
+            57,
+            98,
+            476,
+            121
+          ],
+          "evidence": "Invoice Reference: VD-64503",
+          "confidence": 0.6219216275372587,
+          "reason": "uncertain_model_prediction"
+        }
+      ]
+    },
+    {
+      "sample": "test-2-2.png",
+      "fused": true,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "review": 1,
+      "seconds": 1.058928399997967,
+      "predictions": [
+        {
+          "key": "date",
+          "value": "2026-05-01",
+          "page": 1,
+          "bbox": [
+            57,
+            31,
+            375,
+            60
+          ],
+          "evidence": "Issue Day: 2026-05-01",
+          "confidence": 0.990722832363465
+        },
+        {
+          "key": "total",
+          "value": "1952.27",
+          "page": 1,
+          "bbox": [
+            54,
+            232,
+            385,
+            261
+          ],
+          "evidence": "Total Payable: 1952.27",
+          "confidence": 0.9998730811603955
+        }
+      ],
+      "review_items": [
+        {
+          "key": "invoice id",
+          "value": "VD-64503",
+          "page": 1,
+          "bbox": [
+            57,
+            98,
+            476,
+            121
+          ],
+          "evidence": "Invoice Reference: VD-64503",
+          "confidence": 0.6219216275372587,
+          "reason": "uncertain_model_prediction"
+        }
+      ]
+    },
+    {
+      "sample": "test-2-3.png",
+      "fused": false,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "review": 1,
+      "seconds": 0.5742337000010593,
+      "predictions": [
+        {
+          "key": "date",
+          "value": "2026-05-20",
+          "page": 1,
+          "bbox": [
+            57,
+            98,
+            380,
+            127
+          ],
+          "evidence": "Issue Day: 2026-05-20",
+          "confidence": 0.990722832363465
+        },
+        {
+          "key": "total",
+          "value": "533.13",
+          "page": 1,
+          "bbox": [
+            54,
+            165,
+            367,
+            194
+          ],
+          "evidence": "Total Payable: 533.13",
+          "confidence": 0.9998730811603955
+        }
+      ],
+      "review_items": [
+        {
+          "key": "invoice id",
+          "value": "VD-67636",
+          "page": 1,
+          "bbox": [
+            57,
+            232,
+            476,
+            255
+          ],
+          "evidence": "Invoice Reference: VD-67636",
+          "confidence": 0.6219216275372587,
+          "reason": "uncertain_model_prediction"
+        }
+      ]
+    },
+    {
+      "sample": "test-2-3.png",
+      "fused": true,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "review": 1,
+      "seconds": 1.1149675000015122,
+      "predictions": [
+        {
+          "key": "date",
+          "value": "2026-05-20",
+          "page": 1,
+          "bbox": [
+            57,
+            98,
+            380,
+            127
+          ],
+          "evidence": "Issue Day: 2026-05-20",
+          "confidence": 0.990722832363465
+        },
+        {
+          "key": "total",
+          "value": "533.13",
+          "page": 1,
+          "bbox": [
+            54,
+            165,
+            367,
+            194
+          ],
+          "evidence": "Total Payable: 533.13",
+          "confidence": 0.9998730811603955
+        }
+      ],
+      "review_items": [
+        {
+          "key": "invoice id",
+          "value": "VD-67636",
+          "page": 1,
+          "bbox": [
+            57,
+            232,
+            476,
+            255
+          ],
+          "evidence": "Invoice Reference: VD-67636",
+          "confidence": 0.6219216275372587,
+          "reason": "uncertain_model_prediction"
+        }
+      ]
+    }
+  ]
+}
